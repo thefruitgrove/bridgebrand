@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-11-28",
+  "as_of_date": "2026-11-29",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M05": {
-      "channel_id": "UCoreZRRtVpu521wZNJWfUqQ",
-      "title": "국방부 - ROK Ministry of National Defense",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M06": {
       "channel_id": "UCzteSXznVjwESizsCcSKSWw",
@@ -30,6 +25,11 @@
     "GOV-M09": {
       "channel_id": "UCVJYk1n9MdioVVTl4Ne9Zjg",
       "title": "우주항공청 KASA",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M10": {
+      "channel_id": "UCXXA3M3rNQ1NTJZyUJOekPw",
+      "title": "문화체육관광부",
       "reason": "awaiting_human_verification"
     }
   }
