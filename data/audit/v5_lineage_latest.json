@@ -1,7 +1,7 @@
 {
   "as_of_date": "2026-12-01",
   "methodology_version": "2026.10-v5-beta1",
-  "generated_at": "2026-12-01T17:56:18.206565+09:00",
+  "generated_at": "2026-12-01T19:02:04.616787+09:00",
   "ok": true,
   "errors": [],
   "records": [
@@ -1564,7 +1564,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 3,
-        "confidence_score": 77.42
+        "confidence_score": 70.97
       }
     },
     {
@@ -1755,7 +1755,7 @@
         "I": "reference",
         "D": "reference",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
@@ -3207,7 +3207,7 @@
         "I": "reference",
         "D": "observed",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
@@ -3580,8 +3580,8 @@
         "R": "observed",
         "I": "observed",
         "D": "reference",
-        "G": "maintained",
-        "E": "maintained"
+        "G": "observed",
+        "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
@@ -3742,7 +3742,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 43.98
+        "confidence_score": 43.99
       }
     },
     {
@@ -4292,7 +4292,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.19
+        "confidence_score": 38.98
       }
     },
     {
@@ -5458,7 +5458,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 36.38
+        "confidence_score": 30.38
       }
     },
     {
@@ -5715,7 +5715,7 @@
         "I": "observed",
         "D": "observed",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
@@ -6140,7 +6140,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.85
+        "confidence_score": 36.86
       }
     },
     {
@@ -8472,7 +8472,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.82
+        "confidence_score": 36.8
       }
     },
     {
@@ -8806,7 +8806,7 @@
       }
     }
   ],
-  "linked_signal_count": 156035,
-  "linked_raw_count": 120161,
+  "linked_signal_count": 156386,
+  "linked_raw_count": 120427,
   "superseded_nonpublic_rankings": 0
 }

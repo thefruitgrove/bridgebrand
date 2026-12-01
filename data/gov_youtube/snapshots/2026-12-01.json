@@ -12,15 +12,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 100154,
-        "median_views": 1958,
-        "median_views_per_day": 403.0,
-        "likes": 2978,
-        "comments": 145,
-        "engagement_per_1000_views": 32.62975018471554,
-        "identity_continuity": 26.406926406926406,
+        "views": 102057,
+        "median_views": 2015,
+        "median_views_per_day": 415.0,
+        "likes": 3071,
+        "comments": 146,
+        "engagement_per_1000_views": 32.95217378523766,
+        "identity_continuity": 26.45739910313901,
         "action_content_count": 5,
-        "action_engagement_per_1000_views": 81.6654609758058
+        "action_engagement_per_1000_views": 83.12101910828025
       },
       "daily_total_view_delta": 228710,
       "scores": {
@@ -41,15 +41,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 21624,
+        "views": 21601,
         "median_views": 602,
-        "median_views_per_day": 63.0,
+        "median_views_per_day": 60.0,
         "likes": 433,
         "comments": 30,
-        "engagement_per_1000_views": 22.79874213836478,
+        "engagement_per_1000_views": 22.823017452895698,
         "identity_continuity": 28.676470588235293,
         "action_content_count": 8,
-        "action_engagement_per_1000_views": 47.427998280555954
+        "action_engagement_per_1000_views": 47.434795070220694
       },
       "daily_total_view_delta": 43683,
       "scores": {
@@ -64,18 +64,18 @@
       "channel": {
         "id": "UCpCtv8fw6egexjhOJpN1IZw",
         "title": "전남광주통합특별시 공식 채널",
-        "subscribers": 97800,
+        "subscribers": 97900,
         "total_views": 27268923,
         "video_count": 813
       },
       "metrics": {
         "output_count": 8,
-        "views": 93753,
-        "median_views": 9843.5,
+        "views": 93755,
+        "median_views": 9843.0,
         "median_views_per_day": 498.21325051759834,
         "likes": 226,
         "comments": 28,
-        "engagement_per_1000_views": 3.007903747080093,
+        "engagement_per_1000_views": 3.007839581888966,
         "identity_continuity": 4.761904761904762,
         "action_content_count": 0,
         "action_engagement_per_1000_views": 0.0
@@ -98,19 +98,19 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 56561,
-        "median_views": 445,
-        "median_views_per_day": 189.5,
-        "likes": 181,
+        "views": 56756,
+        "median_views": 510,
+        "median_views_per_day": 196.0,
+        "likes": 185,
         "comments": 28,
-        "engagement_per_1000_views": 4.19016636905288,
+        "engagement_per_1000_views": 4.246247092818381,
         "identity_continuity": 23.684210526315788,
         "action_content_count": 3,
-        "action_engagement_per_1000_views": 23.655913978494624
+        "action_engagement_per_1000_views": 25.586353944562898
       },
       "daily_total_view_delta": 47996,
       "scores": {
-        "B": 23.5,
+        "B": 20.0,
         "R": 30.0,
         "I": 55.56,
         "G": 62.5
@@ -123,28 +123,28 @@
         "title": "울산시청TV - 울산광역시 공식 채널 ",
         "subscribers": 47400,
         "total_views": 28020178,
-        "video_count": 4511
+        "video_count": 4513
       },
       "metrics": {
         "output_count": 25,
-        "views": 19046,
-        "median_views": 454,
-        "median_views_per_day": 176.33333333333334,
+        "views": 18025,
+        "median_views": 425,
+        "median_views_per_day": 201.6,
         "likes": 206,
-        "comments": 36,
-        "engagement_per_1000_views": 14.59624068045784,
-        "identity_continuity": 16.551724137931036,
+        "comments": 41,
+        "engagement_per_1000_views": 15.977808599167822,
+        "identity_continuity": 15.827338129496402,
         "action_content_count": 4,
-        "action_engagement_per_1000_views": 43.42723004694836
+        "action_engagement_per_1000_views": 49.12663755458515
       },
       "daily_total_view_delta": 10352,
       "scores": {
-        "B": 7.0,
+        "B": 10.5,
         "R": 80.0,
-        "I": 22.22,
+        "I": 11.11,
         "G": 75.0
       },
-      "identity_score": 22.22
+      "identity_score": 11.11
     },
     "GOV-C09": {
       "channel": {
@@ -156,15 +156,15 @@
       },
       "metrics": {
         "output_count": 19,
-        "views": 1687550,
-        "median_views": 2124,
+        "views": 1687562,
+        "median_views": 2125,
         "median_views_per_day": 234.0625,
         "likes": 1339,
         "comments": 1647,
-        "engagement_per_1000_views": 2.745400136292258,
+        "engagement_per_1000_views": 2.7453806141641017,
         "identity_continuity": 26.035502958579883,
         "action_content_count": 7,
-        "action_engagement_per_1000_views": 1.4294938257041925
+        "action_engagement_per_1000_views": 1.4294949350712847
       },
       "daily_total_view_delta": 3792,
       "scores": {
@@ -185,15 +185,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 396316,
+        "views": 397604,
         "median_views": 6037,
         "median_views_per_day": 1006.1666666666666,
-        "likes": 2059,
+        "likes": 2061,
         "comments": 20,
-        "engagement_per_1000_views": 5.296278727076373,
+        "engagement_per_1000_views": 5.284152070904719,
         "identity_continuity": 23.456790123456788,
         "action_content_count": 3,
-        "action_engagement_per_1000_views": 0.4753467870878527
+        "action_engagement_per_1000_views": 0.4766237705273192
       },
       "daily_total_view_delta": 121573,
       "scores": {
@@ -214,15 +214,15 @@
       },
       "metrics": {
         "output_count": 15,
-        "views": 546705,
+        "views": 548595,
         "median_views": 264,
-        "median_views_per_day": 17.857142857142858,
-        "likes": 33345,
+        "median_views_per_day": 18.142857142857142,
+        "likes": 33343,
         "comments": 2745,
-        "engagement_per_1000_views": 71.03465305786484,
+        "engagement_per_1000_views": 70.78628131864126,
         "identity_continuity": 13.043478260869565,
         "action_content_count": 8,
-        "action_engagement_per_1000_views": 101.06706352590359
+        "action_engagement_per_1000_views": 100.53967072423154
       },
       "daily_total_view_delta": 162623,
       "scores": {
@@ -243,15 +243,15 @@
       },
       "metrics": {
         "output_count": 10,
-        "views": 246264,
+        "views": 246602,
         "median_views": 3580.5,
-        "median_views_per_day": 403.1333333333333,
-        "likes": 959,
-        "comments": 568,
-        "engagement_per_1000_views": 8.507130559074815,
+        "median_views_per_day": 439.6333333333333,
+        "likes": 962,
+        "comments": 576,
+        "engagement_per_1000_views": 8.572517660035198,
         "identity_continuity": 27.659574468085108,
         "action_content_count": 2,
-        "action_engagement_per_1000_views": 11.747806175420632
+        "action_engagement_per_1000_views": 11.853807769567656
       },
       "daily_total_view_delta": 22090,
       "scores": {
@@ -272,12 +272,12 @@
       },
       "metrics": {
         "output_count": 3,
-        "views": 353873,
-        "median_views": 20059,
-        "median_views_per_day": 716.3928571428571,
-        "likes": 1421,
+        "views": 354785,
+        "median_views": 20071,
+        "median_views_per_day": 716.8214285714286,
+        "likes": 1423,
         "comments": 75,
-        "engagement_per_1000_views": 4.439445789873768,
+        "engagement_per_1000_views": 4.433671096579618,
         "identity_continuity": null,
         "action_content_count": 0,
         "action_engagement_per_1000_views": 0.0
@@ -299,24 +299,24 @@
       },
       "metrics": {
         "output_count": 22,
-        "views": 741682,
-        "median_views": 26329.0,
+        "views": 742477,
+        "median_views": 26330.0,
         "median_views_per_day": 1431.3099415204679,
-        "likes": 1626,
-        "comments": 1116,
-        "engagement_per_1000_views": 5.201690212247297,
+        "likes": 1633,
+        "comments": 1117,
+        "engagement_per_1000_views": 5.208242140833992,
         "identity_continuity": 15.841584158415841,
         "action_content_count": 16,
-        "action_engagement_per_1000_views": 3.801144966950514
+        "action_engagement_per_1000_views": 3.8044025437506295
       },
       "daily_total_view_delta": 51099,
       "scores": {
         "B": 93.5,
         "R": 50.0,
-        "I": 11.11,
+        "I": 22.22,
         "G": 50.0
       },
-      "identity_score": 11.11
+      "identity_score": 22.22
     },
     "GOV-C12": {
       "channel": {
@@ -324,19 +324,19 @@
         "title": "충청남도(Chungnam) 충남TV",
         "subscribers": 149000,
         "total_views": 40859668,
-        "video_count": 5329
+        "video_count": 5331
       },
       "metrics": {
         "output_count": 25,
-        "views": 251980,
-        "median_views": 1299,
-        "median_views_per_day": 99.4,
-        "likes": 451,
-        "comments": 71,
-        "engagement_per_1000_views": 2.353361377887134,
-        "identity_continuity": 17.441860465116278,
-        "action_content_count": 5,
-        "action_engagement_per_1000_views": 0.2569856501048593
+        "views": 251262,
+        "median_views": 1202,
+        "median_views_per_day": 111.4,
+        "likes": 436,
+        "comments": 66,
+        "engagement_per_1000_views": 2.2605885490046247,
+        "identity_continuity": 18.823529411764707,
+        "action_content_count": 4,
+        "action_engagement_per_1000_views": 0.2149426286111505
       },
       "daily_total_view_delta": 33482,
       "scores": {
