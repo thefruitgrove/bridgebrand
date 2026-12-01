@@ -1,0 +1,78 @@
+name: BRIDGE 2026-12-01 One-Time Recovery Dispatch
+on:
+  push:
+    branches:
+      - ops/dec01-safe-dispatch
+    paths:
+      - .github/workflows/bridge-incident-20261201.yml
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TZ: Asia/Seoul
+    steps:
+      - name: Strict one-time December 1 collection gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GITHUB_REPOSITORY="${GITHUB_REPOSITORY:?}"
+          python - <<'PY'
+          import datetime as dt
+          import os
+          from zoneinfo import ZoneInfo
+          t=dt.datetime.now(ZoneInfo("Asia/Seoul"))
+          if t.date().isoformat() != "2026-12-01":
+              raise SystemExit("DENIED: Not December 1 KST; no dispatch.")
+          if os.environ["GITHUB_REPOSITORY"] != "thefruitgrove/bridgebrand":
+              raise SystemExit("DENIED: Repository mismatch.")
+          print("KST today verified:",t.date().isoformat())
+          PY
+      - name: Verify no valid publication and no duplicate collection or recovery
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/contents/site/data/latest.json?ref=main" --jq '.content' | base64 --decode >/tmp/bridge-latest-incident.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/runs?per_page=100" >/tmp/bridge-daily-runs.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-recover-publish.yml/runs?per_page=100" >/tmp/bridge-recovery-runs.json
+          python - <<'PY'
+          import datetime as dt,json
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          day="2026-12-01"
+          pub=json.loads(Path("/tmp/bridge-latest-incident.json").read_text())
+          if pub.get("asOfDate")==day:
+              raise SystemExit("DENIED: Today's publication already exists.")
+          if pub.get("recordCount")!=400 or pub.get("dataStatus")!="published" or len(pub.get("rankings",[]))!=400:
+              raise SystemExit("DENIED: Prior publication not a valid published 400-row snapshot.")
+          if pub.get("asOfDate")!="2026-11-30":
+              raise SystemExit("DENIED: Previous published date unexpectedly changed.")
+          for name in ("daily","recovery"):
+              runs=json.loads(Path(f"/tmp/bridge-{name}-runs.json").read_text()).get("workflow_runs")
+              if not isinstance(runs,list):
+                  raise SystemExit("DENIED: Missing GitHub run list.")
+              for run in runs:
+                  if run.get("head_branch")!="main":
+                      continue
+                  if run.get("status") in ("queued","in_progress","waiting","requested","pending"):
+                      raise SystemExit(f"DENIED: {name} is active; no duplicate dispatch.")
+                  created=run.get("created_at")
+                  if not created:
+                      raise SystemExit("DENIED: Run timestamp unavailable.")
+                  time=dt.datetime.fromisoformat(created.replace("Z","+00:00")).astimezone(ZoneInfo("Asia/Seoul"))
+                  if time.date().isoformat()==day:
+                      raise SystemExit(f"DENIED: {name} already attempted today.")
+          print("SAFE PREFLIGHT: No 12/01 publication, no duplicate active or previous 12/01 job; latest is 11/30.")
+          PY
+      - name: Dispatch existing daily production pipeline once for 2026-12-01
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/dispatches" -f ref=main -f 'inputs[as_of_date]=2026-12-01'
+          echo "REQUESTED: existing BRIDGE Daily Pipeline; as_of_date=2026-12-01; no data changed by this recovery dispatcher."
