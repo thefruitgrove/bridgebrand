@@ -12,19 +12,19 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 102609,
-        "median_views": 1994,
-        "median_views_per_day": 462.625,
-        "likes": 3402,
-        "comments": 166,
-        "engagement_per_1000_views": 36.390570027970256,
+        "views": 104086,
+        "median_views": 1996,
+        "median_views_per_day": 539.5,
+        "likes": 3429,
+        "comments": 167,
+        "engagement_per_1000_views": 36.15279672578445,
         "identity_continuity": 26.27118644067797,
         "action_content_count": 6,
-        "action_engagement_per_1000_views": 88.0503144654088
+        "action_engagement_per_1000_views": 87.76577678146865
       },
       "daily_total_view_delta": 116727,
       "scores": {
-        "B": 37.0,
+        "B": 40.5,
         "R": 100.0,
         "I": 77.78,
         "G": 100.0
@@ -41,15 +41,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 22418,
+        "views": 22451,
         "median_views": 604,
         "median_views_per_day": 60.625,
         "likes": 445,
         "comments": 30,
-        "engagement_per_1000_views": 22.52654117227228,
+        "engagement_per_1000_views": 22.493430136742237,
         "identity_continuity": 29.927007299270077,
         "action_content_count": 8,
-        "action_engagement_per_1000_views": 46.265328874024526
+        "action_engagement_per_1000_views": 46.16882213878459
       },
       "daily_total_view_delta": 32096,
       "scores": {
@@ -64,25 +64,25 @@
       "channel": {
         "id": "UCpCtv8fw6egexjhOJpN1IZw",
         "title": "전남광주통합특별시 공식 채널",
-        "subscribers": 98300,
+        "subscribers": 98500,
         "total_views": 27278270,
         "video_count": 814
       },
       "metrics": {
         "output_count": 9,
-        "views": 97083,
-        "median_views": 9409,
+        "views": 97214,
+        "median_views": 9414,
         "median_views_per_day": 495.09090909090907,
         "likes": 234,
         "comments": 28,
-        "engagement_per_1000_views": 2.9871347197758618,
+        "engagement_per_1000_views": 2.9831094286831115,
         "identity_continuity": 4.444444444444445,
         "action_content_count": 0,
         "action_engagement_per_1000_views": 0.0
       },
       "daily_total_view_delta": 9347,
       "scores": {
-        "B": 34.0,
+        "B": 30.5,
         "R": 30.0,
         "I": 0.0
       },
@@ -98,15 +98,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 131751,
-        "median_views": 822,
-        "median_views_per_day": 243.5,
-        "likes": 248,
+        "views": 144245,
+        "median_views": 829,
+        "median_views_per_day": 243.66666666666666,
+        "likes": 261,
         "comments": 45,
-        "engagement_per_1000_views": 2.5654454235641477,
+        "engagement_per_1000_views": 2.433359908489029,
         "identity_continuity": 24.742268041237114,
         "action_content_count": 3,
-        "action_engagement_per_1000_views": 30.612244897959183
+        "action_engagement_per_1000_views": 30.303030303030305
       },
       "daily_total_view_delta": 41283,
       "scores": {
@@ -127,15 +127,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 22525,
-        "median_views": 708,
-        "median_views_per_day": 175.83333333333334,
+        "views": 22789,
+        "median_views": 720,
+        "median_views_per_day": 176.0,
         "likes": 256,
         "comments": 41,
-        "engagement_per_1000_views": 15.005549389567147,
+        "engagement_per_1000_views": 14.831717056474615,
         "identity_continuity": 16.535433070866144,
         "action_content_count": 3,
-        "action_engagement_per_1000_views": 45.52758435993572
+        "action_engagement_per_1000_views": 44.61942257217848
       },
       "daily_total_view_delta": 10340,
       "scores": {
@@ -156,15 +156,15 @@
       },
       "metrics": {
         "output_count": 19,
-        "views": 1314601,
+        "views": 1314650,
         "median_views": 2112,
         "median_views_per_day": 184.875,
         "likes": 1297,
         "comments": 1640,
-        "engagement_per_1000_views": 3.481664778894889,
+        "engagement_per_1000_views": 3.4815350093180695,
         "identity_continuity": 22.5,
         "action_content_count": 7,
-        "action_engagement_per_1000_views": 1.4308227463571828
+        "action_engagement_per_1000_views": 1.4308083135860061
       },
       "daily_total_view_delta": 2002,
       "scores": {
@@ -181,19 +181,19 @@
         "title": "제주도TV·Jeju",
         "subscribers": 179000,
         "total_views": 30040686,
-        "video_count": 3412
+        "video_count": 3413
       },
       "metrics": {
         "output_count": 25,
-        "views": 184126,
+        "views": 184815,
         "median_views": 4652,
-        "median_views_per_day": 877.0,
-        "likes": 424,
+        "median_views_per_day": 897.0,
+        "likes": 429,
         "comments": 10,
-        "engagement_per_1000_views": 2.411392198820373,
+        "engagement_per_1000_views": 2.4294564835105374,
         "identity_continuity": 25.287356321839084,
         "action_content_count": 4,
-        "action_engagement_per_1000_views": 0.7449185910396936
+        "action_engagement_per_1000_views": 0.736299568738824
       },
       "daily_total_view_delta": 60073,
       "scores": {
@@ -214,15 +214,15 @@
       },
       "metrics": {
         "output_count": 15,
-        "views": 599976,
+        "views": 606088,
         "median_views": 265,
-        "median_views_per_day": 16.375,
-        "likes": 33361,
-        "comments": 2854,
-        "engagement_per_1000_views": 65.11760470418817,
+        "median_views_per_day": 17.375,
+        "likes": 33362,
+        "comments": 2857,
+        "engagement_per_1000_views": 64.47248584363986,
         "identity_continuity": 13.043478260869565,
         "action_content_count": 8,
-        "action_engagement_per_1000_views": 88.72268133260387
+        "action_engagement_per_1000_views": 87.45953027927358
       },
       "daily_total_view_delta": 37183,
       "scores": {
@@ -237,21 +237,21 @@
       "channel": {
         "id": "UCgciFvhDgtOBu6ieoE9zdhg",
         "title": "전북특별자치도",
-        "subscribers": 105000,
+        "subscribers": 106000,
         "total_views": 146963105,
         "video_count": 2316
       },
       "metrics": {
         "output_count": 10,
-        "views": 258115,
-        "median_views": 5343.5,
-        "median_views_per_day": 1183.6059782608695,
-        "likes": 1075,
-        "comments": 773,
-        "engagement_per_1000_views": 10.154388547740348,
+        "views": 258266,
+        "median_views": 5367.0,
+        "median_views_per_day": 1183.6589673913045,
+        "likes": 1074,
+        "comments": 793,
+        "engagement_per_1000_views": 10.299458697621832,
         "identity_continuity": 27.659574468085108,
         "action_content_count": 2,
-        "action_engagement_per_1000_views": 14.555727450057173
+        "action_engagement_per_1000_views": 14.80186871912076
       },
       "daily_total_view_delta": 9951,
       "scores": {
@@ -272,12 +272,12 @@
       },
       "metrics": {
         "output_count": 2,
-        "views": 353357,
-        "median_views": 176678.5,
-        "median_views_per_day": 13584.563186813186,
-        "likes": 1397,
+        "views": 354507,
+        "median_views": 177253.5,
+        "median_views_per_day": 13628.793956043955,
+        "likes": 1398,
         "comments": 74,
-        "engagement_per_1000_views": 4.37234864457192,
+        "engagement_per_1000_views": 4.360985819744038,
         "identity_continuity": null,
         "action_content_count": 0,
         "action_engagement_per_1000_views": 0.0
@@ -299,15 +299,15 @@
       },
       "metrics": {
         "output_count": 21,
-        "views": 773214,
+        "views": 775363,
         "median_views": 28835,
-        "median_views_per_day": 2067.0714285714284,
-        "likes": 1736,
-        "comments": 1149,
-        "engagement_per_1000_views": 5.217184375864896,
+        "median_views_per_day": 2067.1428571428573,
+        "likes": 1744,
+        "comments": 1162,
+        "engagement_per_1000_views": 5.246574830111832,
         "identity_continuity": 16.08040201005025,
         "action_content_count": 16,
-        "action_engagement_per_1000_views": 3.822610710867046
+        "action_engagement_per_1000_views": 3.852029269764635
       },
       "daily_total_view_delta": 25497,
       "scores": {
@@ -328,15 +328,15 @@
       },
       "metrics": {
         "output_count": 25,
-        "views": 273729,
-        "median_views": 1210,
+        "views": 276830,
+        "median_views": 1215,
         "median_views_per_day": 107.61538461538461,
-        "likes": 449,
+        "likes": 450,
         "comments": 70,
-        "engagement_per_1000_views": 2.1517632402850997,
+        "engagement_per_1000_views": 2.131271899721851,
         "identity_continuity": 15.789473684210526,
         "action_content_count": 5,
-        "action_engagement_per_1000_views": 0.21971826314785795
+        "action_engagement_per_1000_views": 0.2170369945699801
       },
       "daily_total_view_delta": 24129,
       "scores": {

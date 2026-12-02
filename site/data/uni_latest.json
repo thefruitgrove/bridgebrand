@@ -1,7 +1,7 @@
 {
   "schema_version": "UNI-4.3",
   "data_date": "2026-12-01",
-  "updated_at": "2026-12-02T22:58:19.739503+09:00",
+  "updated_at": "2026-12-03T01:10:45.949163+09:00",
   "meaning": {
     "daily_index": "오늘 현재의 대학 공공가치 평판 수준",
     "activity_points": "당일 유효 관심·반응·행동의 총량",
@@ -654,6 +654,29 @@
         "waiting_rank": null
       },
       {
+        "university_id": "UNI-4229407FCC52",
+        "name": "연세대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 67.2,
+          "R": null,
+          "I": null,
+          "D": 72.0,
+          "G": 72.3,
+          "E": null
+        },
+        "daily_index": 70.5,
+        "activity_points": 2.05,
+        "event_count": 8,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 29,
+        "cohort_rank": 16,
+        "waiting_rank": null
+      },
+      {
         "university_id": "UNI-B7A619BF974D",
         "name": "창신대학교",
         "region": "경남",
@@ -672,8 +695,8 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 29,
-        "cohort_rank": 16,
+        "t100_rank": 30,
+        "cohort_rank": 17,
         "waiting_rank": null
       },
       {
@@ -695,7 +718,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 30,
+        "t100_rank": 31,
         "cohort_rank": 14,
         "waiting_rank": null
       },
@@ -718,31 +741,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 31,
-        "cohort_rank": 15,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-4229407FCC52",
-        "name": "연세대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 66.6,
-          "R": null,
-          "I": null,
-          "D": 72.0,
-          "G": 72.3,
-          "E": null
-        },
-        "daily_index": 70.3,
-        "activity_points": 1.05,
-        "event_count": 4,
-        "source_diversity": 1,
-        "trust": "B",
         "t100_rank": 32,
-        "cohort_rank": 17,
+        "cohort_rank": 15,
         "waiting_rank": null
       },
       {
@@ -861,72 +861,26 @@
         "waiting_rank": null
       },
       {
-        "university_id": "UNI-E77357DDB344",
-        "name": "건양대학교",
-        "region": "대전",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 45.1,
-          "R": null,
-          "I": null,
-          "D": 53.8,
-          "G": 95.1,
-          "E": null
-        },
-        "daily_index": 69.3,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 38,
-        "cohort_rank": 22,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-C6E10A3A549E",
-        "name": "동국대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 85.5,
-          "R": null,
-          "I": null,
-          "D": 52.9,
-          "G": 65.3,
-          "E": null
-        },
-        "daily_index": 69.3,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 39,
-        "cohort_rank": 23,
-        "waiting_rank": null
-      },
-      {
         "university_id": "UNI-0A6CAD2B7E32",
         "name": "중앙대학교",
         "region": "서울",
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 72.5,
+          "B": 72.7,
           "R": null,
           "I": null,
           "D": 54.3,
           "G": 74.4,
           "E": null
         },
-        "daily_index": 69.3,
-        "activity_points": 1.28,
-        "event_count": 5,
+        "daily_index": 69.4,
+        "activity_points": 1.53,
+        "event_count": 6,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 40,
-        "cohort_rank": 24,
+        "t100_rank": 38,
+        "cohort_rank": 22,
         "waiting_rank": null
       },
       {
@@ -948,7 +902,7 @@
         "event_count": 28,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 41,
+        "t100_rank": 39,
         "cohort_rank": 17,
         "waiting_rank": null
       },
@@ -971,7 +925,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 42,
+        "t100_rank": 40,
         "cohort_rank": 18,
         "waiting_rank": null
       },
@@ -994,8 +948,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 43,
-        "cohort_rank": 25,
+        "t100_rank": 41,
+        "cohort_rank": 23,
         "waiting_rank": null
       },
       {
@@ -1017,7 +971,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 44,
+        "t100_rank": 42,
         "cohort_rank": 19,
         "waiting_rank": null
       },
@@ -1040,8 +994,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 45,
-        "cohort_rank": 26,
+        "t100_rank": 43,
+        "cohort_rank": 24,
         "waiting_rank": null
       },
       {
@@ -1051,19 +1005,19 @@
         "school_kind": "전문대학",
         "school_type": "전문대학",
         "dims": {
-          "B": 64.2,
+          "B": 64.4,
           "R": null,
           "I": null,
           "D": 65.3,
           "G": 71.3,
           "E": null
         },
-        "daily_index": 67.6,
-        "activity_points": 0.25,
-        "event_count": 1,
+        "daily_index": 67.7,
+        "activity_points": 0.5,
+        "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 46,
+        "t100_rank": 44,
         "cohort_rank": 20,
         "waiting_rank": null
       },
@@ -1086,8 +1040,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 47,
-        "cohort_rank": 27,
+        "t100_rank": 45,
+        "cohort_rank": 25,
         "waiting_rank": null
       },
       {
@@ -1109,8 +1063,8 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 48,
-        "cohort_rank": 28,
+        "t100_rank": 46,
+        "cohort_rank": 26,
         "waiting_rank": null
       },
       {
@@ -1132,8 +1086,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 49,
-        "cohort_rank": 29,
+        "t100_rank": 47,
+        "cohort_rank": 27,
         "waiting_rank": null
       },
       {
@@ -1155,8 +1109,31 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 50,
-        "cohort_rank": 30,
+        "t100_rank": 48,
+        "cohort_rank": 28,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-46FC34D4A2B0",
+        "name": "고려대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 70.6,
+          "R": 57.0,
+          "I": null,
+          "D": 57.1,
+          "G": 82.2,
+          "E": null
+        },
+        "daily_index": 67.1,
+        "activity_points": 5.84,
+        "event_count": 23,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 49,
+        "cohort_rank": 29,
         "waiting_rank": null
       },
       {
@@ -1178,8 +1155,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 51,
-        "cohort_rank": 31,
+        "t100_rank": 50,
+        "cohort_rank": 30,
         "waiting_rank": null
       },
       {
@@ -1201,7 +1178,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 52,
+        "t100_rank": 51,
         "cohort_rank": 21,
         "waiting_rank": null
       },
@@ -1224,7 +1201,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 53,
+        "t100_rank": 52,
         "cohort_rank": 22,
         "waiting_rank": null
       },
@@ -1246,6 +1223,29 @@
         "activity_points": 0,
         "event_count": 0,
         "source_diversity": 0,
+        "trust": "B",
+        "t100_rank": 53,
+        "cohort_rank": 31,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-E89D60749C31",
+        "name": "한세대학교",
+        "region": "경기",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 63.7,
+          "R": null,
+          "I": null,
+          "D": 34.6,
+          "G": 85.2,
+          "E": null
+        },
+        "daily_index": 66.8,
+        "activity_points": 0.26,
+        "event_count": 1,
+        "source_diversity": 1,
         "trust": "B",
         "t100_rank": 54,
         "cohort_rank": 32,
@@ -1275,29 +1275,6 @@
         "waiting_rank": null
       },
       {
-        "university_id": "UNI-E89D60749C31",
-        "name": "한세대학교",
-        "region": "경기",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 63.5,
-          "R": null,
-          "I": null,
-          "D": 34.6,
-          "G": 85.2,
-          "E": null
-        },
-        "daily_index": 66.7,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 56,
-        "cohort_rank": 33,
-        "waiting_rank": null
-      },
-      {
         "university_id": "UNI-AACADDC6DCC1",
         "name": "군산간호대학교",
         "region": "전북",
@@ -1316,7 +1293,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 57,
+        "t100_rank": 56,
         "cohort_rank": 24,
         "waiting_rank": null
       },
@@ -1339,7 +1316,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 58,
+        "t100_rank": 57,
         "cohort_rank": 25,
         "waiting_rank": null
       },
@@ -1362,7 +1339,7 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 59,
+        "t100_rank": 58,
         "cohort_rank": 26,
         "waiting_rank": null
       },
@@ -1385,7 +1362,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 60,
+        "t100_rank": 59,
         "cohort_rank": 27,
         "waiting_rank": null
       },
@@ -1408,7 +1385,7 @@
         "event_count": 8,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 61,
+        "t100_rank": 60,
         "cohort_rank": 28,
         "waiting_rank": null
       },
@@ -1431,8 +1408,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 62,
-        "cohort_rank": 34,
+        "t100_rank": 61,
+        "cohort_rank": 33,
         "waiting_rank": null
       },
       {
@@ -1454,7 +1431,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 63,
+        "t100_rank": 62,
         "cohort_rank": 29,
         "waiting_rank": null
       },
@@ -1477,7 +1454,7 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 64,
+        "t100_rank": 63,
         "cohort_rank": 30,
         "waiting_rank": null
       },
@@ -1500,8 +1477,8 @@
         "event_count": 13,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 65,
-        "cohort_rank": 35,
+        "t100_rank": 64,
+        "cohort_rank": 34,
         "waiting_rank": null
       },
       {
@@ -1523,8 +1500,8 @@
         "event_count": 6,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 66,
-        "cohort_rank": 36,
+        "t100_rank": 65,
+        "cohort_rank": 35,
         "waiting_rank": null
       },
       {
@@ -1546,7 +1523,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 67,
+        "t100_rank": 66,
         "cohort_rank": 31,
         "waiting_rank": null
       },
@@ -1557,7 +1534,7 @@
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 73.1,
+          "B": 72.9,
           "R": 52.9,
           "I": null,
           "D": 62.0,
@@ -1565,12 +1542,12 @@
           "E": null
         },
         "daily_index": 66.1,
-        "activity_points": 5.4,
-        "event_count": 21,
+        "activity_points": 5.15,
+        "event_count": 20,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 68,
-        "cohort_rank": 37,
+        "t100_rank": 67,
+        "cohort_rank": 36,
         "waiting_rank": null
       },
       {
@@ -1592,7 +1569,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 69,
+        "t100_rank": 68,
         "cohort_rank": 32,
         "waiting_rank": null
       },
@@ -1615,8 +1592,8 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 70,
-        "cohort_rank": 38,
+        "t100_rank": 69,
+        "cohort_rank": 37,
         "waiting_rank": null
       },
       {
@@ -1638,31 +1615,8 @@
         "event_count": 1,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 71,
-        "cohort_rank": 39,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-EFB5846DAFC5",
-        "name": "백석대학교",
-        "region": "충남",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 73.6,
-          "R": null,
-          "I": null,
-          "D": 49.0,
-          "G": 67.8,
-          "E": null
-        },
-        "daily_index": 65.6,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 72,
-        "cohort_rank": 40,
+        "t100_rank": 70,
+        "cohort_rank": 38,
         "waiting_rank": null
       },
       {
@@ -1684,31 +1638,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 73,
-        "cohort_rank": 41,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-4809B97797D6",
-        "name": "용인대학교",
-        "region": "경기",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 59.5,
-          "R": null,
-          "I": null,
-          "D": 41.6,
-          "G": 81.8,
-          "E": null
-        },
-        "daily_index": 65.4,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 74,
-        "cohort_rank": 42,
+        "t100_rank": 71,
+        "cohort_rank": 39,
         "waiting_rank": null
       },
       {
@@ -1730,7 +1661,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 75,
+        "t100_rank": 72,
         "cohort_rank": 33,
         "waiting_rank": null
       },
@@ -1753,7 +1684,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 76,
+        "t100_rank": 73,
         "cohort_rank": 34,
         "waiting_rank": null
       },
@@ -1776,7 +1707,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 77,
+        "t100_rank": 74,
         "cohort_rank": 35,
         "waiting_rank": null
       },
@@ -1799,8 +1730,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 78,
-        "cohort_rank": 43,
+        "t100_rank": 75,
+        "cohort_rank": 40,
         "waiting_rank": null
       },
       {
@@ -1822,8 +1753,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 79,
-        "cohort_rank": 44,
+        "t100_rank": 76,
+        "cohort_rank": 41,
         "waiting_rank": null
       },
       {
@@ -1845,8 +1776,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 80,
-        "cohort_rank": 45,
+        "t100_rank": 77,
+        "cohort_rank": 42,
         "waiting_rank": null
       },
       {
@@ -1868,8 +1799,31 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 81,
-        "cohort_rank": 46,
+        "t100_rank": 78,
+        "cohort_rank": 43,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-8995A9FB636E",
+        "name": "아주대학교",
+        "region": "경기",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 73.6,
+          "R": 53.5,
+          "I": 50.6,
+          "D": 70.7,
+          "G": 80.6,
+          "E": null
+        },
+        "daily_index": 64.9,
+        "activity_points": 4.44,
+        "event_count": 17,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 79,
+        "cohort_rank": 44,
         "waiting_rank": null
       },
       {
@@ -1891,7 +1845,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 82,
+        "t100_rank": 80,
         "cohort_rank": 36,
         "waiting_rank": null
       },
@@ -1914,8 +1868,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 83,
-        "cohort_rank": 47,
+        "t100_rank": 81,
+        "cohort_rank": 45,
         "waiting_rank": null
       },
       {
@@ -1937,8 +1891,8 @@
         "event_count": 9,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 84,
-        "cohort_rank": 48,
+        "t100_rank": 82,
+        "cohort_rank": 46,
         "waiting_rank": null
       },
       {
@@ -1960,8 +1914,8 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 85,
-        "cohort_rank": 49,
+        "t100_rank": 83,
+        "cohort_rank": 47,
         "waiting_rank": null
       },
       {
@@ -1983,8 +1937,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 86,
-        "cohort_rank": 50,
+        "t100_rank": 84,
+        "cohort_rank": 48,
         "waiting_rank": null
       },
       {
@@ -2006,54 +1960,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 87,
-        "cohort_rank": 51,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-46FC34D4A2B0",
-        "name": "고려대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 71.2,
-          "R": 57.0,
-          "I": 50.6,
-          "D": 57.1,
-          "G": 82.2,
-          "E": null
-        },
-        "daily_index": 64.3,
-        "activity_points": 7.47,
-        "event_count": 30,
-        "source_diversity": 1,
-        "trust": "B",
-        "t100_rank": 88,
-        "cohort_rank": 52,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-8995A9FB636E",
-        "name": "아주대학교",
-        "region": "경기",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 73.5,
-          "R": 51.5,
-          "I": 50.6,
-          "D": 70.7,
-          "G": 80.6,
-          "E": null
-        },
-        "daily_index": 64.3,
-        "activity_points": 3.9,
-        "event_count": 15,
-        "source_diversity": 1,
-        "trust": "B",
-        "t100_rank": 89,
-        "cohort_rank": 53,
+        "t100_rank": 85,
+        "cohort_rank": 49,
         "waiting_rank": null
       },
       {
@@ -2075,8 +1983,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 90,
-        "cohort_rank": 54,
+        "t100_rank": 86,
+        "cohort_rank": 50,
         "waiting_rank": null
       },
       {
@@ -2098,8 +2006,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 91,
-        "cohort_rank": 55,
+        "t100_rank": 87,
+        "cohort_rank": 51,
         "waiting_rank": null
       },
       {
@@ -2121,8 +2029,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 92,
-        "cohort_rank": 56,
+        "t100_rank": 88,
+        "cohort_rank": 52,
         "waiting_rank": null
       },
       {
@@ -2144,7 +2052,7 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 93,
+        "t100_rank": 89,
         "cohort_rank": 37,
         "waiting_rank": null
       },
@@ -2167,7 +2075,7 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 94,
+        "t100_rank": 90,
         "cohort_rank": 38,
         "waiting_rank": null
       },
@@ -2190,7 +2098,7 @@
         "event_count": 1,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 95,
+        "t100_rank": 91,
         "cohort_rank": 39,
         "waiting_rank": null
       },
@@ -2213,8 +2121,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 96,
-        "cohort_rank": 57,
+        "t100_rank": 92,
+        "cohort_rank": 53,
         "waiting_rank": null
       },
       {
@@ -2236,8 +2144,54 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 97,
+        "t100_rank": 93,
         "cohort_rank": 40,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-E77357DDB344",
+        "name": "건양대학교",
+        "region": "대전",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 45.5,
+          "R": 51.5,
+          "I": null,
+          "D": 53.8,
+          "G": 96.2,
+          "E": null
+        },
+        "daily_index": 63.3,
+        "activity_points": 1.37,
+        "event_count": 5,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 94,
+        "cohort_rank": 54,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-C6E10A3A549E",
+        "name": "동국대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 85.8,
+          "R": 51.5,
+          "I": null,
+          "D": 52.9,
+          "G": 65.3,
+          "E": null
+        },
+        "daily_index": 63.0,
+        "activity_points": 0.74,
+        "event_count": 3,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 95,
+        "cohort_rank": 55,
         "waiting_rank": null
       },
       {
@@ -2259,8 +2213,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 98,
-        "cohort_rank": 58,
+        "t100_rank": 96,
+        "cohort_rank": 56,
         "waiting_rank": null
       },
       {
@@ -2282,6 +2236,52 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
+        "t100_rank": 97,
+        "cohort_rank": 57,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-AE7FD5EB8E38",
+        "name": "대구한의대학교",
+        "region": "경북",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 64.7,
+          "R": 57.0,
+          "I": 53.0,
+          "D": 61.1,
+          "G": 74.4,
+          "E": null
+        },
+        "daily_index": 62.2,
+        "activity_points": 3.81,
+        "event_count": 17,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 98,
+        "cohort_rank": 58,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-6B13D4448273",
+        "name": "연세대학교(미래)",
+        "region": "강원",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 73.3,
+          "R": null,
+          "I": null,
+          "D": 73.8,
+          "G": 47.9,
+          "E": null
+        },
+        "daily_index": 62.1,
+        "activity_points": 0,
+        "event_count": 0,
+        "source_diversity": 0,
+        "trust": "B",
         "t100_rank": 99,
         "cohort_rank": 59,
         "waiting_rank": null
@@ -2293,7 +2293,7 @@
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 86.3,
+          "B": 86.2,
           "R": 53.0,
           "I": 50.6,
           "D": 49.2,
@@ -2301,8 +2301,8 @@
           "E": null
         },
         "daily_index": 61.9,
-        "activity_points": 2.96,
-        "event_count": 12,
+        "activity_points": 2.71,
+        "event_count": 11,
         "source_diversity": 1,
         "trust": "B",
         "t100_rank": 100,
@@ -2657,6 +2657,29 @@
         "waiting_rank": null
       },
       {
+        "university_id": "UNI-4229407FCC52",
+        "name": "연세대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 67.2,
+          "R": null,
+          "I": null,
+          "D": 72.0,
+          "G": 72.3,
+          "E": null
+        },
+        "daily_index": 70.5,
+        "activity_points": 2.05,
+        "event_count": 8,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 29,
+        "cohort_rank": 16,
+        "waiting_rank": null
+      },
+      {
         "university_id": "UNI-B7A619BF974D",
         "name": "창신대학교",
         "region": "경남",
@@ -2675,30 +2698,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 29,
-        "cohort_rank": 16,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-4229407FCC52",
-        "name": "연세대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 66.6,
-          "R": null,
-          "I": null,
-          "D": 72.0,
-          "G": 72.3,
-          "E": null
-        },
-        "daily_index": 70.3,
-        "activity_points": 1.05,
-        "event_count": 4,
-        "source_diversity": 1,
-        "trust": "B",
-        "t100_rank": 32,
+        "t100_rank": 30,
         "cohort_rank": 17,
         "waiting_rank": null
       },
@@ -2795,72 +2795,26 @@
         "waiting_rank": null
       },
       {
-        "university_id": "UNI-E77357DDB344",
-        "name": "건양대학교",
-        "region": "대전",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 45.1,
-          "R": null,
-          "I": null,
-          "D": 53.8,
-          "G": 95.1,
-          "E": null
-        },
-        "daily_index": 69.3,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 38,
-        "cohort_rank": 22,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-C6E10A3A549E",
-        "name": "동국대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 85.5,
-          "R": null,
-          "I": null,
-          "D": 52.9,
-          "G": 65.3,
-          "E": null
-        },
-        "daily_index": 69.3,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 39,
-        "cohort_rank": 23,
-        "waiting_rank": null
-      },
-      {
         "university_id": "UNI-0A6CAD2B7E32",
         "name": "중앙대학교",
         "region": "서울",
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 72.5,
+          "B": 72.7,
           "R": null,
           "I": null,
           "D": 54.3,
           "G": 74.4,
           "E": null
         },
-        "daily_index": 69.3,
-        "activity_points": 1.28,
-        "event_count": 5,
+        "daily_index": 69.4,
+        "activity_points": 1.53,
+        "event_count": 6,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 40,
-        "cohort_rank": 24,
+        "t100_rank": 38,
+        "cohort_rank": 22,
         "waiting_rank": null
       },
       {
@@ -2882,8 +2836,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 43,
-        "cohort_rank": 25,
+        "t100_rank": 41,
+        "cohort_rank": 23,
         "waiting_rank": null
       },
       {
@@ -2905,8 +2859,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 45,
-        "cohort_rank": 26,
+        "t100_rank": 43,
+        "cohort_rank": 24,
         "waiting_rank": null
       },
       {
@@ -2928,8 +2882,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 47,
-        "cohort_rank": 27,
+        "t100_rank": 45,
+        "cohort_rank": 25,
         "waiting_rank": null
       },
       {
@@ -2951,8 +2905,8 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 48,
-        "cohort_rank": 28,
+        "t100_rank": 46,
+        "cohort_rank": 26,
         "waiting_rank": null
       },
       {
@@ -2974,8 +2928,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 49,
-        "cohort_rank": 29,
+        "t100_rank": 47,
+        "cohort_rank": 27,
         "waiting_rank": null
       },
       {
@@ -2997,8 +2951,31 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 50,
-        "cohort_rank": 30,
+        "t100_rank": 48,
+        "cohort_rank": 28,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-46FC34D4A2B0",
+        "name": "고려대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 70.6,
+          "R": 57.0,
+          "I": null,
+          "D": 57.1,
+          "G": 82.2,
+          "E": null
+        },
+        "daily_index": 67.1,
+        "activity_points": 5.84,
+        "event_count": 23,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 49,
+        "cohort_rank": 29,
         "waiting_rank": null
       },
       {
@@ -3020,8 +2997,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 51,
-        "cohort_rank": 31,
+        "t100_rank": 50,
+        "cohort_rank": 30,
         "waiting_rank": null
       },
       {
@@ -3043,8 +3020,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 54,
-        "cohort_rank": 32,
+        "t100_rank": 53,
+        "cohort_rank": 31,
         "waiting_rank": null
       },
       {
@@ -3054,20 +3031,20 @@
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 63.5,
+          "B": 63.7,
           "R": null,
           "I": null,
           "D": 34.6,
           "G": 85.2,
           "E": null
         },
-        "daily_index": 66.7,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
+        "daily_index": 66.8,
+        "activity_points": 0.26,
+        "event_count": 1,
+        "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 56,
-        "cohort_rank": 33,
+        "t100_rank": 54,
+        "cohort_rank": 32,
         "waiting_rank": null
       },
       {
@@ -3089,8 +3066,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 62,
-        "cohort_rank": 34,
+        "t100_rank": 61,
+        "cohort_rank": 33,
         "waiting_rank": null
       },
       {
@@ -3112,8 +3089,8 @@
         "event_count": 13,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 65,
-        "cohort_rank": 35,
+        "t100_rank": 64,
+        "cohort_rank": 34,
         "waiting_rank": null
       },
       {
@@ -3135,8 +3112,8 @@
         "event_count": 6,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 66,
-        "cohort_rank": 36,
+        "t100_rank": 65,
+        "cohort_rank": 35,
         "waiting_rank": null
       },
       {
@@ -3146,7 +3123,7 @@
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 73.1,
+          "B": 72.9,
           "R": 52.9,
           "I": null,
           "D": 62.0,
@@ -3154,12 +3131,12 @@
           "E": null
         },
         "daily_index": 66.1,
-        "activity_points": 5.4,
-        "event_count": 21,
+        "activity_points": 5.15,
+        "event_count": 20,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 68,
-        "cohort_rank": 37,
+        "t100_rank": 67,
+        "cohort_rank": 36,
         "waiting_rank": null
       },
       {
@@ -3181,8 +3158,8 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 70,
-        "cohort_rank": 38,
+        "t100_rank": 69,
+        "cohort_rank": 37,
         "waiting_rank": null
       },
       {
@@ -3204,31 +3181,8 @@
         "event_count": 1,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 71,
-        "cohort_rank": 39,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-EFB5846DAFC5",
-        "name": "백석대학교",
-        "region": "충남",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 73.6,
-          "R": null,
-          "I": null,
-          "D": 49.0,
-          "G": 67.8,
-          "E": null
-        },
-        "daily_index": 65.6,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 72,
-        "cohort_rank": 40,
+        "t100_rank": 70,
+        "cohort_rank": 38,
         "waiting_rank": null
       },
       {
@@ -3250,31 +3204,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 73,
-        "cohort_rank": 41,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-4809B97797D6",
-        "name": "용인대학교",
-        "region": "경기",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 59.5,
-          "R": null,
-          "I": null,
-          "D": 41.6,
-          "G": 81.8,
-          "E": null
-        },
-        "daily_index": 65.4,
-        "activity_points": 0,
-        "event_count": 0,
-        "source_diversity": 0,
-        "trust": "B",
-        "t100_rank": 74,
-        "cohort_rank": 42,
+        "t100_rank": 71,
+        "cohort_rank": 39,
         "waiting_rank": null
       },
       {
@@ -3296,8 +3227,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 78,
-        "cohort_rank": 43,
+        "t100_rank": 75,
+        "cohort_rank": 40,
         "waiting_rank": null
       },
       {
@@ -3319,8 +3250,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 79,
-        "cohort_rank": 44,
+        "t100_rank": 76,
+        "cohort_rank": 41,
         "waiting_rank": null
       },
       {
@@ -3342,8 +3273,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 80,
-        "cohort_rank": 45,
+        "t100_rank": 77,
+        "cohort_rank": 42,
         "waiting_rank": null
       },
       {
@@ -3365,8 +3296,31 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 81,
-        "cohort_rank": 46,
+        "t100_rank": 78,
+        "cohort_rank": 43,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-8995A9FB636E",
+        "name": "아주대학교",
+        "region": "경기",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 73.6,
+          "R": 53.5,
+          "I": 50.6,
+          "D": 70.7,
+          "G": 80.6,
+          "E": null
+        },
+        "daily_index": 64.9,
+        "activity_points": 4.44,
+        "event_count": 17,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 79,
+        "cohort_rank": 44,
         "waiting_rank": null
       },
       {
@@ -3388,8 +3342,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 83,
-        "cohort_rank": 47,
+        "t100_rank": 81,
+        "cohort_rank": 45,
         "waiting_rank": null
       },
       {
@@ -3411,8 +3365,8 @@
         "event_count": 9,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 84,
-        "cohort_rank": 48,
+        "t100_rank": 82,
+        "cohort_rank": 46,
         "waiting_rank": null
       },
       {
@@ -3434,8 +3388,8 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 85,
-        "cohort_rank": 49,
+        "t100_rank": 83,
+        "cohort_rank": 47,
         "waiting_rank": null
       },
       {
@@ -3457,8 +3411,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 86,
-        "cohort_rank": 50,
+        "t100_rank": 84,
+        "cohort_rank": 48,
         "waiting_rank": null
       },
       {
@@ -3480,54 +3434,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 87,
-        "cohort_rank": 51,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-46FC34D4A2B0",
-        "name": "고려대학교",
-        "region": "서울",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 71.2,
-          "R": 57.0,
-          "I": 50.6,
-          "D": 57.1,
-          "G": 82.2,
-          "E": null
-        },
-        "daily_index": 64.3,
-        "activity_points": 7.47,
-        "event_count": 30,
-        "source_diversity": 1,
-        "trust": "B",
-        "t100_rank": 88,
-        "cohort_rank": 52,
-        "waiting_rank": null
-      },
-      {
-        "university_id": "UNI-8995A9FB636E",
-        "name": "아주대학교",
-        "region": "경기",
-        "school_kind": "대학",
-        "school_type": "대학교",
-        "dims": {
-          "B": 73.5,
-          "R": 51.5,
-          "I": 50.6,
-          "D": 70.7,
-          "G": 80.6,
-          "E": null
-        },
-        "daily_index": 64.3,
-        "activity_points": 3.9,
-        "event_count": 15,
-        "source_diversity": 1,
-        "trust": "B",
-        "t100_rank": 89,
-        "cohort_rank": 53,
+        "t100_rank": 85,
+        "cohort_rank": 49,
         "waiting_rank": null
       },
       {
@@ -3549,8 +3457,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 90,
-        "cohort_rank": 54,
+        "t100_rank": 86,
+        "cohort_rank": 50,
         "waiting_rank": null
       },
       {
@@ -3572,8 +3480,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 91,
-        "cohort_rank": 55,
+        "t100_rank": 87,
+        "cohort_rank": 51,
         "waiting_rank": null
       },
       {
@@ -3595,8 +3503,8 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 92,
-        "cohort_rank": 56,
+        "t100_rank": 88,
+        "cohort_rank": 52,
         "waiting_rank": null
       },
       {
@@ -3618,8 +3526,54 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 96,
-        "cohort_rank": 57,
+        "t100_rank": 92,
+        "cohort_rank": 53,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-E77357DDB344",
+        "name": "건양대학교",
+        "region": "대전",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 45.5,
+          "R": 51.5,
+          "I": null,
+          "D": 53.8,
+          "G": 96.2,
+          "E": null
+        },
+        "daily_index": 63.3,
+        "activity_points": 1.37,
+        "event_count": 5,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 94,
+        "cohort_rank": 54,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-C6E10A3A549E",
+        "name": "동국대학교",
+        "region": "서울",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 85.8,
+          "R": 51.5,
+          "I": null,
+          "D": 52.9,
+          "G": 65.3,
+          "E": null
+        },
+        "daily_index": 63.0,
+        "activity_points": 0.74,
+        "event_count": 3,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 95,
+        "cohort_rank": 55,
         "waiting_rank": null
       },
       {
@@ -3641,8 +3595,8 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 98,
-        "cohort_rank": 58,
+        "t100_rank": 96,
+        "cohort_rank": 56,
         "waiting_rank": null
       },
       {
@@ -3664,6 +3618,52 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
+        "t100_rank": 97,
+        "cohort_rank": 57,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-AE7FD5EB8E38",
+        "name": "대구한의대학교",
+        "region": "경북",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 64.7,
+          "R": 57.0,
+          "I": 53.0,
+          "D": 61.1,
+          "G": 74.4,
+          "E": null
+        },
+        "daily_index": 62.2,
+        "activity_points": 3.81,
+        "event_count": 17,
+        "source_diversity": 1,
+        "trust": "B",
+        "t100_rank": 98,
+        "cohort_rank": 58,
+        "waiting_rank": null
+      },
+      {
+        "university_id": "UNI-6B13D4448273",
+        "name": "연세대학교(미래)",
+        "region": "강원",
+        "school_kind": "대학",
+        "school_type": "대학교",
+        "dims": {
+          "B": 73.3,
+          "R": null,
+          "I": null,
+          "D": 73.8,
+          "G": 47.9,
+          "E": null
+        },
+        "daily_index": 62.1,
+        "activity_points": 0,
+        "event_count": 0,
+        "source_diversity": 0,
+        "trust": "B",
         "t100_rank": 99,
         "cohort_rank": 59,
         "waiting_rank": null
@@ -3675,7 +3675,7 @@
         "school_kind": "대학",
         "school_type": "대학교",
         "dims": {
-          "B": 86.3,
+          "B": 86.2,
           "R": 53.0,
           "I": 50.6,
           "D": 49.2,
@@ -3683,8 +3683,8 @@
           "E": null
         },
         "daily_index": 61.9,
-        "activity_points": 2.96,
-        "event_count": 12,
+        "activity_points": 2.71,
+        "event_count": 11,
         "source_diversity": 1,
         "trust": "B",
         "t100_rank": 100,
@@ -4011,7 +4011,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 30,
+        "t100_rank": 31,
         "cohort_rank": 14,
         "waiting_rank": null
       },
@@ -4034,7 +4034,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 31,
+        "t100_rank": 32,
         "cohort_rank": 15,
         "waiting_rank": null
       },
@@ -4080,7 +4080,7 @@
         "event_count": 28,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 41,
+        "t100_rank": 39,
         "cohort_rank": 17,
         "waiting_rank": null
       },
@@ -4103,7 +4103,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 42,
+        "t100_rank": 40,
         "cohort_rank": 18,
         "waiting_rank": null
       },
@@ -4126,7 +4126,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 44,
+        "t100_rank": 42,
         "cohort_rank": 19,
         "waiting_rank": null
       },
@@ -4137,19 +4137,19 @@
         "school_kind": "전문대학",
         "school_type": "전문대학",
         "dims": {
-          "B": 64.2,
+          "B": 64.4,
           "R": null,
           "I": null,
           "D": 65.3,
           "G": 71.3,
           "E": null
         },
-        "daily_index": 67.6,
-        "activity_points": 0.25,
-        "event_count": 1,
+        "daily_index": 67.7,
+        "activity_points": 0.5,
+        "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 46,
+        "t100_rank": 44,
         "cohort_rank": 20,
         "waiting_rank": null
       },
@@ -4172,7 +4172,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 52,
+        "t100_rank": 51,
         "cohort_rank": 21,
         "waiting_rank": null
       },
@@ -4195,7 +4195,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 53,
+        "t100_rank": 52,
         "cohort_rank": 22,
         "waiting_rank": null
       },
@@ -4241,7 +4241,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 57,
+        "t100_rank": 56,
         "cohort_rank": 24,
         "waiting_rank": null
       },
@@ -4264,7 +4264,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 58,
+        "t100_rank": 57,
         "cohort_rank": 25,
         "waiting_rank": null
       },
@@ -4287,7 +4287,7 @@
         "event_count": 3,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 59,
+        "t100_rank": 58,
         "cohort_rank": 26,
         "waiting_rank": null
       },
@@ -4310,7 +4310,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 60,
+        "t100_rank": 59,
         "cohort_rank": 27,
         "waiting_rank": null
       },
@@ -4333,7 +4333,7 @@
         "event_count": 8,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 61,
+        "t100_rank": 60,
         "cohort_rank": 28,
         "waiting_rank": null
       },
@@ -4356,7 +4356,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 63,
+        "t100_rank": 62,
         "cohort_rank": 29,
         "waiting_rank": null
       },
@@ -4379,7 +4379,7 @@
         "event_count": 4,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 64,
+        "t100_rank": 63,
         "cohort_rank": 30,
         "waiting_rank": null
       },
@@ -4402,7 +4402,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 67,
+        "t100_rank": 66,
         "cohort_rank": 31,
         "waiting_rank": null
       },
@@ -4425,7 +4425,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 69,
+        "t100_rank": 68,
         "cohort_rank": 32,
         "waiting_rank": null
       },
@@ -4448,7 +4448,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 75,
+        "t100_rank": 72,
         "cohort_rank": 33,
         "waiting_rank": null
       },
@@ -4471,7 +4471,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 76,
+        "t100_rank": 73,
         "cohort_rank": 34,
         "waiting_rank": null
       },
@@ -4494,7 +4494,7 @@
         "event_count": 0,
         "source_diversity": 0,
         "trust": "B",
-        "t100_rank": 77,
+        "t100_rank": 74,
         "cohort_rank": 35,
         "waiting_rank": null
       },
@@ -4517,7 +4517,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 82,
+        "t100_rank": 80,
         "cohort_rank": 36,
         "waiting_rank": null
       },
@@ -4540,7 +4540,7 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 93,
+        "t100_rank": 89,
         "cohort_rank": 37,
         "waiting_rank": null
       },
@@ -4563,7 +4563,7 @@
         "event_count": 5,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 94,
+        "t100_rank": 90,
         "cohort_rank": 38,
         "waiting_rank": null
       },
@@ -4586,7 +4586,7 @@
         "event_count": 1,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 95,
+        "t100_rank": 91,
         "cohort_rank": 39,
         "waiting_rank": null
       },
@@ -4609,7 +4609,7 @@
         "event_count": 2,
         "source_diversity": 1,
         "trust": "B",
-        "t100_rank": 97,
+        "t100_rank": 93,
         "cohort_rank": 40,
         "waiting_rank": null
       }
@@ -4709,29 +4709,6 @@
       "waiting_rank": 4
     },
     {
-      "university_id": "UNI-2BE2A03BFF78",
-      "name": "국립목포대학교",
-      "region": "전남광주",
-      "school_kind": "대학",
-      "school_type": "대학교",
-      "dims": {
-        "B": 43.4,
-        "R": null,
-        "I": null,
-        "D": 69.7,
-        "G": 73.7,
-        "E": null
-      },
-      "daily_index": 62.7,
-      "activity_points": 0,
-      "event_count": 0,
-      "source_diversity": 0,
-      "trust": "B",
-      "t100_rank": null,
-      "cohort_rank": null,
-      "waiting_rank": 5
-    },
-    {
       "university_id": "UNI-15C1B71C7398",
       "name": "문경대학교",
       "region": "경북",
@@ -4752,53 +4729,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 6
-    },
-    {
-      "university_id": "UNI-AE7FD5EB8E38",
-      "name": "대구한의대학교",
-      "region": "경북",
-      "school_kind": "대학",
-      "school_type": "대학교",
-      "dims": {
-        "B": 64.7,
-        "R": 57.0,
-        "I": 53.0,
-        "D": 61.1,
-        "G": 74.4,
-        "E": null
-      },
-      "daily_index": 62.2,
-      "activity_points": 3.81,
-      "event_count": 17,
-      "source_diversity": 1,
-      "trust": "B",
-      "t100_rank": null,
-      "cohort_rank": null,
-      "waiting_rank": 7
-    },
-    {
-      "university_id": "UNI-6B13D4448273",
-      "name": "연세대학교(미래)",
-      "region": "강원",
-      "school_kind": "대학",
-      "school_type": "대학교",
-      "dims": {
-        "B": 73.3,
-        "R": null,
-        "I": null,
-        "D": 73.8,
-        "G": 47.9,
-        "E": null
-      },
-      "daily_index": 62.1,
-      "activity_points": 0,
-      "event_count": 0,
-      "source_diversity": 0,
-      "trust": "B",
-      "t100_rank": null,
-      "cohort_rank": null,
-      "waiting_rank": 8
+      "waiting_rank": 5
     },
     {
       "university_id": "UNI-03B848DFFC24",
@@ -4821,7 +4752,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 9
+      "waiting_rank": 6
     },
     {
       "university_id": "UNI-E4D438FA9FE3",
@@ -4844,7 +4775,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 10
+      "waiting_rank": 7
     },
     {
       "university_id": "UNI-EB7E1F7D8503",
@@ -4867,7 +4798,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 11
+      "waiting_rank": 8
     },
     {
       "university_id": "UNI-DD617A0F138B",
@@ -4890,30 +4821,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 12
-    },
-    {
-      "university_id": "UNI-797AF847B185",
-      "name": "유원대학교",
-      "region": "충북",
-      "school_kind": "대학",
-      "school_type": "대학교",
-      "dims": {
-        "B": 36.2,
-        "R": null,
-        "I": null,
-        "D": 56.2,
-        "G": 83.3,
-        "E": null
-      },
-      "daily_index": 61.6,
-      "activity_points": 0,
-      "event_count": 0,
-      "source_diversity": 0,
-      "trust": "B",
-      "t100_rank": null,
-      "cohort_rank": null,
-      "waiting_rank": 13
+      "waiting_rank": 9
     },
     {
       "university_id": "UNI-4A1CE1B52587",
@@ -4936,7 +4844,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 14
+      "waiting_rank": 10
     },
     {
       "university_id": "UNI-9D9CED4645AA",
@@ -4959,7 +4867,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 15
+      "waiting_rank": 11
     },
     {
       "university_id": "UNI-3D61FF957E87",
@@ -4982,7 +4890,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 16
+      "waiting_rank": 12
     },
     {
       "university_id": "UNI-30257DF07339",
@@ -5005,7 +4913,53 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 17
+      "waiting_rank": 13
+    },
+    {
+      "university_id": "UNI-EFB5846DAFC5",
+      "name": "백석대학교",
+      "region": "충남",
+      "school_kind": "대학",
+      "school_type": "대학교",
+      "dims": {
+        "B": 74.2,
+        "R": 51.5,
+        "I": null,
+        "D": 49.0,
+        "G": 69.0,
+        "E": null
+      },
+      "daily_index": 61.0,
+      "activity_points": 1.64,
+      "event_count": 6,
+      "source_diversity": 1,
+      "trust": "B",
+      "t100_rank": null,
+      "cohort_rank": null,
+      "waiting_rank": 14
+    },
+    {
+      "university_id": "UNI-4809B97797D6",
+      "name": "용인대학교",
+      "region": "경기",
+      "school_kind": "대학",
+      "school_type": "대학교",
+      "dims": {
+        "B": 59.9,
+        "R": 51.9,
+        "I": null,
+        "D": 41.6,
+        "G": 82.9,
+        "E": null
+      },
+      "daily_index": 61.0,
+      "activity_points": 1.37,
+      "event_count": 5,
+      "source_diversity": 1,
+      "trust": "B",
+      "t100_rank": null,
+      "cohort_rank": null,
+      "waiting_rank": 15
     },
     {
       "university_id": "UNI-38EF54B6A3B7",
@@ -5028,7 +4982,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 18
+      "waiting_rank": 16
     },
     {
       "university_id": "UNI-0BF2035698EC",
@@ -5051,7 +5005,7 @@
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,
-      "waiting_rank": 19
+      "waiting_rank": 17
     },
     {
       "university_id": "UNI-F1E588AF9BB1",
@@ -5071,6 +5025,52 @@
       "activity_points": 0,
       "event_count": 0,
       "source_diversity": 0,
+      "trust": "B",
+      "t100_rank": null,
+      "cohort_rank": null,
+      "waiting_rank": 18
+    },
+    {
+      "university_id": "UNI-1BA918976754",
+      "name": "한국폴리텍 IV 대학 아산캠퍼스",
+      "region": "충남",
+      "school_kind": "전문대학",
+      "school_type": "기능대학",
+      "dims": {
+        "B": 30.3,
+        "R": null,
+        "I": null,
+        "D": 69.6,
+        "G": 78.7,
+        "E": null
+      },
+      "daily_index": 60.5,
+      "activity_points": 0,
+      "event_count": 0,
+      "source_diversity": 0,
+      "trust": "B",
+      "t100_rank": null,
+      "cohort_rank": null,
+      "waiting_rank": 19
+    },
+    {
+      "university_id": "UNI-8616F689496B",
+      "name": "울산과학대학교",
+      "region": "울산",
+      "school_kind": "전문대학",
+      "school_type": "전문대학",
+      "dims": {
+        "B": 84.1,
+        "R": 51.5,
+        "I": null,
+        "D": 47.9,
+        "G": 59.0,
+        "E": null
+      },
+      "daily_index": 60.1,
+      "activity_points": 1.28,
+      "event_count": 5,
+      "source_diversity": 1,
       "trust": "B",
       "t100_rank": null,
       "cohort_rank": null,

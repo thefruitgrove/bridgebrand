@@ -9,12 +9,12 @@
     "score_computed": 100,
     "publication_eligible": 77,
     "t100_generated": 100,
-    "t100_published": 0
+    "t100_published": 100
   },
   "largest_loss": {
-    "from": "t100_generated",
-    "to": "t100_published",
-    "count": 100
+    "from": "score_computed",
+    "to": "publication_eligible",
+    "count": 23
   },
   "eligibility_exclusion_reasons": {
     "confidence_below_gate": 19,
@@ -34,12 +34,12 @@
     "E": 3
   },
   "t100_coverage_goal": 100,
-  "t100_coverage_gap": 100,
+  "t100_coverage_gap": 0,
   "recovery_priority": [
     "R/D/E source-family coverage",
     "confidence below gate",
     "insufficient source families"
   ],
   "stale_generated_rows": 23,
-  "status": "warning"
+  "status": "ok"
 }

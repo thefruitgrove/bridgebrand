@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T23:12:19.809407+09:00",
+  "checked_at": "2026-12-03T01:23:41.360602+09:00",
   "review": {
     "GOV-C02": {
       "status": "review",
@@ -20,11 +20,6 @@
       "reason": "homepage_redirect_requires_review",
       "homepage": "https://www.sejong.go.kr"
     },
-    "GOV-C09": {
-      "status": "review",
-      "homepage": "https://www.gg.go.kr",
-      "reason": "TimeoutError"
-    },
     "GOV-C10": {
       "status": "review",
       "homepage": "https://www.provin.gangwon.kr",
@@ -34,11 +29,6 @@
       "status": "review",
       "homepage": "https://www.chungbuk.go.kr",
       "reason": "RemoteDisconnected"
-    },
-    "GOV-C15": {
-      "status": "review",
-      "homepage": "https://www.gb.go.kr",
-      "reason": "TimeoutError"
     },
     "GOV-C16": {
       "status": "review",
