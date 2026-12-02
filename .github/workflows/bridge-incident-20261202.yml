@@ -1,0 +1,72 @@
+name: BRIDGE 2026-12-02 One-Time Recovery Dispatch
+on:
+  push:
+    branches:
+      - ops/dec02-safe-dispatch
+    paths:
+      - .github/workflows/bridge-incident-20261202.yml
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TZ: Asia/Seoul
+    steps:
+      - name: Strict current-date KST recovery gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import datetime as dt,os
+          from zoneinfo import ZoneInfo
+          now=dt.datetime.now(ZoneInfo("Asia/Seoul"))
+          if now.date().isoformat()!="2026-12-02":
+              raise SystemExit("DENIED: Date not 2026-12-02 in Seoul")
+          if os.environ["GITHUB_REPOSITORY"]!="thefruitgrove/bridgebrand":
+              raise SystemExit("DENIED: wrong repository")
+          print("Eligible current KST day:",now.date().isoformat())
+          PY
+      - name: Read-only verification of latest snapshot and active runs
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/contents/site/data/latest.json?ref=main" --jq '.content' | base64 --decode > /tmp/bridge-latest-incident.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/runs?per_page=100" > /tmp/bridge-daily-runs.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-recover-publish.yml/runs?per_page=100" > /tmp/bridge-recovery-runs.json
+          python - <<'PY'
+          import datetime as dt,json
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          day="2026-12-02"
+          snap=json.loads(Path("/tmp/bridge-latest-incident.json").read_text())
+          if snap.get("asOfDate")==day:
+              raise SystemExit("DENIED: Dec02 publication already exists")
+          if snap.get("asOfDate")!="2026-12-01" or snap.get("recordCount")!=400 or snap.get("dataStatus")!="published" or len(snap.get("rankings",[]))!=400:
+              raise SystemExit("DENIED: unexpected or incomplete prior snapshot")
+          for label in ("daily","recovery"):
+              runs=json.loads(Path("/tmp/bridge-"+label+"-runs.json").read_text()).get("workflow_runs")
+              if not isinstance(runs,list):
+                  raise SystemExit("DENIED: workflow history unavailable")
+              for run in runs:
+                  if run.get("head_branch")!="main":continue
+                  if run.get("status") in ("queued","in_progress","waiting","requested","pending"):
+                      raise SystemExit("DENIED: existing production job active")
+                  created=run.get("created_at")
+                  if not created:raise SystemExit("DENIED: missing timestamp")
+                  stamp=dt.datetime.fromisoformat(created.replace("Z","+00:00")).astimezone(ZoneInfo("Asia/Seoul"))
+                  if stamp.date().isoformat()==day:
+                      raise SystemExit("DENIED: production job already attempted on Dec02")
+          print("SAFE: prior snapshot dated Dec01, full published 400, no Dec02 job")
+          PY
+      - name: Dispatch dated daily workflow without editing production data
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/dispatches" -f ref=main -f 'inputs[as_of_date]=2026-12-02'
+          echo "REQUESTED: BRIDGE Daily Pipeline for KST 2026-12-02, original main workflow"
