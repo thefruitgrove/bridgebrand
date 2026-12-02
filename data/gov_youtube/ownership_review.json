@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T18:36:49.855575+09:00",
+  "checked_at": "2026-12-02T23:12:19.809407+09:00",
   "review": {
     "GOV-C02": {
       "status": "review",
@@ -34,6 +34,11 @@
       "status": "review",
       "homepage": "https://www.chungbuk.go.kr",
       "reason": "RemoteDisconnected"
+    },
+    "GOV-C15": {
+      "status": "review",
+      "homepage": "https://www.gb.go.kr",
+      "reason": "TimeoutError"
     },
     "GOV-C16": {
       "status": "review",

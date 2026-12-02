@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-01",
+  "as_of_date": "2026-12-02",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M08": {
-      "channel_id": "UCexUyFaq9YH7XJfCQzVR_jg",
-      "title": "교육부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M09": {
       "channel_id": "UCVJYk1n9MdioVVTl4Ne9Zjg",
@@ -30,6 +25,11 @@
     "GOV-M12": {
       "channel_id": "UCBjpRptiBC74ZGkAuSy6HWA",
       "title": "통상라운지",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M13": {
+      "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
+      "title": "보건복지부TV",
       "reason": "awaiting_human_verification"
     }
   }
