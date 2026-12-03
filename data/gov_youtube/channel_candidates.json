@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-03",
+  "as_of_date": "2026-12-04",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M10": {
-      "channel_id": "UCXXA3M3rNQ1NTJZyUJOekPw",
-      "title": "문화체육관광부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M11": {
       "channel_id": "UC014CTCdGJzeQfJtxnnMyjQ",
@@ -30,6 +25,11 @@
     "GOV-M14": {
       "channel_id": "UCcyXjAdiepuKgmJO2C2fEmA",
       "title": "기후에너지환경부",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M15": {
+      "channel_id": "UC_fFLoUU8NzaZ0G7jlE1DQA",
+      "title": "고용노동부",
       "reason": "awaiting_human_verification"
     }
   }
