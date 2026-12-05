@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-04",
+  "as_of_date": "2026-12-05",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M11": {
-      "channel_id": "UC014CTCdGJzeQfJtxnnMyjQ",
-      "title": "농림축산식품부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M12": {
       "channel_id": "UCBjpRptiBC74ZGkAuSy6HWA",
@@ -30,6 +25,11 @@
     "GOV-M15": {
       "channel_id": "UC_fFLoUU8NzaZ0G7jlE1DQA",
       "title": "고용노동부",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M16": {
+      "channel_id": "UCZPJio1pgWeSOx5QeIonoXg",
+      "title": "남성가족부",
       "reason": "awaiting_human_verification"
     }
   }
