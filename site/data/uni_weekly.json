@@ -2,7 +2,7 @@
   "schema_version": "UNI-4.3",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "closed_days": 4,
+  "closed_days": 5,
   "entities": [
     {
       "university_id": "UNI-97EB7A1A604D",
@@ -17,7 +17,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -34,26 +34,26 @@
         "E": null
       },
       "activity_points": 0.77,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 3
     },
     {
       "university_id": "UNI-62C47798B1F4",
       "name": "강동대학교",
-      "weekly_index": 65.5,
+      "weekly_index": 65.8,
       "dims": {
         "B": 53.6,
         "R": 48.5,
         "I": null,
         "D": 50.3,
-        "G": 85.7,
+        "G": 85.8,
         "E": null
       },
-      "activity_points": 3.72,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 8
+      "activity_points": 4.34,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-1B63567ECAD1",
@@ -68,7 +68,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -85,7 +85,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -101,25 +101,25 @@
         "G": 11.8,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.25,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-29C22820E981",
       "name": "거제대학교",
-      "weekly_index": 71.9,
+      "weekly_index": 72.2,
       "dims": {
-        "B": 72.0,
+        "B": 71.9,
         "R": 51.5,
         "I": null,
         "D": 74.2,
-        "G": 75.3,
+        "G": 75.2,
         "E": null
       },
       "activity_points": 4.3,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
@@ -136,7 +136,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -153,7 +153,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -170,7 +170,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -187,14 +187,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-1514C081515F",
       "name": "경민대학교",
-      "weekly_index": 47.9,
+      "weekly_index": 47.8,
       "dims": {
         "B": 77.1,
         "R": 51.5,
@@ -204,31 +204,31 @@
         "E": null
       },
       "activity_points": 0.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-A3FA63129C41",
       "name": "경복대학교",
-      "weekly_index": 72.0,
+      "weekly_index": 71.5,
       "dims": {
         "B": 72.4,
-        "R": 53.3,
+        "R": 53.2,
         "I": 53.0,
         "D": 61.9,
-        "G": 95.0,
+        "G": 94.5,
         "E": null
       },
-      "activity_points": 13.51,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 10
+      "activity_points": 15.53,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 12
     },
     {
       "university_id": "UNI-08E88093C330",
       "name": "경북과학대학교",
-      "weekly_index": 71.4,
+      "weekly_index": 71.3,
       "dims": {
         "B": 55.7,
         "R": null,
@@ -238,7 +238,7 @@
         "E": null
       },
       "activity_points": 0.75,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -255,42 +255,42 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-2DA0096550AF",
       "name": "경북보건대학교",
-      "weekly_index": 69.0,
+      "weekly_index": 69.3,
       "dims": {
         "B": 62.9,
         "R": 53.0,
         "I": null,
         "D": 71.3,
-        "G": 76.1,
+        "G": 76.0,
         "E": null
       },
       "activity_points": 2.4,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-BBC1F3DC804E",
       "name": "경북전문대학교",
-      "weekly_index": 65.5,
+      "weekly_index": 66.4,
       "dims": {
         "B": 47.7,
         "R": 51.7,
         "I": null,
         "D": 63.3,
-        "G": 91.3,
+        "G": 91.1,
         "E": null
       },
-      "activity_points": 5.51,
-      "observed_days": 4,
-      "mention_days": 4,
+      "activity_points": 6.03,
+      "observed_days": 5,
+      "mention_days": 5,
       "source_diversity": 6
     },
     {
@@ -306,24 +306,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-7999A559983E",
       "name": "계명문화대학교",
-      "weekly_index": 36.8,
+      "weekly_index": 36.5,
       "dims": {
         "B": 55.2,
         "R": 51.5,
         "I": null,
         "D": 55.5,
-        "G": 10.4,
+        "G": 10.3,
         "E": null
       },
       "activity_points": 1.36,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -340,7 +340,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -357,7 +357,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -374,25 +374,25 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-A93264A18430",
       "name": "구미대학교",
-      "weekly_index": 66.3,
+      "weekly_index": 66.6,
       "dims": {
         "B": 64.4,
         "R": 51.5,
         "I": null,
         "D": 65.3,
-        "G": 71.6,
+        "G": 71.5,
         "E": null
       },
-      "activity_points": 2.69,
-      "observed_days": 4,
-      "mention_days": 3,
+      "activity_points": 2.94,
+      "observed_days": 5,
+      "mention_days": 4,
       "source_diversity": 6
     },
     {
@@ -408,7 +408,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -425,7 +425,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -442,7 +442,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -459,7 +459,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -476,7 +476,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -493,24 +493,24 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-C9A8CE40391C",
       "name": "김해대학교",
-      "weekly_index": 73.4,
+      "weekly_index": 73.9,
       "dims": {
-        "B": 66.2,
+        "B": 66.1,
         "R": 51.9,
         "I": 50.6,
         "D": 77.4,
-        "G": 83.5,
+        "G": 83.4,
         "E": null
       },
       "activity_points": 2.39,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 1
     },
@@ -527,7 +527,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -536,7 +536,7 @@
       "name": "농협대학교",
       "weekly_index": 85.6,
       "dims": {
-        "B": 77.7,
+        "B": 77.6,
         "R": null,
         "I": null,
         "D": 72.3,
@@ -544,7 +544,7 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -561,31 +561,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-7B94411E896B",
       "name": "대구공업대학교",
-      "weekly_index": 44.0,
+      "weekly_index": 43.7,
       "dims": {
-        "B": 47.9,
+        "B": 47.8,
         "R": 56.0,
         "I": null,
         "D": 65.9,
-        "G": 27.6,
+        "G": 27.5,
         "E": null
       },
       "activity_points": 2.78,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-E375DD6EA6F2",
       "name": "대구과학대학교",
-      "weekly_index": 60.8,
+      "weekly_index": 61.2,
       "dims": {
         "B": 67.2,
         "R": 52.2,
@@ -595,7 +595,7 @@
         "E": null
       },
       "activity_points": 2.31,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 4
     },
@@ -612,16 +612,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-F4B7D13135F4",
       "name": "대구보건대학교",
-      "weekly_index": 62.7,
+      "weekly_index": 63.3,
       "dims": {
-        "B": 61.1,
+        "B": 61.0,
         "R": 52.9,
         "I": null,
         "D": 52.3,
@@ -629,16 +629,16 @@
         "E": null
       },
       "activity_points": 6.36,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 12
     },
     {
       "university_id": "UNI-0BAB98DFC296",
       "name": "대덕대학교",
-      "weekly_index": 46.4,
+      "weekly_index": 46.3,
       "dims": {
-        "B": 46.5,
+        "B": 46.4,
         "R": null,
         "I": null,
         "D": 64.8,
@@ -646,7 +646,7 @@
         "E": null
       },
       "activity_points": 1.02,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -663,42 +663,42 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-6A2A49896F2D",
       "name": "대림대학교",
-      "weekly_index": 66.7,
+      "weekly_index": 67.3,
       "dims": {
-        "B": 66.3,
+        "B": 66.2,
         "R": 51.5,
         "I": null,
         "D": 39.1,
-        "G": 88.5,
+        "G": 88.4,
         "E": null
       },
       "activity_points": 1.37,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-322EE15816A9",
       "name": "대원대학교",
-      "weekly_index": 65.0,
+      "weekly_index": 63.9,
       "dims": {
         "B": 55.5,
         "R": 51.9,
         "I": null,
         "D": 53.6,
-        "G": 80.9,
-        "E": null
+        "G": 80.7,
+        "E": 51.3
       },
-      "activity_points": 1.74,
-      "observed_days": 4,
-      "mention_days": 2,
+      "activity_points": 2.59,
+      "observed_days": 5,
+      "mention_days": 3,
       "source_diversity": 1
     },
     {
@@ -714,14 +714,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-5F98CF7DF0D4",
       "name": "대전보건대학교",
-      "weekly_index": 57.5,
+      "weekly_index": 57.6,
       "dims": {
         "B": 62.3,
         "R": 51.5,
@@ -731,7 +731,7 @@
         "E": null
       },
       "activity_points": 1.01,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -748,24 +748,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-DED32117548E",
       "name": "동남보건대학교",
-      "weekly_index": 63.4,
+      "weekly_index": 63.7,
       "dims": {
         "B": 86.8,
         "R": 53.2,
         "I": null,
         "D": 32.8,
-        "G": 66.3,
+        "G": 66.2,
         "E": null
       },
       "activity_points": 4.06,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 3
     },
@@ -782,24 +782,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-3F092C35F8B1",
       "name": "동서울대학교",
-      "weekly_index": 38.5,
+      "weekly_index": 38.2,
       "dims": {
         "B": 65.1,
         "R": 51.9,
         "I": null,
         "D": 24.9,
-        "G": 22.2,
+        "G": 22.1,
         "E": null
       },
       "activity_points": 0.85,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -816,7 +816,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -833,7 +833,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -850,7 +850,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -867,7 +867,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -884,7 +884,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -901,31 +901,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-A78F7C008A0A",
       "name": "동의과학대학교",
-      "weekly_index": 61.7,
+      "weekly_index": 61.1,
       "dims": {
         "B": 77.6,
-        "R": 52.2,
-        "I": 50.9,
+        "R": 52.0,
+        "I": 50.8,
         "D": 65.6,
-        "G": 56.2,
+        "G": 56.0,
         "E": null
       },
-      "activity_points": 4.51,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 5
+      "activity_points": 5.16,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 6
     },
     {
       "university_id": "UNI-80BAEE6D7C5A",
       "name": "두원공과대학교",
-      "weekly_index": 46.9,
+      "weekly_index": 46.7,
       "dims": {
         "B": 59.0,
         "R": 53.0,
@@ -935,7 +935,7 @@
         "E": null
       },
       "activity_points": 1.17,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -952,7 +952,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -969,7 +969,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -986,7 +986,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -999,13 +999,13 @@
         "R": null,
         "I": null,
         "D": 69.3,
-        "G": 80.6,
+        "G": 80.5,
         "E": null
       },
-      "activity_points": 1.38,
-      "observed_days": 4,
-      "mention_days": 2,
-      "source_diversity": 2
+      "activity_points": 1.64,
+      "observed_days": 5,
+      "mention_days": 3,
+      "source_diversity": 3
     },
     {
       "university_id": "UNI-869947954EA6",
@@ -1020,24 +1020,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-C6659E0020A3",
       "name": "백석문화대학교",
-      "weekly_index": 54.5,
+      "weekly_index": 54.6,
       "dims": {
-        "B": 78.3,
+        "B": 78.2,
         "R": 51.5,
         "I": null,
         "D": 49.7,
-        "G": 40.2,
+        "G": 40.1,
         "E": null
       },
       "activity_points": 2.74,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 6
     },
@@ -1054,7 +1054,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1071,7 +1071,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1088,7 +1088,7 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -1105,7 +1105,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1122,7 +1122,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1139,7 +1139,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1148,17 +1148,17 @@
       "name": "부천대학교",
       "weekly_index": 56.1,
       "dims": {
-        "B": 85.3,
+        "B": 85.4,
         "R": null,
         "I": null,
         "D": 52.3,
         "G": 36.2,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.52,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 2
     },
     {
       "university_id": "UNI-7FEB07BB814F",
@@ -1169,11 +1169,11 @@
         "R": null,
         "I": null,
         "D": 44.6,
-        "G": 73.9,
+        "G": 73.8,
         "E": null
       },
       "activity_points": 1.73,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 3
     },
@@ -1190,7 +1190,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1207,25 +1207,25 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-84DC8A935565",
       "name": "서영대학교",
-      "weekly_index": 58.7,
+      "weekly_index": 58.8,
       "dims": {
         "B": 68.3,
         "R": null,
         "I": null,
         "D": 36.5,
-        "G": 62.6,
+        "G": 62.8,
         "E": null
       },
-      "activity_points": 0.25,
-      "observed_days": 4,
-      "mention_days": 1,
+      "activity_points": 0.86,
+      "observed_days": 5,
+      "mention_days": 2,
       "source_diversity": 1
     },
     {
@@ -1241,7 +1241,7 @@
         "E": null
       },
       "activity_points": 0.67,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -1258,7 +1258,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1275,26 +1275,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-793B1F04139A",
       "name": "서정대학교",
-      "weekly_index": 64.9,
+      "weekly_index": 65.3,
       "dims": {
         "B": 73.5,
         "R": null,
         "I": 51.2,
         "D": 43.1,
-        "G": 73.9,
+        "G": 73.8,
         "E": null
       },
-      "activity_points": 5.13,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 12
+      "activity_points": 6.13,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 13
     },
     {
       "university_id": "UNI-F5C26CE765A4",
@@ -1309,24 +1309,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-91FC1F06D9A4",
       "name": "선린대학교",
-      "weekly_index": 66.3,
+      "weekly_index": 66.2,
       "dims": {
         "B": 45.5,
         "R": null,
         "I": null,
         "D": 55.7,
-        "G": 87.1,
+        "G": 87.0,
         "E": null
       },
       "activity_points": 2.66,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 9
     },
@@ -1343,7 +1343,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1360,7 +1360,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1377,24 +1377,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-F68EBB931115",
       "name": "송곡대학교",
-      "weekly_index": 67.3,
+      "weekly_index": 67.6,
       "dims": {
         "B": 67.5,
         "R": 51.5,
         "I": null,
         "D": 39.3,
-        "G": 84.9,
+        "G": 84.8,
         "E": null
       },
       "activity_points": 0.86,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -1411,7 +1411,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1428,7 +1428,7 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -1445,7 +1445,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1462,7 +1462,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1479,7 +1479,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1496,7 +1496,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1513,14 +1513,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-BA58E00351F2",
       "name": "신성대학교",
-      "weekly_index": 62.0,
+      "weekly_index": 62.3,
       "dims": {
         "B": 56.7,
         "R": 51.5,
@@ -1530,7 +1530,7 @@
         "E": null
       },
       "activity_points": 0.77,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 2
     },
@@ -1547,7 +1547,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1564,25 +1564,25 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-66694EE4717F",
       "name": "안동과학대학교",
-      "weekly_index": 63.3,
+      "weekly_index": 63.5,
       "dims": {
         "B": 40.5,
         "R": 52.0,
         "I": null,
         "D": 65.1,
-        "G": 82.1,
+        "G": 82.0,
         "E": null
       },
-      "activity_points": 1.48,
-      "observed_days": 4,
-      "mention_days": 2,
+      "activity_points": 1.74,
+      "observed_days": 5,
+      "mention_days": 3,
       "source_diversity": 2
     },
     {
@@ -1598,7 +1598,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1615,7 +1615,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1632,7 +1632,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1649,16 +1649,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-C1D23FB008B4",
       "name": "연암대학교",
-      "weekly_index": 69.0,
+      "weekly_index": 69.2,
       "dims": {
-        "B": 56.4,
+        "B": 56.3,
         "R": null,
         "I": null,
         "D": 79.8,
@@ -1666,7 +1666,7 @@
         "E": 55.3
       },
       "activity_points": 2.59,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 4
     },
@@ -1683,7 +1683,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1692,7 +1692,7 @@
       "name": "영남이공대학교",
       "weekly_index": 56.0,
       "dims": {
-        "B": 73.4,
+        "B": 73.3,
         "R": null,
         "I": 52.4,
         "D": 57.2,
@@ -1700,7 +1700,7 @@
         "E": 51.4
       },
       "activity_points": 1.99,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -1717,41 +1717,41 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-80E642C934B5",
       "name": "영진전문대학교",
-      "weekly_index": 58.4,
+      "weekly_index": 58.0,
       "dims": {
-        "B": 76.2,
-        "R": 54.8,
+        "B": 76.1,
+        "R": 54.1,
         "I": null,
         "D": 57.4,
-        "G": 48.7,
+        "G": 48.6,
         "E": null
       },
-      "activity_points": 10.05,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 15
+      "activity_points": 11.16,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 17
     },
     {
       "university_id": "UNI-E2432BE54B73",
       "name": "오산대학교",
-      "weekly_index": 58.9,
+      "weekly_index": 59.0,
       "dims": {
-        "B": 74.2,
+        "B": 74.1,
         "R": 53.0,
         "I": null,
         "D": 45.6,
-        "G": 55.4,
+        "G": 55.3,
         "E": null
       },
       "activity_points": 3.14,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 9
     },
@@ -1768,7 +1768,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1785,24 +1785,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-8616F689496B",
       "name": "울산과학대학교",
-      "weekly_index": 62.4,
+      "weekly_index": 62.9,
       "dims": {
-        "B": 84.1,
+        "B": 84.0,
         "R": 54.4,
         "I": null,
         "D": 48.1,
-        "G": 60.1,
+        "G": 59.9,
         "E": null
       },
       "activity_points": 7.59,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
@@ -1819,7 +1819,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1836,7 +1836,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1853,7 +1853,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1870,7 +1870,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1887,7 +1887,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1904,7 +1904,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1921,7 +1921,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1938,7 +1938,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1955,7 +1955,7 @@
         "E": null
       },
       "activity_points": 0.52,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 2
     },
@@ -1972,7 +1972,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -1989,7 +1989,7 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -2006,60 +2006,60 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-0BF2035698EC",
       "name": "전주비전대학교",
-      "weekly_index": 59.5,
+      "weekly_index": 59.7,
       "dims": {
-        "B": 60.0,
+        "B": 59.9,
         "R": 52.9,
         "I": 51.8,
         "D": 61.8,
-        "G": 61.0,
+        "G": 60.9,
         "E": null
       },
       "activity_points": 2.59,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-9176B01F9E3D",
       "name": "제주관광대학교",
-      "weekly_index": 64.2,
+      "weekly_index": 63.4,
       "dims": {
         "B": 40.7,
-        "R": 54.5,
+        "R": 53.0,
         "I": null,
         "D": 61.3,
-        "G": 85.7,
+        "G": 85.6,
         "E": null
       },
-      "activity_points": 2.4,
-      "observed_days": 4,
-      "mention_days": 1,
-      "source_diversity": 3
+      "activity_points": 3.16,
+      "observed_days": 5,
+      "mention_days": 2,
+      "source_diversity": 4
     },
     {
       "university_id": "UNI-B9ECE508208D",
       "name": "제주한라대학교",
-      "weekly_index": 36.2,
+      "weekly_index": 37.3,
       "dims": {
         "B": 29.1,
-        "R": null,
+        "R": 51.5,
         "I": null,
         "D": 40.2,
         "G": 39.6,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.5,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-03B848DFFC24",
@@ -2074,14 +2074,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-C41AE51CE04A",
       "name": "조선이공대학교",
-      "weekly_index": 35.3,
+      "weekly_index": 34.9,
       "dims": {
         "B": 46.1,
         "R": 51.5,
@@ -2091,7 +2091,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -2108,7 +2108,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2125,7 +2125,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2142,7 +2142,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2159,7 +2159,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2176,24 +2176,24 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-BC6482BBB3C5",
       "name": "춘해보건대학교",
-      "weekly_index": 72.4,
+      "weekly_index": 73.1,
       "dims": {
-        "B": 73.0,
+        "B": 72.9,
         "R": 55.8,
         "I": 50.6,
         "D": 50.3,
-        "G": 92.7,
+        "G": 92.6,
         "E": null
       },
       "activity_points": 4.58,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 6
     },
@@ -2210,7 +2210,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2227,25 +2227,25 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-5B538D749910",
       "name": "충북보건과학대학교",
-      "weekly_index": 59.3,
+      "weekly_index": 59.4,
       "dims": {
         "B": 69.0,
         "R": 51.5,
         "I": null,
         "D": 43.3,
-        "G": 61.8,
+        "G": 61.7,
         "E": null
       },
-      "activity_points": 1.63,
-      "observed_days": 4,
-      "mention_days": 3,
+      "activity_points": 1.89,
+      "observed_days": 5,
+      "mention_days": 4,
       "source_diversity": 4
     },
     {
@@ -2261,14 +2261,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-379745BE6F42",
       "name": "포항대학교",
-      "weekly_index": 48.9,
+      "weekly_index": 48.8,
       "dims": {
         "B": 41.2,
         "R": 54.5,
@@ -2278,7 +2278,7 @@
         "E": null
       },
       "activity_points": 1.53,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -2295,7 +2295,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2312,16 +2312,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-AE73BE7A79FF",
       "name": "한국농수산대학교",
-      "weekly_index": 56.4,
+      "weekly_index": 56.5,
       "dims": {
-        "B": 36.6,
+        "B": 36.5,
         "R": 51.6,
         "I": null,
         "D": 61.0,
@@ -2329,7 +2329,7 @@
         "E": null
       },
       "activity_points": 0.54,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -2346,7 +2346,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2363,7 +2363,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2372,7 +2372,7 @@
       "name": "한국승강기대학교",
       "weekly_index": 72.0,
       "dims": {
-        "B": 53.9,
+        "B": 53.8,
         "R": null,
         "I": null,
         "D": 54.3,
@@ -2380,7 +2380,7 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -2397,7 +2397,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2414,7 +2414,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2431,7 +2431,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2448,7 +2448,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2465,7 +2465,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2482,7 +2482,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2499,7 +2499,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2516,7 +2516,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2533,7 +2533,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2550,7 +2550,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2567,7 +2567,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2584,7 +2584,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2601,7 +2601,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2618,7 +2618,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2635,7 +2635,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2652,7 +2652,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2669,7 +2669,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2686,7 +2686,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2703,7 +2703,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2720,7 +2720,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2737,7 +2737,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2754,7 +2754,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2771,7 +2771,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2788,7 +2788,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2805,7 +2805,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2822,7 +2822,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2839,7 +2839,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2856,7 +2856,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2873,7 +2873,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2890,7 +2890,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2907,7 +2907,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2924,7 +2924,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2941,16 +2941,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-F1E588AF9BB1",
       "name": "한림성심대학교",
-      "weekly_index": 59.4,
+      "weekly_index": 59.7,
       "dims": {
-        "B": 61.9,
+        "B": 61.8,
         "R": 53.0,
         "I": null,
         "D": 42.2,
@@ -2958,7 +2958,7 @@
         "E": 51.4
       },
       "activity_points": 3.22,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 5
     },
@@ -2975,7 +2975,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -2992,24 +2992,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-149BEBDB89EB",
       "name": "혜전대학교",
-      "weekly_index": 65.0,
+      "weekly_index": 65.9,
       "dims": {
         "B": 82.3,
         "R": 52.3,
         "I": null,
         "D": 45.2,
-        "G": 72.8,
+        "G": 72.6,
         "E": null
       },
       "activity_points": 3.24,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 5
     },
@@ -3026,7 +3026,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3043,7 +3043,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3060,26 +3060,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-8363A7C570E8",
       "name": "가천대학교",
-      "weekly_index": 62.9,
+      "weekly_index": 63.9,
       "dims": {
-        "B": 80.2,
+        "B": 80.3,
         "R": 51.5,
         "I": 50.6,
         "D": 48.2,
-        "G": 67.0,
+        "G": 67.2,
         "E": null
       },
-      "activity_points": 2.59,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 6
+      "activity_points": 3.71,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-39D76DBF4B19",
@@ -3094,7 +3094,7 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -3111,24 +3111,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-3E9F502358DF",
       "name": "가톨릭대학교",
-      "weekly_index": 32.2,
+      "weekly_index": 31.7,
       "dims": {
-        "B": 43.7,
+        "B": 43.6,
         "R": 54.9,
         "I": null,
         "D": 56.3,
-        "G": 6.5,
+        "G": 6.4,
         "E": null
       },
       "activity_points": 3.17,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
@@ -3145,31 +3145,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-8B3E104763F2",
       "name": "가톨릭대학교",
-      "weekly_index": 58.3,
+      "weekly_index": 58.6,
       "dims": {
-        "B": 84.8,
+        "B": 84.7,
         "R": 53.9,
         "I": 50.9,
         "D": 54.1,
-        "G": 44.8,
+        "G": 44.7,
         "E": null
       },
       "activity_points": 6.14,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 14
     },
     {
       "university_id": "UNI-B5DBF6F16AB5",
       "name": "감리교신학대학교",
-      "weekly_index": 28.2,
+      "weekly_index": 27.7,
       "dims": {
         "B": 38.1,
         "R": 51.9,
@@ -3179,7 +3179,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -3196,7 +3196,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3213,48 +3213,48 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-CF6484DD80F2",
       "name": "강원대학교",
-      "weekly_index": 31.0,
+      "weekly_index": 30.3,
       "dims": {
-        "B": 62.4,
+        "B": 62.3,
         "R": 53.0,
         "I": null,
         "D": 19.2,
-        "G": 7.1,
+        "G": 6.9,
         "E": 51.3
       },
       "activity_points": 3.7,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-77AE4C139737",
       "name": "강원대학교",
-      "weekly_index": 48.3,
+      "weekly_index": 48.1,
       "dims": {
-        "B": 69.4,
+        "B": 69.3,
         "R": 53.9,
         "I": 50.6,
         "D": 59.9,
-        "G": 25.6,
+        "G": 25.5,
         "E": null
       },
       "activity_points": 4.2,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 10
     },
     {
       "university_id": "UNI-077C08099741",
       "name": "강원대학교",
-      "weekly_index": 46.8,
+      "weekly_index": 46.6,
       "dims": {
         "B": 54.2,
         "R": 55.0,
@@ -3264,16 +3264,16 @@
         "E": null
       },
       "activity_points": 3.08,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 9
     },
     {
       "university_id": "UNI-7D14A0D1B9A4",
       "name": "강원대학교",
-      "weekly_index": 26.6,
+      "weekly_index": 26.1,
       "dims": {
-        "B": 50.3,
+        "B": 50.2,
         "R": 54.8,
         "I": null,
         "D": 19.2,
@@ -3281,26 +3281,26 @@
         "E": null
       },
       "activity_points": 2.52,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-9C163151446B",
       "name": "건국대학교",
-      "weekly_index": 64.5,
+      "weekly_index": 63.8,
       "dims": {
-        "B": 85.9,
-        "R": 52.5,
+        "B": 85.8,
+        "R": 52.2,
         "I": 50.6,
         "D": 49.2,
         "G": 69.5,
         "E": null
       },
-      "activity_points": 7.7,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 17
+      "activity_points": 8.62,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 19
     },
     {
       "university_id": "UNI-D5551FD05201",
@@ -3315,41 +3315,41 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-D0E31B5AF98A",
       "name": "건양대학교",
-      "weekly_index": 68.2,
+      "weekly_index": 69.2,
       "dims": {
-        "B": 51.7,
+        "B": 51.6,
         "R": 52.2,
         "I": 51.2,
         "D": 72.7,
-        "G": 90.1,
+        "G": 90.0,
         "E": null
       },
       "activity_points": 4.98,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 12
     },
     {
       "university_id": "UNI-E77357DDB344",
       "name": "건양대학교",
-      "weekly_index": 65.3,
+      "weekly_index": 66.0,
       "dims": {
-        "B": 45.6,
+        "B": 45.5,
         "R": 52.2,
         "I": 51.2,
         "D": 53.8,
-        "G": 95.4,
+        "G": 95.3,
         "E": null
       },
       "activity_points": 4.98,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 12
     },
@@ -3358,7 +3358,7 @@
       "name": "건양사이버대학교",
       "weekly_index": 48.6,
       "dims": {
-        "B": 13.6,
+        "B": 13.5,
         "R": null,
         "I": null,
         "D": 14.9,
@@ -3366,24 +3366,24 @@
         "E": null
       },
       "activity_points": 1.31,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-D8A8FB7BBED6",
       "name": "경기대학교",
-      "weekly_index": 60.3,
+      "weekly_index": 61.0,
       "dims": {
-        "B": 84.4,
+        "B": 84.3,
         "R": 53.6,
         "I": 50.6,
         "D": 20.8,
-        "G": 70.4,
+        "G": 70.3,
         "E": null
       },
       "activity_points": 5.06,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 10
     },
@@ -3400,7 +3400,7 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -3417,92 +3417,92 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-EFA364D4DC34",
       "name": "경남대학교",
-      "weekly_index": 42.3,
+      "weekly_index": 42.0,
       "dims": {
-        "B": 36.5,
+        "B": 36.4,
         "R": 51.5,
         "I": 50.6,
         "D": 56.4,
-        "G": 36.9,
+        "G": 36.8,
         "E": null
       },
       "activity_points": 2.81,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 8
     },
     {
       "university_id": "UNI-3D61FF957E87",
       "name": "경동대학교",
-      "weekly_index": 62.4,
+      "weekly_index": 63.1,
       "dims": {
-        "B": 65.5,
+        "B": 65.4,
         "R": 51.8,
         "I": null,
         "D": 47.7,
-        "G": 76.3,
+        "G": 76.1,
         "E": null
       },
       "activity_points": 3.88,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-BA90A6B8409D",
       "name": "경동대학교",
-      "weekly_index": 12.5,
+      "weekly_index": 11.7,
       "dims": {
         "B": 3.8,
         "R": 51.9,
         "I": null,
         "D": 19.9,
-        "G": 6.5,
+        "G": 6.4,
         "E": null
       },
       "activity_points": 1.13,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-611472149231",
       "name": "경동대학교",
-      "weekly_index": 66.1,
+      "weekly_index": 67.0,
       "dims": {
-        "B": 49.0,
+        "B": 48.9,
         "R": 51.8,
         "I": null,
         "D": 48.0,
-        "G": 99.7,
+        "G": 99.6,
         "E": null
       },
       "activity_points": 3.88,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-0A6885D5D97E",
       "name": "경동대학교",
-      "weekly_index": 64.9,
+      "weekly_index": 65.7,
       "dims": {
-        "B": 23.2,
+        "B": 23.1,
         "R": 51.8,
         "I": null,
         "D": 81.8,
-        "G": 98.6,
+        "G": 98.4,
         "E": null
       },
       "activity_points": 3.88,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
@@ -3519,24 +3519,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-2BE36D66FE5D",
       "name": "경상국립대학교",
-      "weekly_index": 40.9,
+      "weekly_index": 40.6,
       "dims": {
-        "B": 52.0,
+        "B": 51.9,
         "R": 56.8,
         "I": null,
-        "D": 67.4,
+        "D": 67.3,
         "G": 15.9,
         "E": null
       },
       "activity_points": 3.42,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
@@ -3553,24 +3553,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-AD88E9CAB52B",
       "name": "경운대학교",
-      "weekly_index": 70.0,
+      "weekly_index": 70.2,
       "dims": {
         "B": 58.0,
         "R": null,
         "I": null,
         "D": 65.3,
-        "G": 84.2,
+        "G": 84.1,
         "E": 51.4
       },
       "activity_points": 2.23,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 5
     },
@@ -3587,7 +3587,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3604,7 +3604,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3621,48 +3621,48 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-0A90506766BA",
       "name": "경일대학교",
-      "weekly_index": 56.1,
+      "weekly_index": 56.2,
       "dims": {
-        "B": 58.1,
+        "B": 58.0,
         "R": 48.5,
         "I": null,
         "D": 65.3,
-        "G": 51.8,
+        "G": 51.7,
         "E": null
       },
       "activity_points": 1.62,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-0B6F3C11E615",
       "name": "경희대학교",
-      "weekly_index": 62.0,
+      "weekly_index": 61.9,
       "dims": {
-        "B": 82.7,
+        "B": 82.8,
         "R": 51.5,
         "I": 50.6,
-        "D": 54.4,
-        "G": 59.7,
+        "D": 54.3,
+        "G": 60.0,
         "E": null
       },
-      "activity_points": 10.02,
-      "observed_days": 4,
-      "mention_days": 4,
+      "activity_points": 13.93,
+      "observed_days": 5,
+      "mention_days": 5,
       "source_diversity": 23
     },
     {
       "university_id": "UNI-0D1B00861E1E",
       "name": "경희사이버대학교",
-      "weekly_index": 50.3,
+      "weekly_index": 50.2,
       "dims": {
         "B": 17.3,
         "R": 53.0,
@@ -3672,7 +3672,7 @@
         "E": null
       },
       "activity_points": 1.01,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -3689,26 +3689,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-46FC34D4A2B0",
       "name": "고려대학교",
-      "weekly_index": 66.2,
+      "weekly_index": 66.3,
       "dims": {
-        "B": 70.6,
-        "R": 56.2,
+        "B": 70.4,
+        "R": 56.1,
         "I": 50.6,
         "D": 57.1,
-        "G": 82.2,
+        "G": 82.4,
         "E": null
       },
-      "activity_points": 21.46,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 34
+      "activity_points": 23.89,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 36
     },
     {
       "university_id": "UNI-185407D37364",
@@ -3723,7 +3723,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3740,24 +3740,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-8A025B5C36D1",
       "name": "고신대학교",
-      "weekly_index": 64.2,
+      "weekly_index": 64.6,
       "dims": {
-        "B": 61.5,
+        "B": 61.4,
         "R": 53.4,
         "I": null,
-        "D": 68.1,
-        "G": 69.8,
+        "D": 68.0,
+        "G": 69.7,
         "E": null
       },
       "activity_points": 4.95,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 5
     },
@@ -3774,7 +3774,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3791,7 +3791,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3808,7 +3808,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -3825,16 +3825,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-96A165DA6425",
       "name": "광주과학기술원",
-      "weekly_index": 61.9,
+      "weekly_index": 62.1,
       "dims": {
-        "B": 87.0,
+        "B": 86.9,
         "R": 51.5,
         "I": null,
         "D": 66.7,
@@ -3842,7 +3842,7 @@
         "E": null
       },
       "activity_points": 1.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -3859,7 +3859,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3872,11 +3872,11 @@
         "R": null,
         "I": 50.6,
         "D": 63.5,
-        "G": 47.3,
+        "G": 47.2,
         "E": null
       },
       "activity_points": 1.28,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -3893,7 +3893,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3910,7 +3910,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3927,7 +3927,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3944,7 +3944,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3961,7 +3961,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -3978,7 +3978,7 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -3995,16 +3995,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-2BE2A03BFF78",
       "name": "국립목포대학교",
-      "weekly_index": 60.6,
+      "weekly_index": 61.0,
       "dims": {
-        "B": 43.7,
+        "B": 43.6,
         "R": 51.5,
         "I": 50.6,
         "D": 69.7,
@@ -4012,7 +4012,7 @@
         "E": null
       },
       "activity_points": 2.61,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 6
     },
@@ -4029,7 +4029,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4046,24 +4046,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-0980CEDC88EA",
       "name": "국립부경대학교",
-      "weekly_index": 42.2,
+      "weekly_index": 41.9,
       "dims": {
-        "B": 60.7,
+        "B": 60.6,
         "R": 53.4,
         "I": null,
         "D": 57.1,
-        "G": 18.5,
+        "G": 18.4,
         "E": null
       },
       "activity_points": 2.18,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -4080,16 +4080,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-80FCD0F6393A",
       "name": "국립창원대학교",
-      "weekly_index": 44.3,
+      "weekly_index": 44.1,
       "dims": {
-        "B": 51.0,
+        "B": 50.9,
         "R": 52.9,
         "I": null,
         "D": 56.2,
@@ -4097,7 +4097,7 @@
         "E": null
       },
       "activity_points": 3.55,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 8
     },
@@ -4114,7 +4114,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4131,50 +4131,50 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-F71D427FCE19",
       "name": "국립한국교통대학교",
-      "weekly_index": 58.0,
+      "weekly_index": 58.1,
       "dims": {
-        "B": 47.0,
+        "B": 46.9,
         "R": 51.5,
         "I": null,
         "D": 58.9,
-        "G": 67.3,
+        "G": 67.2,
         "E": null
       },
       "activity_points": 1.9,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 5
     },
     {
       "university_id": "UNI-71DF76D19DD5",
       "name": "국립한국해양대학교",
-      "weekly_index": 68.9,
+      "weekly_index": 70.1,
       "dims": {
-        "B": 66.3,
+        "B": 66.1,
         "R": 53.4,
         "I": 50.6,
         "D": 66.3,
-        "G": 87.2,
+        "G": 87.1,
         "E": null
       },
       "activity_points": 8.12,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 12
     },
     {
       "university_id": "UNI-55F53623EB92",
       "name": "국립한밭대학교",
-      "weekly_index": 47.9,
+      "weekly_index": 47.8,
       "dims": {
-        "B": 64.8,
+        "B": 64.7,
         "R": 51.5,
         "I": null,
         "D": 49.0,
@@ -4182,14 +4182,14 @@
         "E": null
       },
       "activity_points": 1.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-AEBED6A153E6",
       "name": "국민대학교",
-      "weekly_index": 63.3,
+      "weekly_index": 63.8,
       "dims": {
         "B": 69.8,
         "R": 53.7,
@@ -4198,10 +4198,10 @@
         "G": 67.0,
         "E": 51.3
       },
-      "activity_points": 4.96,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 10
+      "activity_points": 5.21,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 11
     },
     {
       "university_id": "UNI-8E5F6292D80F",
@@ -4216,7 +4216,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4233,14 +4233,14 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-1C74B20A744F",
       "name": "글로벌사이버대학교",
-      "weekly_index": 46.4,
+      "weekly_index": 46.3,
       "dims": {
         "B": 19.7,
         "R": 54.4,
@@ -4250,7 +4250,7 @@
         "E": null
       },
       "activity_points": 1.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -4267,41 +4267,41 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-A3652F587F89",
       "name": "김천대학교",
-      "weekly_index": 72.6,
+      "weekly_index": 72.1,
       "dims": {
         "B": 68.0,
-        "R": 52.0,
+        "R": 52.5,
         "I": 51.2,
         "D": 71.9,
-        "G": 91.5,
+        "G": 91.6,
         "E": null
       },
-      "activity_points": 4.08,
-      "observed_days": 4,
-      "mention_days": 4,
+      "activity_points": 5.44,
+      "observed_days": 5,
+      "mention_days": 5,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-AC8C3AFF668E",
       "name": "나사렛대학교",
-      "weekly_index": 56.6,
+      "weekly_index": 56.5,
       "dims": {
-        "B": 67.5,
+        "B": 67.4,
         "R": 55.9,
         "I": null,
         "D": 54.8,
-        "G": 49.8,
+        "G": 49.6,
         "E": null
       },
       "activity_points": 3.11,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -4318,7 +4318,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4335,7 +4335,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4352,7 +4352,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4369,7 +4369,7 @@
         "E": null
       },
       "activity_points": 0.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -4385,10 +4385,10 @@
         "G": 47.9,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.25,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-674B05916000",
@@ -4403,7 +4403,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4420,7 +4420,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4437,14 +4437,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-CD32EB66835E",
       "name": "대구대학교",
-      "weekly_index": 37.9,
+      "weekly_index": 37.7,
       "dims": {
         "B": 49.3,
         "R": null,
@@ -4454,7 +4454,7 @@
         "E": 51.3
       },
       "activity_points": 0.86,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -4471,7 +4471,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4488,7 +4488,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4505,26 +4505,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-AE7FD5EB8E38",
       "name": "대구한의대학교",
-      "weekly_index": 61.4,
+      "weekly_index": 62.7,
       "dims": {
-        "B": 64.8,
+        "B": 64.6,
         "R": 54.5,
         "I": 51.6,
         "D": 61.1,
-        "G": 75.0,
+        "G": 74.9,
         "E": null
       },
-      "activity_points": 12.86,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 13
+      "activity_points": 13.37,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 14
     },
     {
       "university_id": "UNI-AE9B67687A0B",
@@ -4539,7 +4539,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4556,14 +4556,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-E3FBCAD8E822",
       "name": "대전대학교",
-      "weekly_index": 54.4,
+      "weekly_index": 54.5,
       "dims": {
         "B": 69.9,
         "R": 51.5,
@@ -4573,7 +4573,7 @@
         "E": null
       },
       "activity_points": 1.02,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -4590,7 +4590,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4607,7 +4607,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4624,26 +4624,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-C6E10A3A549E",
       "name": "동국대학교",
-      "weekly_index": 65.1,
+      "weekly_index": 66.0,
       "dims": {
-        "B": 86.0,
+        "B": 85.9,
         "R": 51.5,
         "I": 50.6,
-        "D": 53.3,
+        "D": 53.2,
         "G": 65.3,
         "E": null
       },
-      "activity_points": 4.81,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 13
+      "activity_points": 5.07,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 14
     },
     {
       "university_id": "UNI-BD55145593AB",
@@ -4658,7 +4658,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4675,7 +4675,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4691,10 +4691,10 @@
         "G": 41.5,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.26,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-4C598F29FA88",
@@ -4705,11 +4705,11 @@
         "R": 51.4,
         "I": null,
         "D": 59.1,
-        "G": 38.4,
+        "G": 38.3,
         "E": null
       },
       "activity_points": 0.85,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -4726,7 +4726,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4743,26 +4743,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-E1C9206FC3BA",
       "name": "동양대학교",
-      "weekly_index": 59.4,
+      "weekly_index": 59.7,
       "dims": {
-        "B": 66.0,
+        "B": 65.9,
         "R": 54.1,
         "I": null,
         "D": 50.5,
-        "G": 61.6,
+        "G": 61.8,
         "E": null
       },
-      "activity_points": 2.79,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 5
+      "activity_points": 3.42,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 6
     },
     {
       "university_id": "UNI-63A6B0CAE8EF",
@@ -4776,15 +4776,15 @@
         "G": 32.6,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.25,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-F2D22513A0C8",
       "name": "디지털서울문화예술대학교",
-      "weekly_index": 49.2,
+      "weekly_index": 49.1,
       "dims": {
         "B": 20.4,
         "R": 51.5,
@@ -4794,7 +4794,7 @@
         "E": null
       },
       "activity_points": 1.07,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -4811,31 +4811,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-A9FF17254581",
       "name": "명지대학교",
-      "weekly_index": 59.7,
+      "weekly_index": 59.8,
       "dims": {
-        "B": 59.3,
+        "B": 59.2,
         "R": 53.0,
         "I": null,
         "D": 59.6,
         "G": 61.6,
         "E": null
       },
-      "activity_points": 2.3,
-      "observed_days": 4,
-      "mention_days": 2,
+      "activity_points": 2.56,
+      "observed_days": 5,
+      "mention_days": 3,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-0C50177DA6F2",
       "name": "명지대학교",
-      "weekly_index": 56.9,
+      "weekly_index": 57.0,
       "dims": {
         "B": 71.8,
         "R": 51.5,
@@ -4845,7 +4845,7 @@
         "E": null
       },
       "activity_points": 1.79,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -4862,7 +4862,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4879,7 +4879,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -4896,31 +4896,31 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-EFB5846DAFC5",
       "name": "백석대학교",
-      "weekly_index": 62.4,
+      "weekly_index": 63.0,
       "dims": {
-        "B": 74.7,
+        "B": 74.5,
         "R": 54.2,
         "I": 51.2,
         "D": 49.0,
-        "G": 69.2,
+        "G": 68.9,
         "E": 51.3
       },
-      "activity_points": 12.35,
-      "observed_days": 4,
-      "mention_days": 4,
+      "activity_points": 12.6,
+      "observed_days": 5,
+      "mention_days": 5,
       "source_diversity": 10
     },
     {
       "university_id": "UNI-4C44A00C6DCB",
       "name": "부산가톨릭대학교",
-      "weekly_index": 65.4,
+      "weekly_index": 65.7,
       "dims": {
         "B": 64.1,
         "R": 51.5,
@@ -4930,7 +4930,7 @@
         "E": null
       },
       "activity_points": 1.02,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -4947,24 +4947,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-FB3FC2285510",
       "name": "부산대학교",
-      "weekly_index": 43.1,
+      "weekly_index": 42.8,
       "dims": {
-        "B": 54.1,
+        "B": 54.0,
         "R": 57.0,
         "I": null,
         "D": 57.9,
-        "G": 24.4,
+        "G": 24.3,
         "E": null
       },
       "activity_points": 5.74,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 11
     },
@@ -4981,7 +4981,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -4998,7 +4998,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5015,7 +5015,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5032,24 +5032,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-AE15E8EB582F",
       "name": "삼육대학교",
-      "weekly_index": 65.6,
+      "weekly_index": 66.1,
       "dims": {
-        "B": 88.3,
+        "B": 88.2,
         "R": 51.5,
         "I": 50.6,
         "D": 54.7,
-        "G": 60.1,
+        "G": 60.0,
         "E": null
       },
       "activity_points": 4.07,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
@@ -5066,24 +5066,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-2FB8978C1C17",
       "name": "상명대학교",
-      "weekly_index": 47.9,
+      "weekly_index": 47.8,
       "dims": {
-        "B": 63.6,
+        "B": 63.5,
         "R": 51.5,
         "I": null,
         "D": 43.3,
-        "G": 37.8,
+        "G": 37.7,
         "E": null
       },
       "activity_points": 1.64,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -5100,41 +5100,41 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-AEFF2D8B4705",
       "name": "서강대학교",
-      "weekly_index": 66.0,
+      "weekly_index": 67.4,
       "dims": {
-        "B": 70.2,
+        "B": 70.1,
         "R": 51.8,
         "I": null,
         "D": 45.3,
-        "G": 90.8,
+        "G": 90.7,
         "E": null
       },
       "activity_points": 4.93,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 14
     },
     {
       "university_id": "UNI-93FBB3C4875C",
       "name": "서경대학교",
-      "weekly_index": 64.1,
+      "weekly_index": 64.2,
       "dims": {
         "B": 71.2,
         "R": 53.4,
         "I": null,
         "D": 43.8,
-        "G": 71.3,
+        "G": 71.2,
         "E": null
       },
       "activity_points": 2.38,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 6
     },
@@ -5151,7 +5151,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5168,7 +5168,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5185,7 +5185,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5202,7 +5202,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5219,7 +5219,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5228,15 +5228,15 @@
       "name": "서울대학교",
       "weekly_index": 56.7,
       "dims": {
-        "B": 45.3,
+        "B": 45.1,
         "R": 56.8,
         "I": 50.6,
         "D": 61.8,
-        "G": 64.0,
+        "G": 63.8,
         "E": null
       },
       "activity_points": 8.36,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 15
     },
@@ -5253,7 +5253,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5270,31 +5270,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-0FC5DA7185B5",
       "name": "서울시립대학교",
-      "weekly_index": 57.5,
+      "weekly_index": 57.8,
       "dims": {
-        "B": 77.5,
+        "B": 77.4,
         "R": 51.5,
         "I": 50.6,
         "D": 44.1,
-        "G": 53.6,
+        "G": 53.5,
         "E": 51.3
       },
       "activity_points": 4.49,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 10
     },
     {
       "university_id": "UNI-2B2ABD5860E3",
       "name": "서울신학대학교",
-      "weekly_index": 66.1,
+      "weekly_index": 66.4,
       "dims": {
         "B": 65.8,
         "R": 51.5,
@@ -5304,7 +5304,7 @@
         "E": null
       },
       "activity_points": 0.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -5321,7 +5321,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5338,7 +5338,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5355,7 +5355,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5364,7 +5364,7 @@
       "name": "서원대학교",
       "weekly_index": 51.3,
       "dims": {
-        "B": 67.8,
+        "B": 67.7,
         "R": null,
         "I": null,
         "D": 51.3,
@@ -5372,25 +5372,25 @@
         "E": 54.0
       },
       "activity_points": 2.06,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-E4D438FA9FE3",
       "name": "선문대학교",
-      "weekly_index": 62.9,
+      "weekly_index": 63.6,
       "dims": {
-        "B": 59.6,
+        "B": 59.5,
         "R": 53.8,
         "I": 50.6,
         "D": 59.4,
-        "G": 76.4,
+        "G": 76.3,
         "E": null
       },
-      "activity_points": 8.56,
-      "observed_days": 4,
-      "mention_days": 4,
+      "activity_points": 8.81,
+      "observed_days": 5,
+      "mention_days": 5,
       "source_diversity": 12
     },
     {
@@ -5406,14 +5406,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-59981B5EF211",
       "name": "성공회대학교",
-      "weekly_index": 44.5,
+      "weekly_index": 44.3,
       "dims": {
         "B": 72.4,
         "R": 54.4,
@@ -5423,14 +5423,14 @@
         "E": null
       },
       "activity_points": 1.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
     {
       "university_id": "UNI-3A81F974D1D8",
       "name": "성균관대학교",
-      "weekly_index": 72.2,
+      "weekly_index": 73.0,
       "dims": {
         "B": 71.2,
         "R": 52.9,
@@ -5440,7 +5440,7 @@
         "E": null
       },
       "activity_points": 3.31,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 7
     },
@@ -5457,14 +5457,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-DD617A0F138B",
       "name": "세명대학교",
-      "weekly_index": 60.8,
+      "weekly_index": 61.0,
       "dims": {
         "B": 52.2,
         "R": 51.5,
@@ -5474,16 +5474,16 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-86D801ECC564",
       "name": "세종대학교",
-      "weekly_index": 56.3,
+      "weekly_index": 56.4,
       "dims": {
-        "B": 85.1,
+        "B": 85.0,
         "R": 52.9,
         "I": 50.6,
         "D": 47.6,
@@ -5491,7 +5491,7 @@
         "E": null
       },
       "activity_points": 2.41,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -5508,7 +5508,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -5525,7 +5525,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5542,7 +5542,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -5559,24 +5559,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-9F940F77A6DD",
       "name": "수원대학교",
-      "weekly_index": 59.3,
+      "weekly_index": 59.4,
       "dims": {
         "B": 70.9,
         "R": 52.0,
         "I": null,
         "D": 38.7,
-        "G": 62.6,
+        "G": 62.5,
         "E": null
       },
       "activity_points": 1.17,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 2
     },
@@ -5593,7 +5593,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5610,48 +5610,48 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-C521B160EDF3",
       "name": "순천향대학교",
-      "weekly_index": 59.3,
+      "weekly_index": 59.9,
       "dims": {
-        "B": 74.0,
+        "B": 73.9,
         "R": 52.2,
         "I": null,
         "D": 76.2,
-        "G": 46.7,
+        "G": 46.6,
         "E": 52.6
       },
-      "activity_points": 5.06,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 9
+      "activity_points": 5.32,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 10
     },
     {
       "university_id": "UNI-695F8AAC9625",
       "name": "숭실대학교",
-      "weekly_index": 62.9,
+      "weekly_index": 62.8,
       "dims": {
-        "B": 74.4,
-        "R": 53.4,
+        "B": 74.3,
+        "R": 53.0,
         "I": null,
         "D": 44.9,
-        "G": 75.3,
+        "G": 75.2,
         "E": null
       },
-      "activity_points": 6.02,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 8
+      "activity_points": 6.79,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-1FA121FCB3F9",
       "name": "숭실사이버대학교",
-      "weekly_index": 51.2,
+      "weekly_index": 51.1,
       "dims": {
         "B": 16.5,
         "R": 54.8,
@@ -5661,7 +5661,7 @@
         "E": null
       },
       "activity_points": 1.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -5678,16 +5678,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-80AA5FC698A4",
       "name": "신라대학교",
-      "weekly_index": 47.0,
+      "weekly_index": 46.9,
       "dims": {
-        "B": 72.5,
+        "B": 72.4,
         "R": 51.5,
         "I": null,
         "D": 41.3,
@@ -5695,43 +5695,43 @@
         "E": null
       },
       "activity_points": 1.27,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
     {
       "university_id": "UNI-FE70DA488610",
       "name": "신한대학교",
-      "weekly_index": 63.9,
+      "weekly_index": 63.0,
       "dims": {
         "B": 81.8,
-        "R": 54.4,
+        "R": 52.9,
         "I": null,
         "D": 38.4,
-        "G": 65.2,
+        "G": 64.9,
         "E": null
       },
-      "activity_points": 5.26,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 8
+      "activity_points": 5.77,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-49BAD3C4D45E",
       "name": "신한대학교",
-      "weekly_index": 74.4,
+      "weekly_index": 72.9,
       "dims": {
         "B": 72.9,
-        "R": 54.4,
+        "R": 52.9,
         "I": null,
         "D": 74.2,
-        "G": 80.0,
+        "G": 79.7,
         "E": null
       },
-      "activity_points": 5.26,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 8
+      "activity_points": 5.77,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-D6E0A398F19E",
@@ -5746,31 +5746,31 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-8995A9FB636E",
       "name": "아주대학교",
-      "weekly_index": 68.2,
+      "weekly_index": 68.0,
       "dims": {
         "B": 72.7,
-        "R": 52.2,
+        "R": 52.5,
         "I": 50.6,
         "D": 70.1,
-        "G": 80.0,
+        "G": 79.9,
         "E": null
       },
-      "activity_points": 8.62,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 12
+      "activity_points": 10.16,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 14
     },
     {
       "university_id": "UNI-E469D33A26F6",
       "name": "안양대학교",
-      "weekly_index": 59.3,
+      "weekly_index": 59.5,
       "dims": {
         "B": 80.9,
         "R": 54.5,
@@ -5779,10 +5779,10 @@
         "G": 55.3,
         "E": null
       },
-      "activity_points": 2.04,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 3
+      "activity_points": 2.3,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 4
     },
     {
       "university_id": "UNI-A083F43B0879",
@@ -5797,26 +5797,26 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-4229407FCC52",
       "name": "연세대학교",
-      "weekly_index": 64.6,
+      "weekly_index": 65.7,
       "dims": {
-        "B": 67.7,
+        "B": 67.5,
         "R": 51.4,
         "I": null,
-        "D": 71.7,
+        "D": 71.6,
         "G": 72.3,
         "E": 53.5
       },
-      "activity_points": 15.99,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 33
+      "activity_points": 16.77,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 35
     },
     {
       "university_id": "UNI-6B13D4448273",
@@ -5831,14 +5831,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-F0819CACF2BC",
       "name": "영남대학교",
-      "weekly_index": 40.4,
+      "weekly_index": 40.2,
       "dims": {
         "B": 60.7,
         "R": 51.5,
@@ -5848,7 +5848,7 @@
         "E": null
       },
       "activity_points": 0.78,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -5865,7 +5865,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5882,7 +5882,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5899,7 +5899,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5916,26 +5916,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-1CD6D00EF4FA",
       "name": "예수대학교",
-      "weekly_index": 67.2,
+      "weekly_index": 66.3,
       "dims": {
         "B": 46.4,
-        "R": null,
+        "R": 54.4,
         "I": null,
         "D": 52.6,
         "G": 90.2,
         "E": null
       },
-      "activity_points": 0.51,
-      "observed_days": 4,
-      "mention_days": 1,
-      "source_diversity": 2
+      "activity_points": 2.04,
+      "observed_days": 5,
+      "mention_days": 2,
+      "source_diversity": 5
     },
     {
       "university_id": "UNI-1619505EE3B5",
@@ -5950,7 +5950,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -5967,50 +5967,50 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-4809B97797D6",
       "name": "용인대학교",
-      "weekly_index": 62.3,
+      "weekly_index": 63.0,
       "dims": {
-        "B": 60.0,
+        "B": 59.9,
         "R": 52.4,
         "I": 50.6,
         "D": 41.6,
-        "G": 82.1,
+        "G": 82.0,
         "E": null
       },
-      "activity_points": 4.8,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 14
+      "activity_points": 5.05,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 15
     },
     {
       "university_id": "UNI-C608A47484C0",
       "name": "우석대학교",
-      "weekly_index": 59.7,
+      "weekly_index": 59.8,
       "dims": {
-        "B": 57.8,
+        "B": 57.9,
         "R": null,
         "I": null,
         "D": 63.9,
         "G": 59.8,
         "E": 54.0
       },
-      "activity_points": 3.29,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 7
+      "activity_points": 4.57,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 11
     },
     {
       "university_id": "UNI-0694651CD080",
       "name": "우송대학교",
-      "weekly_index": 64.2,
+      "weekly_index": 64.8,
       "dims": {
-        "B": 70.8,
+        "B": 70.7,
         "R": 52.5,
         "I": 50.6,
         "D": 52.8,
@@ -6018,7 +6018,7 @@
         "E": null
       },
       "activity_points": 5.78,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 15
     },
@@ -6035,7 +6035,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6052,48 +6052,48 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-D62ECF59A6CC",
       "name": "울산대학교",
-      "weekly_index": 36.1,
+      "weekly_index": 37.4,
       "dims": {
-        "B": 39.3,
-        "R": null,
+        "B": 39.4,
+        "R": 53.0,
         "I": null,
         "D": 63.7,
         "G": 19.9,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 1.04,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 2
     },
     {
       "university_id": "UNI-4568661787FE",
       "name": "원광대학교",
-      "weekly_index": 41.9,
+      "weekly_index": 41.8,
       "dims": {
         "B": 36.1,
         "R": null,
         "I": null,
         "D": 68.5,
-        "G": 32.9,
+        "G": 32.8,
         "E": null
       },
       "activity_points": 0.87,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-A7021EC6E46B",
       "name": "원광디지털대학교",
-      "weekly_index": 46.3,
+      "weekly_index": 46.2,
       "dims": {
         "B": 13.9,
         "R": 51.5,
@@ -6103,7 +6103,7 @@
         "E": null
       },
       "activity_points": 1.3,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -6120,65 +6120,65 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-797AF847B185",
       "name": "유원대학교",
-      "weekly_index": 59.6,
+      "weekly_index": 60.0,
       "dims": {
-        "B": 36.6,
+        "B": 36.5,
         "R": 52.9,
         "I": null,
         "D": 56.5,
-        "G": 83.9,
+        "G": 83.7,
         "E": null
       },
       "activity_points": 5.78,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 5
     },
     {
       "university_id": "UNI-69BBC6D1528F",
       "name": "을지대학교",
-      "weekly_index": 70.7,
+      "weekly_index": 71.5,
       "dims": {
-        "B": 72.5,
+        "B": 72.4,
         "R": 51.5,
         "I": null,
         "D": 41.2,
         "G": 93.6,
         "E": null
       },
-      "activity_points": 3.08,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 9
+      "activity_points": 3.59,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 11
     },
     {
       "university_id": "UNI-46208842D943",
       "name": "을지대학교",
-      "weekly_index": 66.9,
+      "weekly_index": 67.6,
       "dims": {
-        "B": 69.3,
+        "B": 69.2,
         "R": 51.5,
         "I": null,
         "D": 41.5,
         "G": 85.6,
         "E": null
       },
-      "activity_points": 3.08,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 9
+      "activity_points": 3.59,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 11
     },
     {
       "university_id": "UNI-563C88B77FA0",
       "name": "을지대학교",
-      "weekly_index": 69.0,
+      "weekly_index": 69.7,
       "dims": {
         "B": 67.0,
         "R": 52.2,
@@ -6187,10 +6187,10 @@
         "G": 81.2,
         "E": null
       },
-      "activity_points": 3.58,
-      "observed_days": 4,
-      "mention_days": 3,
-      "source_diversity": 9
+      "activity_points": 4.09,
+      "observed_days": 5,
+      "mention_days": 4,
+      "source_diversity": 11
     },
     {
       "university_id": "UNI-B73338E399A2",
@@ -6204,10 +6204,10 @@
         "G": 58.3,
         "E": null
       },
-      "activity_points": 0.0,
-      "observed_days": 4,
-      "mention_days": 0,
-      "source_diversity": 0
+      "activity_points": 0.25,
+      "observed_days": 5,
+      "mention_days": 1,
+      "source_diversity": 1
     },
     {
       "university_id": "UNI-0F59818D6DE2",
@@ -6222,7 +6222,7 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -6239,7 +6239,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6256,7 +6256,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6273,16 +6273,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-9F5AF1EAD82D",
       "name": "인천대학교",
-      "weekly_index": 55.3,
+      "weekly_index": 55.4,
       "dims": {
-        "B": 57.6,
+        "B": 57.5,
         "R": 51.5,
         "I": null,
         "D": 61.5,
@@ -6290,26 +6290,26 @@
         "E": null
       },
       "activity_points": 2.81,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 6
     },
     {
       "university_id": "UNI-185BC8BA4EA7",
       "name": "인하대학교",
-      "weekly_index": 68.1,
+      "weekly_index": 67.6,
       "dims": {
-        "B": 77.3,
-        "R": 54.9,
+        "B": 77.2,
+        "R": 54.1,
         "I": null,
-        "D": 58.8,
+        "D": 58.7,
         "G": 76.9,
         "E": null
       },
-      "activity_points": 9.14,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 20
+      "activity_points": 10.42,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 21
     },
     {
       "university_id": "UNI-07ECB56853AB",
@@ -6324,7 +6324,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6341,16 +6341,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-E848CB710BB8",
       "name": "전남대학교",
-      "weekly_index": 38.1,
+      "weekly_index": 37.9,
       "dims": {
-        "B": 45.6,
+        "B": 45.5,
         "R": null,
         "I": 53.0,
         "D": 36.8,
@@ -6358,24 +6358,24 @@
         "E": null
       },
       "activity_points": 5.06,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 13
     },
     {
       "university_id": "UNI-956953EE36DB",
       "name": "전북대학교",
-      "weekly_index": 46.8,
+      "weekly_index": 46.6,
       "dims": {
-        "B": 59.9,
+        "B": 59.8,
         "R": 53.0,
         "I": null,
         "D": 59.8,
-        "G": 29.3,
+        "G": 29.2,
         "E": null
       },
       "activity_points": 2.95,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
@@ -6392,14 +6392,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-6F1435452F8F",
       "name": "전주대학교",
-      "weekly_index": 40.9,
+      "weekly_index": 40.6,
       "dims": {
         "B": 37.8,
         "R": 51.9,
@@ -6409,7 +6409,7 @@
         "E": null
       },
       "activity_points": 1.03,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -6426,7 +6426,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6443,33 +6443,33 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-1908C3C2A687",
       "name": "제주대학교",
-      "weekly_index": 45.8,
+      "weekly_index": 45.6,
       "dims": {
-        "B": 45.9,
+        "B": 45.8,
         "R": 54.5,
         "I": 50.6,
-        "D": 66.1,
-        "G": 33.6,
+        "D": 66.0,
+        "G": 33.5,
         "E": 51.3
       },
       "activity_points": 6.19,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 14
     },
     {
       "university_id": "UNI-79320941CC3B",
       "name": "조선대학교",
-      "weekly_index": 34.7,
+      "weekly_index": 34.5,
       "dims": {
-        "B": 37.6,
+        "B": 37.5,
         "R": null,
         "I": 50.6,
         "D": 56.4,
@@ -6477,7 +6477,7 @@
         "E": null
       },
       "activity_points": 0.41,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -6494,7 +6494,7 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -6511,16 +6511,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-0A6CAD2B7E32",
       "name": "중앙대학교",
-      "weekly_index": 64.4,
+      "weekly_index": 65.3,
       "dims": {
-        "B": 72.8,
+        "B": 72.6,
         "R": 52.8,
         "I": 50.6,
         "D": 54.5,
@@ -6528,7 +6528,7 @@
         "E": null
       },
       "activity_points": 8.81,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 25
     },
@@ -6545,14 +6545,14 @@
         "E": null
       },
       "activity_points": 0.5,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-4BFBD4D55A62",
       "name": "중원대학교",
-      "weekly_index": 67.3,
+      "weekly_index": 68.3,
       "dims": {
         "B": 63.3,
         "R": 52.9,
@@ -6562,7 +6562,7 @@
         "E": null
       },
       "activity_points": 3.58,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 6
     },
@@ -6579,7 +6579,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6596,7 +6596,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6613,14 +6613,14 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
     {
       "university_id": "UNI-B7A619BF974D",
       "name": "창신대학교",
-      "weekly_index": 75.3,
+      "weekly_index": 75.7,
       "dims": {
         "B": 65.8,
         "R": null,
@@ -6629,25 +6629,25 @@
         "G": 87.7,
         "E": null
       },
-      "activity_points": 0.65,
-      "observed_days": 4,
-      "mention_days": 2,
-      "source_diversity": 2
+      "activity_points": 0.91,
+      "observed_days": 5,
+      "mention_days": 3,
+      "source_diversity": 3
     },
     {
       "university_id": "UNI-610197CE7DD8",
       "name": "청운대학교",
-      "weekly_index": 64.4,
+      "weekly_index": 64.5,
       "dims": {
-        "B": 48.7,
+        "B": 48.6,
         "R": null,
         "I": 50.6,
         "D": 59.4,
-        "G": 80.8,
+        "G": 80.7,
         "E": null
       },
       "activity_points": 1.77,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 3,
       "source_diversity": 5
     },
@@ -6664,7 +6664,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6681,14 +6681,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-994C450050E0",
       "name": "초당대학교",
-      "weekly_index": 64.8,
+      "weekly_index": 64.7,
       "dims": {
         "B": 29.3,
         "R": null,
@@ -6698,7 +6698,7 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 3
     },
@@ -6715,7 +6715,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6732,7 +6732,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6749,14 +6749,14 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-4F69AE512D03",
       "name": "충남대학교",
-      "weekly_index": 50.5,
+      "weekly_index": 50.4,
       "dims": {
         "B": 58.6,
         "R": 57.0,
@@ -6766,33 +6766,33 @@
         "E": null
       },
       "activity_points": 3.7,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-5B4808C16A34",
       "name": "충북대학교",
-      "weekly_index": 49.9,
+      "weekly_index": 49.8,
       "dims": {
-        "B": 82.3,
+        "B": 82.2,
         "R": 51.5,
         "I": null,
         "D": 60.6,
-        "G": 20.2,
+        "G": 20.1,
         "E": null
       },
       "activity_points": 2.39,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 7
     },
     {
       "university_id": "UNI-03BE82CBE787",
       "name": "칼빈대학교",
-      "weekly_index": 63.4,
+      "weekly_index": 63.8,
       "dims": {
-        "B": 58.7,
+        "B": 58.6,
         "R": 51.5,
         "I": null,
         "D": 36.0,
@@ -6800,7 +6800,7 @@
         "E": 51.4
       },
       "activity_points": 0.87,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -6817,7 +6817,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6834,7 +6834,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6851,7 +6851,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6868,24 +6868,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-30257DF07339",
       "name": "한국공학대학교",
-      "weekly_index": 61.5,
+      "weekly_index": 62.8,
       "dims": {
-        "B": 76.1,
+        "B": 75.9,
         "R": 53.3,
         "I": 50.8,
         "D": 66.8,
-        "G": 65.6,
+        "G": 65.2,
         "E": 54.0
       },
       "activity_points": 11.03,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 12
     },
@@ -6902,7 +6902,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6919,24 +6919,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-E1F69377B639",
       "name": "한국기술교육대학교",
-      "weekly_index": 84.6,
+      "weekly_index": 84.9,
       "dims": {
-        "B": 74.5,
+        "B": 74.4,
         "R": null,
         "I": null,
         "D": 78.2,
-        "G": 99.8,
+        "G": 99.7,
         "E": 55.4
       },
       "activity_points": 6.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 9
     },
@@ -6953,7 +6953,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6970,7 +6970,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -6987,7 +6987,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7004,7 +7004,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7021,7 +7021,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7038,7 +7038,7 @@
         "E": null
       },
       "activity_points": 0.25,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -7055,7 +7055,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7072,7 +7072,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7089,41 +7089,41 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-194FE158795C",
       "name": "한국항공대학교",
-      "weekly_index": 69.8,
+      "weekly_index": 71.3,
       "dims": {
-        "B": 83.0,
+        "B": 82.9,
         "R": 52.2,
         "I": 50.6,
         "D": 66.3,
-        "G": 80.4,
+        "G": 80.1,
         "E": 51.3
       },
       "activity_points": 5.23,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 4
     },
     {
       "university_id": "UNI-25A125C88049",
       "name": "한남대학교",
-      "weekly_index": 50.1,
+      "weekly_index": 50.0,
       "dims": {
-        "B": 61.6,
+        "B": 61.5,
         "R": null,
         "I": null,
         "D": 49.3,
-        "G": 41.8,
+        "G": 41.7,
         "E": null
       },
       "activity_points": 1.38,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 4
     },
@@ -7140,7 +7140,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7157,7 +7157,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -7174,24 +7174,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-E57814CF9268",
       "name": "한림대학교",
-      "weekly_index": 54.0,
+      "weekly_index": 53.9,
       "dims": {
-        "B": 50.3,
+        "B": 50.2,
         "R": 57.0,
         "I": null,
-        "D": 75.7,
+        "D": 75.5,
         "G": 45.5,
         "E": null
       },
       "activity_points": 6.81,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 13
     },
@@ -7208,26 +7208,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-65EE7E6DA008",
       "name": "한서대학교",
-      "weekly_index": 66.0,
+      "weekly_index": 67.6,
       "dims": {
-        "B": 70.2,
+        "B": 70.1,
         "R": 53.1,
         "I": 51.5,
-        "D": 63.2,
-        "G": 83.6,
+        "D": 63.1,
+        "G": 83.5,
         "E": 51.4
       },
-      "activity_points": 7.88,
-      "observed_days": 4,
-      "mention_days": 4,
-      "source_diversity": 8
+      "activity_points": 8.4,
+      "observed_days": 5,
+      "mention_days": 5,
+      "source_diversity": 9
     },
     {
       "university_id": "UNI-B95E1B808B9D",
@@ -7242,14 +7242,14 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
     {
       "university_id": "UNI-E89D60749C31",
       "name": "한세대학교",
-      "weekly_index": 64.1,
+      "weekly_index": 64.6,
       "dims": {
         "B": 63.8,
         "R": 51.7,
@@ -7259,7 +7259,7 @@
         "E": null
       },
       "activity_points": 2.82,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 7
     },
@@ -7276,24 +7276,24 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-111BB477BB1C",
       "name": "한양대학교",
-      "weekly_index": 65.2,
+      "weekly_index": 66.5,
       "dims": {
-        "B": 71.5,
+        "B": 71.3,
         "R": 53.1,
         "I": 51.2,
         "D": 62.2,
-        "G": 79.2,
+        "G": 79.1,
         "E": null
       },
       "activity_points": 11.49,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 4,
       "source_diversity": 24
     },
@@ -7310,7 +7310,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7323,11 +7323,11 @@
         "R": 51.5,
         "I": null,
         "D": 13.9,
-        "G": 98.4,
+        "G": 98.3,
         "E": null
       },
       "activity_points": 1.14,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     },
@@ -7344,7 +7344,7 @@
         "E": null
       },
       "activity_points": 0.77,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 3
     },
@@ -7361,7 +7361,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7378,7 +7378,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7395,7 +7395,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7412,7 +7412,7 @@
         "E": null
       },
       "activity_points": 0.26,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 1
     },
@@ -7429,26 +7429,26 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-D41B558E2351",
       "name": "호원대학교",
-      "weekly_index": 71.5,
+      "weekly_index": 72.0,
       "dims": {
-        "B": 62.7,
+        "B": 62.6,
         "R": 51.5,
         "I": 50.6,
         "D": 53.7,
-        "G": 93.4,
+        "G": 93.3,
         "E": null
       },
-      "activity_points": 2.11,
-      "observed_days": 4,
-      "mention_days": 2,
-      "source_diversity": 2
+      "activity_points": 2.37,
+      "observed_days": 5,
+      "mention_days": 3,
+      "source_diversity": 3
     },
     {
       "university_id": "UNI-9BBEE44F959B",
@@ -7463,16 +7463,16 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
     {
       "university_id": "UNI-EB7E1F7D8503",
       "name": "홍익대학교",
-      "weekly_index": 61.0,
+      "weekly_index": 61.2,
       "dims": {
-        "B": 69.0,
+        "B": 68.9,
         "R": 51.5,
         "I": null,
         "D": 49.2,
@@ -7480,7 +7480,7 @@
         "E": null
       },
       "activity_points": 0.76,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 2,
       "source_diversity": 2
     },
@@ -7497,7 +7497,7 @@
         "E": null
       },
       "activity_points": 0.0,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 0,
       "source_diversity": 0
     },
@@ -7514,7 +7514,7 @@
         "E": null
       },
       "activity_points": 0.51,
-      "observed_days": 4,
+      "observed_days": 5,
       "mention_days": 1,
       "source_diversity": 2
     }

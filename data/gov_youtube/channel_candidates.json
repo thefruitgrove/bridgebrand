@@ -1,21 +1,11 @@
 {
-  "as_of_date": "2026-12-05",
+  "as_of_date": "2026-12-07",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M12": {
-      "channel_id": "UCBjpRptiBC74ZGkAuSy6HWA",
-      "title": "통상라운지",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M13": {
-      "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
-      "title": "보건복지부TV",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M14": {
       "channel_id": "UCcyXjAdiepuKgmJO2C2fEmA",
@@ -28,8 +18,18 @@
       "reason": "awaiting_human_verification"
     },
     "GOV-M16": {
-      "channel_id": "UCZPJio1pgWeSOx5QeIonoXg",
-      "title": "남성가족부",
+      "channel_id": "UCJwL2iPJe9t8T3r4G8zPNlQ",
+      "title": "문경화tv",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M17": {
+      "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
+      "title": "국토교통부",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M18": {
+      "channel_id": "UCgISSs3Odu2Wj_bhH-GHvnw",
+      "title": "해양수산부",
       "reason": "awaiting_human_verification"
     }
   }
