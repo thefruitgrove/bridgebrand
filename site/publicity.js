@@ -41,7 +41,7 @@ function relationshipDiagram(diagram){
  }).join('')+'</div><p>막대는 기사에서 해석 가능한 축만 표시합니다. 축의 길이는 서로 다른 분야의 절대 우열을 뜻하지 않습니다.</p></figure>';
 }
 /* Copy published PUBLICITY content without altering the underlying article payload. */
-function copyText(a,blog){
+function copyText(a){
  var p=a.payload||{},overall=a.domain==='ALL',rows=p.table||[];
  var heads=overall?['영역','공개 대상','관측일 수']:['일별 순위','대상','Daily','Weekly*','당주 활동 P','신뢰'];
  var keys=overall?['domain','eligible','observation_days']:['rank','name','daily','weekly','activity','trust'];
@@ -64,7 +64,6 @@ function copyText(a,blog){
  (p.sections||[]).slice(1).forEach(function(s){parts.push((s.heading||'')+'\n'+(s.paragraphs||[]).join('\n\n'));});
  if((p.limitations||[]).length)parts.push('이 분석을 읽는 기준\n'+p.limitations.map(function(x){return '• '+x;}).join('\n'));
  parts.push('원문: '+url.href);
- if(blog)parts.push('BRIDGE 브랜드평판지수 | SignalBridge\n이 글은 BRIDGE PUBLICITY에서 공개자료를 바탕으로 작성한 분석입니다. 상세 자료와 최신 정정사항은 원문을 확인해 주세요.\nBRIDGE 공식 홈페이지: https://bridgebrand.co.kr');
  return parts.filter(function(x){return x!==''&&x!=null;}).join('\n\n');
 }
 function writeCopy(text,onSuccess,onError){
@@ -75,6 +74,20 @@ function writeCopy(text,onSuccess,onError){
  }
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(onSuccess).catch(fallback);
  else fallback();
+}
+function saveArticlePng(a){
+ var status=document.getElementById('pubCopyStatus');
+ if(typeof html2canvas!=='function'){status.textContent='이미지 저장 도구를 불러오지 못했습니다.';return;}
+ var target=document.getElementById('pubArticle'),button=document.getElementById('pubSaveImage');
+ button.disabled=true;status.textContent='기사 전체를 PNG로 변환하고 있습니다.';
+ html2canvas(target,{backgroundColor:'#FFFEFA',scale:1.5,useCORS:true,
+  ignoreElements:function(el){return el.classList&&(el.classList.contains('pub-share')||el.classList.contains('pub-index-link'));}})
+ .then(function(canvas){
+  var anchor=document.createElement('a');anchor.download='BRIDGE_PUBLICITY_'+a.id+'.png';
+  anchor.href=canvas.toDataURL('image/png');anchor.click();
+  status.textContent='PNG 다운로드를 요청했습니다.';
+ }).catch(function(){status.textContent='이미지 저장에 실패했습니다. 기사 복사를 이용해 주세요.';})
+ .finally(function(){button.disabled=false;});
 }
 function renderArticle(id){
  var a=articles.find(function(x){return x.id===id;});document.getElementById('pubBoard').hidden=true;document.getElementById('pubArticle').hidden=false;
@@ -91,7 +104,7 @@ function renderArticle(id){
  '<div class="pub-profiles">'+(p.profiles||[]).map(radar).join('')+'</div>'+
  relationshipDiagram(p.diagram)+
  (p.sections||[]).slice(1).map(function(s){return '<section><h3>'+esc(s.heading)+'</h3>'+s.paragraphs.map(function(t){return '<p>'+esc(t)+'</p>';}).join('')+'</section>';}).join('')+
- '<aside class="pub-limit"><p><b>이 분석을 읽는 기준</b></p><ul>'+(p.limitations||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></aside><div class="pub-share"><button id="pubCopy" type="button">기사 주소 복사</button><button id="pubCopyFull" type="button">기사 복사</button><button id="pubCopyBlog" type="button">블로그용 복사</button><span id="pubCopyStatus" role="status" aria-live="polite"></span></div>';
+ '<aside class="pub-limit"><p><b>이 분석을 읽는 기준</b></p><ul>'+(p.limitations||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></aside><div class="pub-share"><button id="pubCopy" type="button">기사 주소 복사</button><button id="pubCopyFull" type="button">기사 복사</button><button id="pubSaveImage" type="button">기사 이미지 저장</button><span id="pubCopyStatus" role="status" aria-live="polite"></span></div>';
  function bindCopy(id,makeText){
   document.getElementById(id).onclick=function(){
    var status=document.getElementById('pubCopyStatus');status.textContent='';
@@ -100,7 +113,7 @@ function renderArticle(id){
  }
  bindCopy('pubCopy',function(){return location.href;});
  bindCopy('pubCopyFull',function(){return copyText(a,false);});
- bindCopy('pubCopyBlog',function(){return copyText(a,true);});
+ document.getElementById('pubSaveImage').onclick=function(){saveArticlePng(a);};
 }
 function render(){var id=new URLSearchParams(location.search).get('id');if(id)renderArticle(id);else issueList();document.getElementById('pubStatus').textContent=fallback?'연결 지연으로 마지막 검증 공개본을 표시합니다. 실시간 발행 상태는 다시 확인해 주세요.':'매주 수·금 영역별 4편 · 다음 주 월요일 종합 1편. 예약 기사는 공개 시각 이후에 열립니다.';}
 function load(){var headers={apikey:cfg.key};if(cfg.key&&cfg.key.indexOf('eyJ')===0)headers.Authorization='Bearer '+cfg.key;
