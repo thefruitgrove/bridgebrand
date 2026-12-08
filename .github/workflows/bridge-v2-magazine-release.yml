@@ -13,6 +13,9 @@ on:
       - 'tests/test_v2_editorial.py'
       - 'tools/apply_v2_editorial_layout.py'
       - 'site/bridge-v2-edition-full.css'
+      - 'site/publicity.js'
+      - 'site/publicity.html'
+      - 'site/publicity-article.html'
       - 'tests/test_v2_full_edition.py'
   workflow_dispatch:
 
@@ -42,6 +45,7 @@ jobs:
           node --check site/bridge-v2.js
           node --check site/intelligence.js
           node --check site/briefing.js
+          node --check site/publicity.js
       - name: Magazine composition and repeated-build tests
         run: |
           python -m unittest discover -s tests -p 'test_v2_editorial.py' -v
