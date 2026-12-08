@@ -193,6 +193,8 @@ body{background:#FFFDF7;color:#17191D}
   .v2-footer .v2-photo-credit{font-size:12px;line-height:1.85}
 }
 
-/* Keep the existing weekly and PUBLICITY links on consecutive lines. */
-.v2-discover>.v2-container>.v2-mag-plain-link{display:flex;width:fit-content;max-width:100%}
-.v2-discover>.v2-container>.v2-mag-plain-link+.v2-mag-plain-link{margin-top:12px}
+/* Paired reading links: side-by-side on desktop, consecutive lines on mobile. */
+.v2-discover-resource-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;margin-top:28px}
+.v2-discover-resource-links>.v2-mag-plain-link{display:inline-flex;width:fit-content;max-width:100%;margin:0;justify-content:space-between}
+.v2-discover-resource-links>.v2-mag-plain-link:nth-child(2){justify-self:end}
+@media(max-width:760px){.v2-discover-resource-links{grid-template-columns:minmax(0,1fr);gap:12px}.v2-discover-resource-links>.v2-mag-plain-link:nth-child(2){justify-self:start}}
