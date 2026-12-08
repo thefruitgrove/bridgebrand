@@ -21,3 +21,22 @@
 .pub-archive{margin-top:66px;padding-top:30px;border-top:1px solid #c3ad7b80}.pub-archive-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:20px}.pub-archive-head span{font-size:10px;font-weight:800;letter-spacing:.19em;color:#d3b979}.pub-archive-head p{margin:0;color:#8fa0a4;font-size:12px}.pub-archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.pub-archive-card{display:flex;min-height:250px;padding:22px;border:1px solid #66727666;background:#101820;color:#eee8dc;text-align:left;flex-direction:column;cursor:pointer;transition:.2s}.pub-archive-card:hover,.pub-archive-card.active{border-color:#c3a566;background:#17222c;transform:translateY(-2px)}.pub-archive-card>span{color:#9aa8aa;font-size:9px;letter-spacing:.15em}.pub-archive-card>b{margin:22px 0 10px;font:400 25px/1.3 'Noto Serif KR',serif;color:#f1eadc}.pub-archive-card>em{font-style:normal;color:#c4a667;font-size:10px;letter-spacing:.12em}.pub-archive-card>p{margin:18px 0;color:#aab5b8;font:400 13px/1.75 'Noto Serif KR',serif;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.pub-archive-card>i{margin-top:auto;font-style:normal;color:#d1ba88;font-size:9px;letter-spacing:.12em}.pub-issue-archive-detail{scroll-margin-top:90px;margin-top:52px;padding-top:30px;border-top:1px solid #8a989b45}
 @media(max-width:850px){.pub-archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.pub-archive{margin-top:48px}.pub-archive-head{display:block}.pub-archive-head p{margin-top:8px}.pub-archive-grid{grid-template-columns:1fr}.pub-archive-card{min-height:210px}}
+
+/* PUBLICITY uses the existing BRIDGE paper, ink and blue palette. */
+.bridge-editorial .pub-shell{background:var(--bv-paper,#FFFDF7);color:var(--bv-ink,#17191D)}
+.bridge-editorial .pub-cover{min-height:0;background:transparent;color:inherit;border-bottom:1px solid var(--bv-stroke,#D0D4DC)}
+.bridge-editorial .pub-cover h1,.bridge-editorial .pub-intro{color:var(--bv-ink,#17191D)}
+.bridge-editorial .pub-back,.bridge-editorial .pub-kicker,.bridge-editorial .pub-cover h1 span{color:var(--bv-blue,#2458F5)}
+.bridge-editorial .pub-schedule{border-color:var(--bv-stroke,#D0D4DC)}
+.bridge-editorial .pub-schedule span{color:#637080}
+.bridge-editorial .pub-article{border:1px solid var(--bv-stroke,#D0D4DC);border-top:2px solid var(--bv-blue,#2458F5)}
+.bridge-editorial .pub-archive-card{background:var(--bv-paper,#FFFDF7);color:var(--bv-ink,#17191D);border-color:var(--bv-stroke,#D0D4DC)}
+.bridge-editorial .pub-archive-card:hover,.bridge-editorial .pub-archive-card.active{background:#E9F0FF;border-color:var(--bv-blue,#2458F5)}
+.bridge-editorial .pub-archive-card>b{color:var(--bv-ink,#17191D)}
+.bridge-editorial .pub-archive-card :is(em,i),.bridge-editorial .pub-archive-head span{color:var(--bv-blue,#2458F5)}
+.bridge-editorial .pub-archive-card :is(span,p),.bridge-editorial .pub-archive-head p{color:#556170}
+.bridge-editorial .pub-relationship-diagram{border-color:var(--bv-stroke,#D0D4DC);background:#F2F4F7}
+.bridge-editorial .pub-diagram-track{background:#DDE2E8}
+.bridge-editorial .pub-diagram-track i{background:var(--bv-blue,#2458F5)}
+.bridge-editorial .pub-diagram-item small,.bridge-editorial .pub-relationship-diagram>p{color:#556170}
+.bridge-editorial .pub-share{flex-wrap:wrap}

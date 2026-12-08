@@ -192,3 +192,7 @@ body{background:#FFFDF7;color:#17191D}
 @media(max-width:760px){
   .v2-footer .v2-photo-credit{font-size:12px;line-height:1.85}
 }
+
+/* Keep the existing weekly and PUBLICITY links on consecutive lines. */
+.v2-discover>.v2-container>.v2-mag-plain-link{display:flex;width:fit-content;max-width:100%}
+.v2-discover>.v2-container>.v2-mag-plain-link+.v2-mag-plain-link{margin-top:12px}
