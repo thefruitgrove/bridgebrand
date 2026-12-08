@@ -16,6 +16,7 @@ on:
       - 'site/publicity.js'
       - 'site/publicity.html'
       - 'site/publicity-article.html'
+      - 'publicity/build.py'
       - 'tests/test_v2_full_edition.py'
   workflow_dispatch:
 
@@ -88,6 +89,11 @@ jobs:
              if 'class="intel-page' in h and 'bridge-editorial' not in h:raise ValueError('Body missing class '+name)
           assert (root/'legacy-home.html').exists()
           assert (root/'site_fix/index.html').read_text(encoding='utf-8')==home
+          for pub in ('publicity.html','publicity-article.html'):
+             html=(root/pub).read_text(encoding='utf-8')
+             assert 'publicity.js?v=20261208-copy-v1' in html, f'PUBLICITY generated shell has stale script: {pub}'
+          js=(root/'publicity.js').read_text(encoding='utf-8')
+          assert all(key in js for key in ('pubCopyFull','pubCopyBlog')), 'PUBLICITY copy actions missing'
           print('PASS: 14 detail pages, reversible home and 400-score snapshot')
           PY
       - name: Publish static presentation only; preserve all historical data
