@@ -2,10 +2,10 @@
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def build_publicity(head,header,footer):
-    body='''<link rel="stylesheet" href="publicity.css?v=20261015-3">
+    body='''<link rel="stylesheet" href="publicity.css?v=20261208-1">
 <main class="pub-shell">
   <section class="pub-cover">
-    <a class="pub-back" href="index.html">BRIDGE / SIGNALBRIDGE</a>
+    <a class="pub-back" href="index.html">BRIDGE / PUBLICITY</a>
     <div class="pub-kicker">THE INTERPRETATION OF SIGNALS</div>
     <h1 id="pubHeading">Publicity<span>.</span></h1>
     <p class="pub-intro" id="pubIntro">순위로 시선을 열고, 여섯 축으로 이유를 설명합니다.<br>점수·활동량·근거 범위를 구분해 이번 회차에서 확인된 변화와 다음 질문을 전합니다.</p>

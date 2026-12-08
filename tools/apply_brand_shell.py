@@ -68,7 +68,7 @@ EDITORIAL_PAGES = {
     "cpr.html", "gov.html", "uni.html", "star.html", "this-week.html",
     "intelligence.html", "subscribe.html", "briefing.html",
     "methodology.html", "trust.html", "data-extraction.html", "about.html",
-    "contact.html", "publicity.html",
+    "contact.html", "publicity.html", "publicity-article.html",
 }
 EDITORIAL_WORDMARK = (
     '<a class="logo bridge-editorial-logo" href="index.html" '
