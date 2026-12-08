@@ -22,6 +22,6 @@ def build_publicity(head,header,footer):
   </article>
   <div class="pub-note">PUBLICITY는 공개자료에서 확인된 결과를 기사 형식으로 설명합니다. 순위는 같은 분야와 공개 범위 안의 상대적 위치이며, 활동량은 긍정 평판과 같지 않습니다. 관측되지 않은 축과 수집 실패도 낮은 점수로 바꾸지 않습니다.</div>
 </main>
-<script src="publicity-config.js?v=1" defer></script><script src="publicity.js?v=20261016-5" defer></script>'''
+<script src="publicity-config.js?v=1" defer></script><script src="publicity.js?v=20261208-copy-v1" defer></script>'''
     shell=head('BRIDGE — PUBLICITY')+header('PUBLICITY')+body+footer('index')
     for name in ('publicity.html','publicity-article.html'):(ROOT/'site'/name).write_text(shell)
