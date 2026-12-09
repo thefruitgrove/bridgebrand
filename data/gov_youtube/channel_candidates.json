@@ -1,21 +1,11 @@
 {
-  "as_of_date": "2026-12-07",
+  "as_of_date": "2026-12-09",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M14": {
-      "channel_id": "UCcyXjAdiepuKgmJO2C2fEmA",
-      "title": "기후에너지환경부",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M15": {
-      "channel_id": "UC_fFLoUU8NzaZ0G7jlE1DQA",
-      "title": "고용노동부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M16": {
       "channel_id": "UCJwL2iPJe9t8T3r4G8zPNlQ",
@@ -30,6 +20,16 @@
     "GOV-M18": {
       "channel_id": "UCgISSs3Odu2Wj_bhH-GHvnw",
       "title": "해양수산부",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M19": {
+      "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
+      "title": "중소벤처기업부",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M20": {
+      "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
+      "title": "대한민국 국가데이터처",
       "reason": "awaiting_human_verification"
     }
   }
