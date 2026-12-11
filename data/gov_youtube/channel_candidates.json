@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-10",
+  "as_of_date": "2026-12-11",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M17": {
-      "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
-      "title": "국토교통부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M18": {
       "channel_id": "UCgISSs3Odu2Wj_bhH-GHvnw",
@@ -30,6 +25,11 @@
     "GOV-M21": {
       "channel_id": "UCsIvXMp-dXksyQ9wrj7o-ZQ",
       "title": "대통령경호처",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M22": {
+      "channel_id": "UCBzWK8pO62qviwa0yPQWo3w",
+      "title": "법제처",
       "reason": "awaiting_human_verification"
     }
   }

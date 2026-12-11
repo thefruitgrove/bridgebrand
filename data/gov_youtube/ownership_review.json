@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:04:56.106410+09:00",
+  "checked_at": "2026-12-11T20:48:15.309477+09:00",
   "review": {
     "GOV-C02": {
       "status": "review",
@@ -34,11 +34,6 @@
       "status": "review",
       "homepage": "https://www.chungbuk.go.kr",
       "reason": "RemoteDisconnected"
-    },
-    "GOV-C14": {
-      "status": "review",
-      "homepage": "https://www.jeonnam.go.kr",
-      "reason": "URLError"
     },
     "GOV-C16": {
       "status": "review",
