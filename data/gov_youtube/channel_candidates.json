@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-11",
+  "as_of_date": "2026-12-12",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M18": {
-      "channel_id": "UCgISSs3Odu2Wj_bhH-GHvnw",
-      "title": "해양수산부",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M19": {
       "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
@@ -30,6 +25,11 @@
     "GOV-M22": {
       "channel_id": "UCBzWK8pO62qviwa0yPQWo3w",
       "title": "법제처",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M23": {
+      "channel_id": "UCtftOV8ehYjzkIYwlok-exw",
+      "title": "식품의약품안전처",
       "reason": "awaiting_human_verification"
     }
   }
