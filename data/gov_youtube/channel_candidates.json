@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-13",
+  "as_of_date": "2026-12-14",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
@@ -7,14 +7,9 @@
     "GOV-C03": {
       "reason": "ownership_evidence_required"
     },
-    "GOV-M20": {
-      "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-      "title": "대한민국 국가데이터처",
-      "reason": "awaiting_human_verification"
-    },
     "GOV-M21": {
-      "channel_id": "UCsIvXMp-dXksyQ9wrj7o-ZQ",
-      "title": "대통령경호처",
+      "channel_id": "UCpHK67QPOt9bgtM11XjMusw",
+      "title": "인재교육tv",
       "reason": "awaiting_human_verification"
     },
     "GOV-M22": {
@@ -30,6 +25,11 @@
     "GOV-M25": {
       "channel_id": "UCVTdK_EozBDQ7ICMPJdbpzQ",
       "title": "국세청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M26": {
+      "channel_id": "UCYwx4uxuwZ0i_hdjaHmWn-Q",
+      "title": "관세청",
       "reason": "awaiting_human_verification"
     }
   }
