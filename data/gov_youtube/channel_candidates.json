@@ -1,21 +1,11 @@
 {
-  "as_of_date": "2026-12-14",
+  "as_of_date": "2026-12-16",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M21": {
-      "channel_id": "UCpHK67QPOt9bgtM11XjMusw",
-      "title": "인재교육tv",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M22": {
-      "channel_id": "UCBzWK8pO62qviwa0yPQWo3w",
-      "title": "법제처",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M23": {
       "channel_id": "UCtftOV8ehYjzkIYwlok-exw",
@@ -30,6 +20,16 @@
     "GOV-M26": {
       "channel_id": "UCYwx4uxuwZ0i_hdjaHmWn-Q",
       "title": "관세청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M27": {
+      "channel_id": "UCCSCFEMcWJCeJuNSY85h4pA",
+      "title": "조달청TV",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M28": {
+      "channel_id": "UCMJT0eTibuW_AZEEBecrkng",
+      "title": "공정거래위원회 TV",
       "reason": "awaiting_human_verification"
     }
   }
