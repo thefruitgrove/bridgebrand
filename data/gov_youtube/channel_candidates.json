@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-16",
+  "as_of_date": "2026-12-17",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M23": {
-      "channel_id": "UCtftOV8ehYjzkIYwlok-exw",
-      "title": "식품의약품안전처",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M25": {
       "channel_id": "UCVTdK_EozBDQ7ICMPJdbpzQ",
@@ -30,6 +25,11 @@
     "GOV-M28": {
       "channel_id": "UCMJT0eTibuW_AZEEBecrkng",
       "title": "공정거래위원회 TV",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M29": {
+      "channel_id": "UCbLhiGCUNY0ufWIATLCnBrw",
+      "title": "공소청",
       "reason": "awaiting_human_verification"
     }
   }
