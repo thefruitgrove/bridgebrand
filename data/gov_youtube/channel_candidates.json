@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-17",
+  "as_of_date": "2026-12-18",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M25": {
-      "channel_id": "UCVTdK_EozBDQ7ICMPJdbpzQ",
-      "title": "국세청",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M26": {
       "channel_id": "UCYwx4uxuwZ0i_hdjaHmWn-Q",
@@ -30,6 +25,11 @@
     "GOV-M29": {
       "channel_id": "UCbLhiGCUNY0ufWIATLCnBrw",
       "title": "공소청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M30": {
+      "channel_id": "UC7-PyZbi_QIthI3WFtopzLw",
+      "title": "대한민국 경찰청",
       "reason": "awaiting_human_verification"
     }
   }
