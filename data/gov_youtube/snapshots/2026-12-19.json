@@ -1,0 +1,351 @@
+{
+  "as_of_date": "2026-12-19",
+  "mapping_version": "2026.10-v5-official-links-1",
+  "entities": {
+    "GOV-C01": {
+      "channel": {
+        "id": "UCZUPZW5idAxYp-Asj__lVAA",
+        "title": "서울시 · Seoul",
+        "subscribers": 335000,
+        "total_views": 148502259,
+        "video_count": 7345
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 89942,
+        "median_views": 1496,
+        "median_views_per_day": 557.8,
+        "likes": 1201,
+        "comments": 832,
+        "engagement_per_1000_views": 31.85386137733206,
+        "identity_continuity": 33.85214007782101,
+        "action_content_count": 8,
+        "action_engagement_per_1000_views": 15.430215325603696
+      },
+      "daily_total_view_delta": 119566,
+      "scores": {
+        "B": 40.5,
+        "R": 80.0,
+        "I": 77.78,
+        "G": 50.0
+      },
+      "identity_score": 77.78
+    },
+    "GOV-C04": {
+      "channel": {
+        "id": "UC960xfXepXPsJ8HHePGvAKw",
+        "title": "인천광역시",
+        "subscribers": 91300,
+        "total_views": 81268111,
+        "video_count": 7872
+      },
+      "metrics": {
+        "output_count": 24,
+        "views": 1987191,
+        "median_views": 1427.5,
+        "median_views_per_day": 490.0,
+        "likes": 645,
+        "comments": 36,
+        "engagement_per_1000_views": 0.3608108128509036,
+        "identity_continuity": 46.93877551020408,
+        "action_content_count": 5,
+        "action_engagement_per_1000_views": 0.23673865190995738
+      },
+      "daily_total_view_delta": 4272,
+      "scores": {
+        "B": 82.5,
+        "R": 0.0,
+        "I": 100.0,
+        "G": 0.0
+      },
+      "identity_score": 100.0
+    },
+    "GOV-C05": {
+      "channel": {
+        "id": "UCpCtv8fw6egexjhOJpN1IZw",
+        "title": "전남광주통합특별시 공식 채널",
+        "subscribers": 103000,
+        "total_views": 27453545,
+        "video_count": 821
+      },
+      "metrics": {
+        "output_count": 9,
+        "views": 84372,
+        "median_views": 7297,
+        "median_views_per_day": 608.0833333333334,
+        "likes": 144,
+        "comments": 10,
+        "engagement_per_1000_views": 1.943772815626037,
+        "identity_continuity": 7.142857142857142,
+        "action_content_count": 0,
+        "action_engagement_per_1000_views": 0.0
+      },
+      "daily_total_view_delta": 15448,
+      "scores": {
+        "B": 37.5,
+        "R": 10.0,
+        "I": 0.0
+      },
+      "identity_score": 0.0
+    },
+    "GOV-C06": {
+      "channel": {
+        "id": "UCzIgmDjE0lFDu2IhEF_ewOA",
+        "title": "대전TV - 대전광역시 공식 유튜브 채널",
+        "subscribers": 34100,
+        "total_views": 26642691,
+        "video_count": 2202
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 143315,
+        "median_views": 311,
+        "median_views_per_day": 136.0,
+        "likes": 363,
+        "comments": 120,
+        "engagement_per_1000_views": 4.2075149146983915,
+        "identity_continuity": 24.623115577889447,
+        "action_content_count": 4,
+        "action_engagement_per_1000_views": 89.8021308980213
+      },
+      "daily_total_view_delta": 209102,
+      "scores": {
+        "B": 33.0,
+        "R": 30.0,
+        "I": 55.56,
+        "G": 75.0
+      },
+      "identity_score": 55.56
+    },
+    "GOV-C07": {
+      "channel": {
+        "id": "UCTHZPqsEmZLP5rrCLXJFwNg",
+        "title": "울산시청TV - 울산광역시 공식 채널 ",
+        "subscribers": 51400,
+        "total_views": 28323637,
+        "video_count": 4603
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 9382,
+        "median_views": 189,
+        "median_views_per_day": 51.0,
+        "likes": 192,
+        "comments": 79,
+        "engagement_per_1000_views": 37.30547857599659,
+        "identity_continuity": 39.037433155080215,
+        "action_content_count": 2,
+        "action_engagement_per_1000_views": 108.33333333333334
+      },
+      "daily_total_view_delta": 23560,
+      "scores": {
+        "B": 0.0,
+        "R": 100.0,
+        "I": 88.89,
+        "G": 62.5
+      },
+      "identity_score": 88.89
+    },
+    "GOV-C09": {
+      "channel": {
+        "id": "UCIuDua3JS1-m9zi4CuAqBVw",
+        "title": "경기도청",
+        "subscribers": 198000,
+        "total_views": 122799525,
+        "video_count": 3136
+      },
+      "metrics": {
+        "output_count": 21,
+        "views": 1545924,
+        "median_views": 1558,
+        "median_views_per_day": 83.54545454545455,
+        "likes": 2151,
+        "comments": 3275,
+        "engagement_per_1000_views": 5.628349129711422,
+        "identity_continuity": 22.988505747126435,
+        "action_content_count": 5,
+        "action_engagement_per_1000_views": 90.77817935396432
+      },
+      "daily_total_view_delta": 326649,
+      "scores": {
+        "B": 62.0,
+        "R": 50.0,
+        "I": 33.33,
+        "G": 87.5
+      },
+      "identity_score": 33.33
+    },
+    "GOV-C17": {
+      "channel": {
+        "id": "UCK2JegInDWoDtwEpjh4HzLg",
+        "title": "제주도TV·Jeju",
+        "subscribers": 180000,
+        "total_views": 30851103,
+        "video_count": 3448
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 200523,
+        "median_views": 8051,
+        "median_views_per_day": 688.75,
+        "likes": 626,
+        "comments": 12,
+        "engagement_per_1000_views": 3.241523416266463,
+        "identity_continuity": 26.066350710900476,
+        "action_content_count": 4,
+        "action_engagement_per_1000_views": 5.5437869022400506
+      },
+      "daily_total_view_delta": 23062,
+      "scores": {
+        "B": 64.0,
+        "R": 20.0,
+        "I": 66.67,
+        "G": 12.5
+      },
+      "identity_score": 66.67
+    },
+    "GOV-M24": {
+      "channel": {
+        "id": "UCUAYkowhhWi7W5EPHpSO_gg",
+        "title": "국민권익위원회  권익비전",
+        "subscribers": 95700,
+        "total_views": 76616803,
+        "video_count": 2849
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 1482176,
+        "median_views": 141,
+        "median_views_per_day": 10.666666666666666,
+        "likes": 5325,
+        "comments": 3000,
+        "engagement_per_1000_views": 7.640792996243361,
+        "identity_continuity": 56.57894736842105,
+        "action_content_count": 16,
+        "action_engagement_per_1000_views": 18.619057562469546
+      },
+      "daily_total_view_delta": 175772,
+      "scores": {
+        "B": 50.0,
+        "R": 50.0,
+        "I": 50.0,
+        "G": 50.0
+      },
+      "identity_score": 50.0
+    },
+    "GOV-C13": {
+      "channel": {
+        "id": "UCgciFvhDgtOBu6ieoE9zdhg",
+        "title": "전북특별자치도",
+        "subscribers": 109000,
+        "total_views": 147103594,
+        "video_count": 2323
+      },
+      "metrics": {
+        "output_count": 10,
+        "views": 215067,
+        "median_views": 12267.5,
+        "median_views_per_day": 1117.3782894736842,
+        "likes": 1132,
+        "comments": 1002,
+        "engagement_per_1000_views": 14.5815025085206,
+        "identity_continuity": 17.02127659574468,
+        "action_content_count": 2,
+        "action_engagement_per_1000_views": 22.0642517647254
+      },
+      "daily_total_view_delta": 9129,
+      "scores": {
+        "B": 74.0,
+        "R": 60.0,
+        "I": 22.22,
+        "G": 37.5
+      },
+      "identity_score": 22.22
+    },
+    "GOV-C14": {
+      "channel": {
+        "id": "UCgdZeqgyKQL1durJSAsFAnw",
+        "title": "전남광주통합특별시 공식 채널",
+        "subscribers": 160000,
+        "total_views": 25675929,
+        "video_count": 2809
+      },
+      "metrics": {
+        "output_count": 4,
+        "views": 310814,
+        "median_views": 3128.5,
+        "median_views_per_day": 616.4318181818182,
+        "likes": 1239,
+        "comments": 95,
+        "engagement_per_1000_views": 4.597604998487842,
+        "identity_continuity": null,
+        "action_content_count": 0,
+        "action_engagement_per_1000_views": 0.0
+      },
+      "daily_total_view_delta": 26202,
+      "scores": {
+        "B": 73.5,
+        "R": 40.0
+      },
+      "identity_score": null
+    },
+    "GOV-C15": {
+      "channel": {
+        "id": "UClUMxNBoKujXtXtzdqhq9sg",
+        "title": "보이소 TV, BOISO TV",
+        "subscribers": 378000,
+        "total_views": 48008190,
+        "video_count": 1998
+      },
+      "metrics": {
+        "output_count": 17,
+        "views": 316307,
+        "median_views": 2153,
+        "median_views_per_day": 311.8,
+        "likes": 2447,
+        "comments": 3906,
+        "engagement_per_1000_views": 32.43367993752905,
+        "identity_continuity": 12.781954887218044,
+        "action_content_count": 13,
+        "action_engagement_per_1000_views": 43.35146470935186
+      },
+      "daily_total_view_delta": 23515,
+      "scores": {
+        "B": 66.0,
+        "R": 90.0,
+        "I": 11.11,
+        "G": 100.0
+      },
+      "identity_score": 11.11
+    },
+    "GOV-C12": {
+      "channel": {
+        "id": "UCboJhXNpjKROxeOsjvkyk9w",
+        "title": "충청남도(Chungnam) 충남TV",
+        "subscribers": 150000,
+        "total_views": 41835789,
+        "video_count": 5377
+      },
+      "metrics": {
+        "output_count": 25,
+        "views": 50695,
+        "median_views": 831,
+        "median_views_per_day": 194.83333333333334,
+        "likes": 908,
+        "comments": 138,
+        "engagement_per_1000_views": 23.35536048920012,
+        "identity_continuity": 24.390243902439025,
+        "action_content_count": 2,
+        "action_engagement_per_1000_views": 20.119225037257824
+      },
+      "daily_total_view_delta": 108132,
+      "scores": {
+        "B": 17.0,
+        "R": 70.0,
+        "I": 44.44,
+        "G": 25.0
+      },
+      "identity_score": 44.44
+    }
+  }
+}

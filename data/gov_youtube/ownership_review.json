@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T08:51:59.852834+09:00",
+  "checked_at": "2026-12-19T10:32:53.025632+09:00",
   "review": {
     "GOV-C02": {
       "status": "review",
@@ -15,15 +15,15 @@
         "https://www.youtube.com/@OfficialDaeguTV"
       ]
     },
-    "GOV-C04": {
-      "status": "review",
-      "homepage": "https://www.incheon.go.kr",
-      "reason": "TimeoutError"
-    },
     "GOV-C08": {
       "status": "review",
       "reason": "homepage_redirect_requires_review",
       "homepage": "https://www.sejong.go.kr"
+    },
+    "GOV-C09": {
+      "status": "review",
+      "homepage": "https://www.gg.go.kr",
+      "reason": "TimeoutError"
     },
     "GOV-C10": {
       "status": "review",
