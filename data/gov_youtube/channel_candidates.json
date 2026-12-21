@@ -1,21 +1,11 @@
 {
-  "as_of_date": "2026-12-19",
+  "as_of_date": "2026-12-21",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M27": {
-      "channel_id": "UCCSCFEMcWJCeJuNSY85h4pA",
-      "title": "조달청TV",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M28": {
-      "channel_id": "UCMJT0eTibuW_AZEEBecrkng",
-      "title": "공정거래위원회 TV",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M29": {
       "channel_id": "UCbLhiGCUNY0ufWIATLCnBrw",
@@ -30,6 +20,16 @@
     "GOV-M31": {
       "channel_id": "UCbPBCZhgG_kX_1Wb0cdu5lw",
       "title": "소방청TV",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M32": {
+      "channel_id": "UCBZxglYCbIkkvw1CAAJhOVw",
+      "title": "대한민국 산림청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M33": {
+      "channel_id": "UCr_Zc3dPwBZa6wgjLrPwdyA",
+      "title": "지식재산처",
       "reason": "awaiting_human_verification"
     }
   }
