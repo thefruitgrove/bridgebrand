@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-21",
+  "as_of_date": "2026-12-22",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M29": {
-      "channel_id": "UCbLhiGCUNY0ufWIATLCnBrw",
-      "title": "공소청",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M30": {
       "channel_id": "UC7-PyZbi_QIthI3WFtopzLw",
@@ -30,6 +25,11 @@
     "GOV-M33": {
       "channel_id": "UCr_Zc3dPwBZa6wgjLrPwdyA",
       "title": "지식재산처",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M34": {
+      "channel_id": "UCxWZbyZ-UhohFp3BYNh2d7Q",
+      "title": "국가유산청 Korea Heritage Service",
       "reason": "awaiting_human_verification"
     }
   }
