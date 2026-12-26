@@ -1,21 +1,11 @@
 {
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-26",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M32": {
-      "channel_id": "UCBZxglYCbIkkvw1CAAJhOVw",
-      "title": "대한민국 산림청",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M33": {
-      "channel_id": "UCr_Zc3dPwBZa6wgjLrPwdyA",
-      "title": "지식재산처",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M34": {
       "channel_id": "UCxWZbyZ-UhohFp3BYNh2d7Q",
@@ -30,6 +20,16 @@
     "GOV-M36": {
       "channel_id": "UCYxEwCUBTZQrWEQtZCn6-aQ",
       "title": "방위사업청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M37": {
+      "channel_id": "UC3PdND6r4mRtoAgp59jfbDg",
+      "title": "대한민국 병무청 (청춘예찬)",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M38": {
+      "channel_id": "UCl6GW0nhB6UIL05h2oF3vRA",
+      "title": "해양경찰청",
       "reason": "awaiting_human_verification"
     }
   }
