@@ -1,6 +1,7 @@
 import datetime as dt
 import inspect
 import unittest
+from unittest.mock import patch
 
 from bridge_pipeline.run import publish_daily_beta, score_day
 
@@ -11,38 +12,27 @@ class PublicationGuardTest(unittest.TestCase):
         class DB:
             def __init__(self):
                 self.calls = []
-
             def select(self, table, query):
-                self.assert_scope(query)
-                if table == "bridge_rankings":
-                    self.assert_scope(query)
-                    self_query = query
-                    assert "select=id&" in self_query
-                    assert "&limit=1" in self_query
-                    return [{"id": "rank"}]
-                raise AssertionError(f"unexpected select table: {table}")
-
-            @staticmethod
-            def assert_scope(query):
+                assert table == "bridge_rankings"
+                assert "select=id&" in query and "&limit=1" in query
                 assert "as_of_date=eq.2026-10-14" in query
                 assert "methodology_version=eq." in query
-                assert "domain=in.(" in query
-                assert "ranking_type=in.(" in query
+                assert "domain=in.(" in query and "ranking_type=in.(" in query
                 assert "entity_id=in." not in query
-
-            def patch(self, table, values, query):
-                self.assert_scope(query)
-                self.calls.append((table, values, query))
-
+                self.calls.append(("select", table, query))
+                return [{"id": "rank"}]
+            def request(self, method, table, data):
+                self.calls.append((method, table, data))
+                return {"status": "published", "verifiedRows": 400, "affectedRows": 400}
+            def patch(self, *args):
+                raise AssertionError("legacy non-atomic publication forbidden")
         db = DB()
-        publish_daily_beta(db, dt.date(2026, 10, 14))
-
+        with patch("tools.prepublish_contract.check", return_value={"ok": True}) as check:
+            publish_daily_beta(db, dt.date(2026, 10, 14))
+        check.assert_called_once()
         self.assertEqual(len(db.calls), 2)
-        self.assertEqual(db.calls[0][0], "bridge_rankings")
-        self.assertEqual(db.calls[0][1], {"published_at": None})
-        self.assertEqual(db.calls[1][0], "bridge_rankings")
-        self.assertIsNotNone(db.calls[1][1]["published_at"])
-        self.assertEqual(db.calls[0][2], db.calls[1][2])
+        self.assertEqual(db.calls[1][:2], ("POST", "rpc/bridge_publish_daily_atomic"))
+        self.assertEqual(db.calls[1][2]["p_date"], "2026-10-14")
 
     def test_no_current_eligible_scores_blocks_publication(self):
         class DB:

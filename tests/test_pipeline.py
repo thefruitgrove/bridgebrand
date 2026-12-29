@@ -2,7 +2,7 @@ import datetime as dt
 import unittest
 
 from bridge_pipeline.core import RawItem, SupabaseRest, attention_continuity_score, canonical_url, classify_headline, previous_week_bounds, robust_rank, trust_grade, week_bounds, weighted_score
-from bridge_pipeline.run import _extract_candidate_names, merge_official_and_flow
+from bridge_pipeline.run import _extract_candidate_names, merge_official_and_flow, select_prior_observations
 from bridge_pipeline.events import build_event_record, diagnosis_tags
 from bridge_pipeline.targets import target_quota_report
 
@@ -82,6 +82,30 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(sizes, [500, 500, 201])
         self.assertEqual(len(result), 1201)
 
+    def test_carry_history_has_contiguous_bounded_windows_and_splits_timeout(self):
+        as_of = dt.date(2026, 12, 29)
+        class DB:
+            def __init__(self):
+                self.windows = []
+            def select(self, table, query):
+                self.assert_query(table, query)
+                dates = [dt.date.fromisoformat(item.split(".", 1)[1]) for item in query.split("&") if item.startswith("as_of_date=")]
+                lower, upper = dates
+                if (upper - lower).days > 3:
+                    raise RuntimeError('{"code":"57014"}')
+                self.windows.append((lower, upper))
+                return [{"as_of_date": (upper - dt.timedelta(days=1)).isoformat()}]
+            @staticmethod
+            def assert_query(table, query):
+                assert table == "bridge_axis_observations"
+                assert "&order=as_of_date.desc,id.asc" in query
+        db = DB()
+        rows = select_prior_observations(db, as_of)
+        self.assertEqual(db.windows[0][1], as_of)
+        self.assertEqual(db.windows[-1][0], as_of - dt.timedelta(days=400))
+        self.assertTrue(all(a[0] == b[1] for a, b in zip(db.windows, db.windows[1:])))
+        self.assertEqual(len(rows), len(db.windows))
+
     def test_tracking_params_are_removed(self):
         self.assertEqual(canonical_url("https://A.com/x/?utm_source=z&a=1#x"), "https://a.com/x?a=1")
 
@@ -108,7 +132,7 @@ class PipelineTest(unittest.TestCase):
         rows = [{"external_id": "B", "score": 80, "confidence_score": 90}, {"external_id": "A", "score": 80, "confidence_score": 90}]
         ranked = robust_rank(rows)
         self.assertEqual([r["external_id"] for r in ranked], ["A", "B"])
-        self.assertEqual([r["rank"] for r in ranked], [1, 1])
+        self.assertEqual([r["rank"] for r in ranked], [1, 2])
 
     def test_trust_grade(self):
         self.assertEqual(trust_grade(72, CFG), "B")

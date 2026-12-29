@@ -728,6 +728,32 @@ def compute_index_metrics(db: SupabaseRest, as_of: dt.date, cfg: dict, entities:
         db.upsert("bridge_axis_weekly_coverage", weekly_coverage_rows, "entity_id,week_start,axis,methodology_version")
 
 
+def select_prior_observations(db: SupabaseRest, as_of: dt.date) -> list[dict]:
+    """Read the same 400-day carry window in bounded, stable pages."""
+    fields = "entity_id,axis,score,confidence,coverage,source_families,evidence_count,freshness_days,status,diagnostics,as_of_date"
+
+    def fetch(lower: dt.date, upper: dt.date) -> list[dict]:
+        query = (f"select={fields}&as_of_date=gte.{lower.isoformat()}"
+                 f"&as_of_date=lt.{upper.isoformat()}&order=as_of_date.desc,id.asc")
+        try:
+            return db.select("bridge_axis_observations", query)
+        except RuntimeError as exc:
+            # Split only a statement timeout; never treat missing evidence as zero.
+            if '"code":"57014"' not in str(exc) or (upper - lower).days <= 1:
+                raise
+            middle = lower + dt.timedelta(days=(upper - lower).days // 2)
+            return fetch(middle, upper) + fetch(lower, middle)
+
+    rows: list[dict] = []
+    start = as_of - dt.timedelta(days=400)
+    upper = as_of
+    while upper > start:
+        lower = max(start, upper - dt.timedelta(days=7))
+        rows.extend(fetch(lower, upper))
+        upper = lower
+    return rows
+
+
 def score_day(db: SupabaseRest, as_of: dt.date) -> None:
     cfg = load_methodology()
     # Scoring is a staging operation. Never hide an already published snapshot
@@ -796,7 +822,7 @@ def score_day(db: SupabaseRest, as_of: dt.date) -> None:
         f"select=entity_id,axis,score,confidence,coverage,source_families,evidence_count,freshness_days,status,diagnostics"
         f"&as_of_date=eq.{as_of.isoformat()}&methodology_version=eq.{cfg['version']}"
     )
-    prior_observations=db.select('bridge_axis_observations',f'select=entity_id,axis,score,confidence,coverage,source_families,evidence_count,freshness_days,status,diagnostics,as_of_date&as_of_date=lt.{as_of.isoformat()}&as_of_date=gte.{(as_of-dt.timedelta(days=400)).isoformat()}&order=as_of_date.desc')
+    prior_observations = select_prior_observations(db, as_of)
     carried=carry_valid(prior_observations,as_of,{(r['entity_id'],r['axis']) for r in existing_rows})
     for r in carried:r['methodology_version']=cfg['version']
     db.upsert('bridge_axis_observations',carried,'entity_id,as_of_date,axis,methodology_version')
