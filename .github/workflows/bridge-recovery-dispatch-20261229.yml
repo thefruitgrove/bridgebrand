@@ -1,0 +1,17 @@
+name: BRIDGE 2026-12-29 One-Time Recovery Dispatch
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bridge-recovery-dispatch-20261229.yml'
+permissions:
+  actions: write
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch guarded recovery for the current Seoul observation date
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bridge-recover-publish.yml --repo "${GITHUB_REPOSITORY}" --ref main -f as_of_date=2026-12-29
