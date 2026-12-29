@@ -1,7 +1,7 @@
 {
-  "as_of_date": "2026-12-26",
+  "as_of_date": "2026-12-29",
   "methodology_version": "2026.10-v5-beta1",
-  "generated_at": "2026-12-26T09:40:36.857322+09:00",
+  "generated_at": "2026-12-29T15:32:44.424413+09:00",
   "ok": true,
   "errors": [],
   "records": [
@@ -24,7 +24,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 51.8
+        "confidence_score": 53.25
       }
     },
     {
@@ -46,7 +46,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.52
+        "confidence_score": 39.42
       }
     },
     {
@@ -82,15 +82,15 @@
         "R": "reference",
         "I": "reference",
         "D": "reference",
-        "G": "observed",
+        "G": "maintained",
         "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "A",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 3,
-        "source_families": 3,
-        "confidence_score": 72.11
+        "source_families": 2,
+        "confidence_score": 87.5
       }
     },
     {
@@ -112,7 +112,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 59.38
+        "confidence_score": 62.41
       }
     },
     {
@@ -134,14 +134,14 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 57.34
+        "confidence_score": 57.14
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-115",
       "name": "BGF리테일",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 6,
       "axis_status": {
         "B": "observed",
@@ -151,12 +151,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 60.55
+        "confidence_score": 54.91
       }
     },
     {
@@ -178,7 +178,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 65.66
+        "confidence_score": 65.65
       }
     },
     {
@@ -266,7 +266,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 41.08
+        "confidence_score": 40.62
       }
     },
     {
@@ -310,7 +310,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.38
+        "confidence_score": 39.36
       }
     },
     {
@@ -376,7 +376,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.12
+        "confidence_score": 38.15
       }
     },
     {
@@ -406,21 +406,21 @@
       "external_id": "UNI-U17",
       "name": "세종대학교",
       "publish_status": "eligible",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "observed",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "D",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 51.42
+        "confidence_score": 57.91
       }
     },
     {
@@ -464,7 +464,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 30.64
+        "confidence_score": 31.32
       }
     },
     {
@@ -486,7 +486,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.93
+        "confidence_score": 39.78
       }
     },
     {
@@ -494,21 +494,21 @@
       "external_id": "STAR-097",
       "name": "제로베이스원",
       "publish_status": "eligible",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "observed",
         "I": "observed",
-        "D": "observed",
+        "D": "reference",
         "G": "observed",
         "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.96
+        "confidence_score": 37.26
       }
     },
     {
@@ -552,7 +552,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.24
+        "confidence_score": 34.33
       }
     },
     {
@@ -596,7 +596,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 67.87
+        "confidence_score": 67.88
       }
     },
     {
@@ -618,7 +618,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 45.16
+        "confidence_score": 45.15
       }
     },
     {
@@ -662,7 +662,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 59.07
+        "confidence_score": 59.18
       }
     },
     {
@@ -684,7 +684,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 70.1
+        "confidence_score": 70.22
       }
     },
     {
@@ -706,7 +706,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.97
+        "confidence_score": 38.14
       }
     },
     {
@@ -728,7 +728,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 30.05
+        "confidence_score": 31.03
       }
     },
     {
@@ -743,14 +743,14 @@
         "I": "observed",
         "D": "observed",
         "G": "observed",
-        "E": "observed"
+        "E": "maintained"
       },
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 46.4
+        "confidence_score": 52.47
       }
     },
     {
@@ -772,7 +772,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 43.37
+        "confidence_score": 44.18
       }
     },
     {
@@ -816,7 +816,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 28.78
+        "confidence_score": 32.18
       }
     },
     {
@@ -838,7 +838,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.7
+        "confidence_score": 39.9
       }
     },
     {
@@ -860,7 +860,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.73
+        "confidence_score": 35.75
       }
     },
     {
@@ -933,7 +933,7 @@
       "domain": "CPR",
       "external_id": "CPR-087",
       "name": "LG디스플레이",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 5,
       "axis_status": {
         "B": "observed",
@@ -943,12 +943,12 @@
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 59.0
+        "confidence_score": 54.71
       }
     },
     {
@@ -1036,7 +1036,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 50.17
+        "confidence_score": 50.15
       }
     },
     {
@@ -1058,7 +1058,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.68
+        "confidence_score": 39.65
       }
     },
     {
@@ -1080,7 +1080,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 41.94
+        "confidence_score": 41.95
       }
     },
     {
@@ -1102,7 +1102,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 44.55
+        "confidence_score": 28.73
       }
     },
     {
@@ -1124,7 +1124,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 35.62
+        "confidence_score": 32.36
       }
     },
     {
@@ -1168,7 +1168,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.46
+        "confidence_score": 39.51
       }
     },
     {
@@ -1190,7 +1190,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 56.35
+        "confidence_score": 56.66
       }
     },
     {
@@ -1212,7 +1212,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.85
+        "confidence_score": 35.9
       }
     },
     {
@@ -1256,7 +1256,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.91
+        "confidence_score": 38.84
       }
     },
     {
@@ -1278,7 +1278,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.65
+        "confidence_score": 38.75
       }
     },
     {
@@ -1322,7 +1322,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 61.47
+        "confidence_score": 60.5
       }
     },
     {
@@ -1374,21 +1374,21 @@
       "external_id": "CPR-059",
       "name": "와이씨",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 3,
       "axis_status": {
         "B": "observed",
         "R": "reference",
         "I": "reference",
-        "D": "observed",
+        "D": "reference",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 3,
         "source_families": 3,
-        "confidence_score": 64.07
+        "confidence_score": 75.98
       }
     },
     {
@@ -1432,7 +1432,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.58
+        "confidence_score": 38.58
       }
     },
     {
@@ -1454,14 +1454,14 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 29.59
+        "confidence_score": 28.57
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-114",
       "name": "오뚜기",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 6,
       "axis_status": {
         "B": "observed",
@@ -1471,12 +1471,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 56.14
+        "confidence_score": 51.29
       }
     },
     {
@@ -1520,7 +1520,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 30.39
+        "confidence_score": 30.05
       }
     },
     {
@@ -1528,11 +1528,11 @@
       "external_id": "STAR-020",
       "name": "지창욱",
       "publish_status": "eligible",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "observed",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
@@ -1540,16 +1540,16 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 26.22
+        "confidence_score": 29.02
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-056",
       "name": "동양생명",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 4,
       "axis_status": {
         "B": "observed",
@@ -1557,14 +1557,14 @@
         "I": "reference",
         "D": "observed",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
-      "trust_grade": "B",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
         "source_families": 3,
-        "confidence_score": 72.49
+        "confidence_score": 47.2
       }
     },
     {
@@ -1586,7 +1586,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 65.51
+        "confidence_score": 65.52
       }
     },
     {
@@ -1608,7 +1608,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 1,
-        "confidence_score": 55.45
+        "confidence_score": 55.46
       }
     },
     {
@@ -1674,7 +1674,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 32.73
+        "confidence_score": 32.72
       }
     },
     {
@@ -1718,7 +1718,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 28.98
+        "confidence_score": 32.58
       }
     },
     {
@@ -1740,7 +1740,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 67.21
+        "confidence_score": 67.4
       }
     },
     {
@@ -1762,7 +1762,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 26.76
+        "confidence_score": 22.09
       }
     },
     {
@@ -1806,7 +1806,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.21
+        "confidence_score": 39.19
       }
     },
     {
@@ -1828,7 +1828,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.06
+        "confidence_score": 36.94
       }
     },
     {
@@ -1894,7 +1894,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 44.41
+        "confidence_score": 44.43
       }
     },
     {
@@ -1960,7 +1960,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.04
+        "confidence_score": 39.11
       }
     },
     {
@@ -2004,7 +2004,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 55.79
+        "confidence_score": 55.69
       }
     },
     {
@@ -2070,7 +2070,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.77
+        "confidence_score": 39.67
       }
     },
     {
@@ -2136,7 +2136,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 61.35
+        "confidence_score": 61.53
       }
     },
     {
@@ -2158,7 +2158,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 65.93
+        "confidence_score": 65.75
       }
     },
     {
@@ -2224,7 +2224,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.09
+        "confidence_score": 38.08
       }
     },
     {
@@ -2246,7 +2246,7 @@
       "trust_basis": {
         "axes_available": 3,
         "source_families": 3,
-        "confidence_score": 68.2
+        "confidence_score": 66.04
       }
     },
     {
@@ -2268,7 +2268,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 66.25
+        "confidence_score": 61.91
       }
     },
     {
@@ -2312,7 +2312,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 64.91
+        "confidence_score": 64.9
       }
     },
     {
@@ -2334,7 +2334,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.05
+        "confidence_score": 39.08
       }
     },
     {
@@ -2356,7 +2356,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 49.34
+        "confidence_score": 49.33
       }
     },
     {
@@ -2378,7 +2378,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 65.4
+        "confidence_score": 65.37
       }
     },
     {
@@ -2400,7 +2400,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 30.14
+        "confidence_score": 30.12
       }
     },
     {
@@ -2408,11 +2408,11 @@
       "external_id": "STAR-063",
       "name": "김지원",
       "publish_status": "eligible",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "observed",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
@@ -2420,9 +2420,9 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 28.42
+        "confidence_score": 42.06
       }
     },
     {
@@ -2444,7 +2444,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.8
+        "confidence_score": 37.43
       }
     },
     {
@@ -2466,7 +2466,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 86.49
+        "confidence_score": 86.05
       }
     },
     {
@@ -2488,7 +2488,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 24.19
+        "confidence_score": 24.91
       }
     },
     {
@@ -2532,7 +2532,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 29.02
+        "confidence_score": 29.05
       }
     },
     {
@@ -2554,7 +2554,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.12
+        "confidence_score": 38.15
       }
     },
     {
@@ -2576,7 +2576,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.59
+        "confidence_score": 33.54
       }
     },
     {
@@ -2598,7 +2598,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.56
+        "confidence_score": 37.61
       }
     },
     {
@@ -2620,7 +2620,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.79
+        "confidence_score": 39.75
       }
     },
     {
@@ -2650,21 +2650,21 @@
       "external_id": "CPR-028",
       "name": "원익IPS",
       "publish_status": "eligible",
-      "axes_available": 3,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
         "I": "reference",
-        "D": "reference",
+        "D": "observed",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 3,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 71.48
+        "confidence_score": 65.57
       }
     },
     {
@@ -2686,7 +2686,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.93
+        "confidence_score": 38.94
       }
     },
     {
@@ -2708,7 +2708,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.31
+        "confidence_score": 39.13
       }
     },
     {
@@ -2716,21 +2716,21 @@
       "external_id": "UNI-C13",
       "name": "안산대학교",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
-        "R": "observed",
+        "R": "reference",
         "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 57.44
+        "confidence_score": 79.29
       }
     },
     {
@@ -2752,7 +2752,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 55.99
+        "confidence_score": 56.0
       }
     },
     {
@@ -2796,7 +2796,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 56.12
+        "confidence_score": 56.11
       }
     },
     {
@@ -2840,7 +2840,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.78
+        "confidence_score": 34.87
       }
     },
     {
@@ -2884,7 +2884,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.52
+        "confidence_score": 39.54
       }
     },
     {
@@ -2906,7 +2906,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 70.83
+        "confidence_score": 70.95
       }
     },
     {
@@ -2928,7 +2928,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 59.06
+        "confidence_score": 58.17
       }
     },
     {
@@ -2987,21 +2987,21 @@
         "I": "observed",
         "D": "observed",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 51.59
+        "confidence_score": 49.32
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-017",
       "name": "KB금융",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 6,
       "axis_status": {
         "B": "observed",
@@ -3011,12 +3011,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 55.64
+        "confidence_score": 52.69
       }
     },
     {
@@ -3038,7 +3038,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 65.35
+        "confidence_score": 65.89
       }
     },
     {
@@ -3060,7 +3060,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.58
+        "confidence_score": 39.56
       }
     },
     {
@@ -3068,21 +3068,21 @@
       "external_id": "UNI-U50",
       "name": "순천향대학교",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "reference",
+        "I": "observed",
         "D": "maintained",
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 81.99
+        "confidence_score": 66.89
       }
     },
     {
@@ -3143,12 +3143,12 @@
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 70.9
+        "confidence_score": 69.57
       }
     },
     {
@@ -3170,7 +3170,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 40.04
+        "confidence_score": 40.05
       }
     },
     {
@@ -3192,7 +3192,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 40.2
+        "confidence_score": 40.19
       }
     },
     {
@@ -3214,7 +3214,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 31.01
+        "confidence_score": 30.56
       }
     },
     {
@@ -3236,7 +3236,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.52
+        "confidence_score": 34.51
       }
     },
     {
@@ -3258,7 +3258,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 31.5
+        "confidence_score": 31.98
       }
     },
     {
@@ -3280,7 +3280,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 43.25
+        "confidence_score": 43.16
       }
     },
     {
@@ -3302,7 +3302,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 60.73
+        "confidence_score": 60.42
       }
     },
     {
@@ -3324,7 +3324,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 88.0
+        "confidence_score": 87.61
       }
     },
     {
@@ -3346,7 +3346,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 37.59
+        "confidence_score": 37.57
       }
     },
     {
@@ -3412,7 +3412,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 27.7
+        "confidence_score": 26.2
       }
     },
     {
@@ -3434,7 +3434,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 62.94
+        "confidence_score": 56.25
       }
     },
     {
@@ -3442,11 +3442,11 @@
       "external_id": "STAR-039",
       "name": "류현진",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "reference",
+        "I": "observed",
         "D": "observed",
         "G": "observed",
         "E": "observed"
@@ -3454,9 +3454,9 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.52
+        "confidence_score": 31.33
       }
     },
     {
@@ -3478,7 +3478,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 29.19
+        "confidence_score": 29.17
       }
     },
     {
@@ -3500,7 +3500,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 61.09
+        "confidence_score": 66.29
       }
     },
     {
@@ -3522,7 +3522,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 51.61
+        "confidence_score": 51.78
       }
     },
     {
@@ -3544,7 +3544,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 42.85
+        "confidence_score": 45.45
       }
     },
     {
@@ -3610,14 +3610,14 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 31.8
+        "confidence_score": 31.89
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-092",
       "name": "이마트",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 6,
       "axis_status": {
         "B": "observed",
@@ -3627,12 +3627,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 60.0
+        "confidence_score": 54.4
       }
     },
     {
@@ -3654,7 +3654,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 31.94
+        "confidence_score": 31.59
       }
     },
     {
@@ -3676,7 +3676,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.25
+        "confidence_score": 36.24
       }
     },
     {
@@ -3698,7 +3698,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 56.75
+        "confidence_score": 56.86
       }
     },
     {
@@ -3720,7 +3720,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 64.61
+        "confidence_score": 62.9
       }
     },
     {
@@ -3742,7 +3742,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.19
+        "confidence_score": 34.09
       }
     },
     {
@@ -3786,7 +3786,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 47.96
+        "confidence_score": 51.14
       }
     },
     {
@@ -3808,7 +3808,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.55
+        "confidence_score": 34.95
       }
     },
     {
@@ -3852,7 +3852,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.78
+        "confidence_score": 39.77
       }
     },
     {
@@ -3860,11 +3860,11 @@
       "external_id": "STAR-033",
       "name": "조인성",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 3,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "observed",
+        "I": "reference",
         "D": "reference",
         "G": "observed",
         "E": "observed"
@@ -3872,9 +3872,9 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 3,
         "source_families": 2,
-        "confidence_score": 43.2
+        "confidence_score": 54.2
       }
     },
     {
@@ -3896,7 +3896,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.03
+        "confidence_score": 35.99
       }
     },
     {
@@ -3918,7 +3918,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 31.43
+        "confidence_score": 30.75
       }
     },
     {
@@ -3940,7 +3940,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 36.7
+        "confidence_score": 37.49
       }
     },
     {
@@ -3962,7 +3962,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.68
+        "confidence_score": 37.65
       }
     },
     {
@@ -4006,7 +4006,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 59.84
+        "confidence_score": 60.69
       }
     },
     {
@@ -4050,7 +4050,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.85
+        "confidence_score": 35.84
       }
     },
     {
@@ -4072,7 +4072,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.9
+        "confidence_score": 32.63
       }
     },
     {
@@ -4080,21 +4080,21 @@
       "external_id": "UNI-U11",
       "name": "동국대학교",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 65.06
+        "confidence_score": 79.7
       }
     },
     {
@@ -4138,7 +4138,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 56.85
+        "confidence_score": 56.86
       }
     },
     {
@@ -4160,7 +4160,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 65.62
+        "confidence_score": 65.71
       }
     },
     {
@@ -4292,7 +4292,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.67
+        "confidence_score": 34.2
       }
     },
     {
@@ -4336,7 +4336,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 37.72
+        "confidence_score": 37.73
       }
     },
     {
@@ -4402,7 +4402,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 60.69
+        "confidence_score": 61.73
       }
     },
     {
@@ -4424,7 +4424,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 63.03
+        "confidence_score": 61.32
       }
     },
     {
@@ -4490,7 +4490,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 27.59
+        "confidence_score": 30.51
       }
     },
     {
@@ -4534,7 +4534,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.81
+        "confidence_score": 35.82
       }
     },
     {
@@ -4556,7 +4556,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 34.53
+        "confidence_score": 34.52
       }
     },
     {
@@ -4568,7 +4568,7 @@
       "axis_status": {
         "B": "observed",
         "R": "observed",
-        "I": "observed",
+        "I": "maintained",
         "D": "observed",
         "G": "observed",
         "E": "observed"
@@ -4578,7 +4578,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.45
+        "confidence_score": 43.12
       }
     },
     {
@@ -4622,7 +4622,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.63
+        "confidence_score": 34.24
       }
     },
     {
@@ -4688,7 +4688,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.69
+        "confidence_score": 30.94
       }
     },
     {
@@ -4710,7 +4710,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 60.3
+        "confidence_score": 60.26
       }
     },
     {
@@ -4718,21 +4718,21 @@
       "external_id": "CPR-102",
       "name": "하나금융지주",
       "publish_status": "shadow",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "observed",
         "I": "observed",
         "D": "observed",
-        "G": "observed",
+        "G": "reference",
         "E": "maintained"
       },
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
-        "source_families": 3,
-        "confidence_score": 40.8
+        "axes_available": 5,
+        "source_families": 2,
+        "confidence_score": 48.62
       }
     },
     {
@@ -4754,29 +4754,29 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 46.81
+        "confidence_score": 41.86
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-051",
       "name": "에이피알",
-      "publish_status": "shadow",
-      "axes_available": 6,
+      "publish_status": "eligible",
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
-        "R": "observed",
+        "R": "reference",
         "I": "observed",
         "D": "observed",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "D",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 52.2
+        "confidence_score": 67.73
       }
     },
     {
@@ -4798,7 +4798,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 46.53
+        "confidence_score": 46.68
       }
     },
     {
@@ -4842,7 +4842,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.03
+        "confidence_score": 34.64
       }
     },
     {
@@ -4908,7 +4908,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 64.6
+        "confidence_score": 64.87
       }
     },
     {
@@ -4945,14 +4945,14 @@
         "I": "observed",
         "D": "reference",
         "G": "maintained",
-        "E": "maintained"
+        "E": "observed"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 76.31
+        "confidence_score": 68.44
       }
     },
     {
@@ -5018,7 +5018,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 70.9
+        "confidence_score": 70.55
       }
     },
     {
@@ -5048,21 +5048,21 @@
       "external_id": "UNI-C23",
       "name": "충북보건과학대학교",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
-        "B": "observed",
-        "R": "observed",
+        "B": "maintained",
+        "R": "reference",
         "I": "reference",
         "D": "maintained",
         "G": "maintained",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "A",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
-        "source_families": 2,
-        "confidence_score": 65.35
+        "axes_available": 4,
+        "source_families": 1,
+        "confidence_score": 95.0
       }
     },
     {
@@ -5084,7 +5084,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.19
+        "confidence_score": 34.22
       }
     },
     {
@@ -5106,7 +5106,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 53.17
+        "confidence_score": 53.82
       }
     },
     {
@@ -5128,7 +5128,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 40.73
+        "confidence_score": 31.74
       }
     },
     {
@@ -5136,21 +5136,21 @@
       "external_id": "STAR-088",
       "name": "임윤아",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
-        "R": "reference",
+        "R": "observed",
         "I": "observed",
         "D": "reference",
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 67.21
+        "confidence_score": 46.82
       }
     },
     {
@@ -5194,7 +5194,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 64.38
+        "confidence_score": 63.72
       }
     },
     {
@@ -5238,7 +5238,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 46.72
+        "confidence_score": 42.64
       }
     },
     {
@@ -5260,7 +5260,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 64.74
+        "confidence_score": 64.58
       }
     },
     {
@@ -5268,21 +5268,21 @@
       "external_id": "UNI-C36",
       "name": "전남과학대학교",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
-        "R": "observed",
+        "R": "reference",
         "I": "reference",
         "D": "maintained",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 61.87
+        "confidence_score": 84.84
       }
     },
     {
@@ -5304,7 +5304,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 40.1
+        "confidence_score": 40.25
       }
     },
     {
@@ -5326,7 +5326,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 43.73
+        "confidence_score": 43.75
       }
     },
     {
@@ -5348,7 +5348,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.17
+        "confidence_score": 39.18
       }
     },
     {
@@ -5370,7 +5370,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 65.88
+        "confidence_score": 69.44
       }
     },
     {
@@ -5392,7 +5392,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 54.29
+        "confidence_score": 52.95
       }
     },
     {
@@ -5436,7 +5436,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 47.58
+        "confidence_score": 47.6
       }
     },
     {
@@ -5458,7 +5458,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 38.05
+        "confidence_score": 37.45
       }
     },
     {
@@ -5480,7 +5480,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 84.4
+        "confidence_score": 84.79
       }
     },
     {
@@ -5502,7 +5502,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 91.31
+        "confidence_score": 90.93
       }
     },
     {
@@ -5524,7 +5524,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 35.42
+        "confidence_score": 40.22
       }
     },
     {
@@ -5546,14 +5546,14 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 51.65
+        "confidence_score": 51.53
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-035",
       "name": "GKL",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 5,
       "axis_status": {
         "B": "observed",
@@ -5563,12 +5563,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 58.56
+        "confidence_score": 50.97
       }
     },
     {
@@ -5612,7 +5612,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 61.19
+        "confidence_score": 62.9
       }
     },
     {
@@ -5656,7 +5656,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 64.87
+        "confidence_score": 64.56
       }
     },
     {
@@ -5678,7 +5678,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.79
+        "confidence_score": 39.74
       }
     },
     {
@@ -5722,7 +5722,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 40.87
+        "confidence_score": 39.97
       }
     },
     {
@@ -5744,7 +5744,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.28
+        "confidence_score": 36.26
       }
     },
     {
@@ -5766,7 +5766,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.04
+        "confidence_score": 39.05
       }
     },
     {
@@ -5788,7 +5788,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.63
+        "confidence_score": 33.29
       }
     },
     {
@@ -5810,7 +5810,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 57.33
+        "confidence_score": 59.16
       }
     },
     {
@@ -5818,21 +5818,21 @@
       "external_id": "CPR-014",
       "name": "에코프로비엠",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 3,
-        "confidence_score": 64.93
+        "confidence_score": 71.72
       }
     },
     {
@@ -5884,10 +5884,10 @@
       "external_id": "STAR-060",
       "name": "한지민",
       "publish_status": "eligible",
-      "axes_available": 6,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
-        "R": "observed",
+        "R": "reference",
         "I": "observed",
         "D": "observed",
         "G": "observed",
@@ -5896,9 +5896,9 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 6,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 22.9
+        "confidence_score": 29.04
       }
     },
     {
@@ -5956,15 +5956,15 @@
         "R": "observed",
         "I": "observed",
         "D": "observed",
-        "G": "maintained",
+        "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 57.14
+        "confidence_score": 53.32
       }
     },
     {
@@ -5986,7 +5986,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 37.06
+        "confidence_score": 37.13
       }
     },
     {
@@ -6008,7 +6008,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.33
+        "confidence_score": 39.35
       }
     },
     {
@@ -6140,7 +6140,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.07
+        "confidence_score": 31.33
       }
     },
     {
@@ -6170,11 +6170,11 @@
       "external_id": "CPR-085",
       "name": "한국조선해양",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 3,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "observed",
+        "I": "reference",
         "D": "reference",
         "G": "observed",
         "E": "maintained"
@@ -6182,9 +6182,9 @@
       "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 3,
         "source_families": 3,
-        "confidence_score": 71.78
+        "confidence_score": 81.56
       }
     },
     {
@@ -6206,7 +6206,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 40.86
+        "confidence_score": 40.76
       }
     },
     {
@@ -6311,12 +6311,12 @@
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 57.0
+        "confidence_score": 53.57
       }
     },
     {
@@ -6333,12 +6333,12 @@
         "G": "maintained",
         "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 79.31
+        "confidence_score": 68.81
       }
     },
     {
@@ -6360,7 +6360,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 31.3
+        "confidence_score": 31.29
       }
     },
     {
@@ -6426,7 +6426,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 65.86
+        "confidence_score": 62.14
       }
     },
     {
@@ -6470,7 +6470,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 27.24
+        "confidence_score": 25.97
       }
     },
     {
@@ -6514,7 +6514,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 41.3
+        "confidence_score": 40.22
       }
     },
     {
@@ -6624,7 +6624,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 90.93
+        "confidence_score": 91.31
       }
     },
     {
@@ -6646,7 +6646,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 73.25
+        "confidence_score": 73.34
       }
     },
     {
@@ -6654,21 +6654,21 @@
       "external_id": "CPR-055",
       "name": "펩트론",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
         "I": "observed",
-        "D": "observed",
+        "D": "reference",
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "C",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 65.2
+        "confidence_score": 74.46
       }
     },
     {
@@ -6690,7 +6690,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 65.14
+        "confidence_score": 64.64
       }
     },
     {
@@ -6756,7 +6756,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 44.46
+        "confidence_score": 44.45
       }
     },
     {
@@ -6778,7 +6778,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.59
+        "confidence_score": 39.63
       }
     },
     {
@@ -6793,14 +6793,14 @@
         "I": "reference",
         "D": "observed",
         "G": "observed",
-        "E": "maintained"
+        "E": "observed"
       },
       "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 68.02
+        "confidence_score": 64.53
       }
     },
     {
@@ -6822,7 +6822,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 39.61
+        "confidence_score": 41.23
       }
     },
     {
@@ -6844,7 +6844,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 38.21
+        "confidence_score": 38.22
       }
     },
     {
@@ -6888,7 +6888,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 47.27
+        "confidence_score": 47.26
       }
     },
     {
@@ -6910,7 +6910,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 91.31
+        "confidence_score": 90.93
       }
     },
     {
@@ -7020,7 +7020,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 28.69
+        "confidence_score": 28.1
       }
     },
     {
@@ -7041,8 +7041,8 @@
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 3,
-        "source_families": 3,
-        "confidence_score": 66.7
+        "source_families": 2,
+        "confidence_score": 59.1
       }
     },
     {
@@ -7074,7 +7074,7 @@
       "publish_status": "eligible",
       "axes_available": 4,
       "axis_status": {
-        "B": "observed",
+        "B": "maintained",
         "R": "reference",
         "I": "reference",
         "D": "maintained",
@@ -7085,8 +7085,8 @@
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
-        "source_families": 2,
-        "confidence_score": 90.16
+        "source_families": 1,
+        "confidence_score": 95.0
       }
     },
     {
@@ -7108,7 +7108,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 47.51
+        "confidence_score": 32.69
       }
     },
     {
@@ -7130,7 +7130,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.49
+        "confidence_score": 39.37
       }
     },
     {
@@ -7152,7 +7152,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 3,
-        "confidence_score": 63.62
+        "confidence_score": 62.66
       }
     },
     {
@@ -7174,7 +7174,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 44.2
+        "confidence_score": 45.36
       }
     },
     {
@@ -7218,7 +7218,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 51.93
+        "confidence_score": 51.76
       }
     },
     {
@@ -7262,7 +7262,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 72.68
+        "confidence_score": 72.66
       }
     },
     {
@@ -7284,7 +7284,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.18
+        "confidence_score": 35.34
       }
     },
     {
@@ -7306,7 +7306,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.45
+        "confidence_score": 39.48
       }
     },
     {
@@ -7328,7 +7328,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.44
+        "confidence_score": 34.43
       }
     },
     {
@@ -7350,7 +7350,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 64.16
+        "confidence_score": 62.45
       }
     },
     {
@@ -7372,7 +7372,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.06
+        "confidence_score": 33.37
       }
     },
     {
@@ -7394,7 +7394,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 59.48
+        "confidence_score": 58.2
       }
     },
     {
@@ -7438,7 +7438,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 30.35
+        "confidence_score": 30.34
       }
     },
     {
@@ -7460,7 +7460,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.38
+        "confidence_score": 39.08
       }
     },
     {
@@ -7482,7 +7482,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 27.95
+        "confidence_score": 31.75
       }
     },
     {
@@ -7504,7 +7504,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 81.14
+        "confidence_score": 80.31
       }
     },
     {
@@ -7548,7 +7548,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.38
+        "confidence_score": 32.3
       }
     },
     {
@@ -7614,7 +7614,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 57.39
+        "confidence_score": 57.13
       }
     },
     {
@@ -7680,7 +7680,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 25.96
+        "confidence_score": 38.65
       }
     },
     {
@@ -7702,7 +7702,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.81
+        "confidence_score": 37.19
       }
     },
     {
@@ -7738,7 +7738,7 @@
         "R": "reference",
         "I": "reference",
         "D": "observed",
-        "G": "observed",
+        "G": "maintained",
         "E": "observed"
       },
       "trust_grade": "B",
@@ -7746,7 +7746,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 77.37
+        "confidence_score": 83.89
       }
     },
     {
@@ -7790,7 +7790,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 30.16
+        "confidence_score": 30.17
       }
     },
     {
@@ -7798,11 +7798,11 @@
       "external_id": "STAR-050",
       "name": "김고은",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "observed",
+        "I": "reference",
         "D": "observed",
         "G": "observed",
         "E": "observed"
@@ -7810,9 +7810,9 @@
       "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 58.65
+        "confidence_score": 68.44
       }
     },
     {
@@ -7834,7 +7834,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 30.77
+        "confidence_score": 29.7
       }
     },
     {
@@ -7856,7 +7856,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 66.03
+        "confidence_score": 66.04
       }
     },
     {
@@ -7873,12 +7873,12 @@
         "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
         "source_families": 3,
-        "confidence_score": 70.12
+        "confidence_score": 68.95
       }
     },
     {
@@ -7944,14 +7944,14 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 35.11
+        "confidence_score": 33.18
       }
     },
     {
       "domain": "CPR",
       "external_id": "CPR-089",
       "name": "LG생활건강",
-      "publish_status": "eligible",
+      "publish_status": "shadow",
       "axes_available": 6,
       "axis_status": {
         "B": "observed",
@@ -7961,12 +7961,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "C",
+      "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 64.38
+        "confidence_score": 51.78
       }
     },
     {
@@ -7980,7 +7980,7 @@
         "R": "observed",
         "I": "reference",
         "D": "observed",
-        "G": "observed",
+        "G": "maintained",
         "E": "observed"
       },
       "trust_grade": "C",
@@ -7988,7 +7988,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 61.23
+        "confidence_score": 67.66
       }
     },
     {
@@ -8032,7 +8032,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 59.11
+        "confidence_score": 57.87
       }
     },
     {
@@ -8098,7 +8098,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 37.15
+        "confidence_score": 37.11
       }
     },
     {
@@ -8113,14 +8113,14 @@
         "I": "reference",
         "D": "maintained",
         "G": "observed",
-        "E": "observed"
+        "E": "maintained"
       },
-      "trust_grade": "B",
+      "trust_grade": "A",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 80.67
+        "confidence_score": 85.17
       }
     },
     {
@@ -8142,7 +8142,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 65.7
+        "confidence_score": 65.72
       }
     },
     {
@@ -8186,7 +8186,7 @@
       "trust_basis": {
         "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 90.55
+        "confidence_score": 90.16
       }
     },
     {
@@ -8208,7 +8208,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.36
+        "confidence_score": 34.37
       }
     },
     {
@@ -8230,7 +8230,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.14
+        "confidence_score": 39.17
       }
     },
     {
@@ -8243,7 +8243,7 @@
         "B": "observed",
         "R": "observed",
         "I": "reference",
-        "D": "maintained",
+        "D": "observed",
         "G": "observed",
         "E": "observed"
       },
@@ -8252,7 +8252,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 63.0
+        "confidence_score": 59.15
       }
     },
     {
@@ -8274,7 +8274,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 48.65
+        "confidence_score": 48.64
       }
     },
     {
@@ -8296,7 +8296,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 60.65
+        "confidence_score": 60.34
       }
     },
     {
@@ -8318,7 +8318,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.39
+        "confidence_score": 36.91
       }
     },
     {
@@ -8362,7 +8362,7 @@
       "trust_basis": {
         "axes_available": 3,
         "source_families": 2,
-        "confidence_score": 74.72
+        "confidence_score": 71.48
       }
     },
     {
@@ -8379,12 +8379,12 @@
         "G": "observed",
         "E": "observed"
       },
-      "trust_grade": "B",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 3,
         "source_families": 2,
-        "confidence_score": 77.63
+        "confidence_score": 59.8
       }
     },
     {
@@ -8406,7 +8406,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 57.78
+        "confidence_score": 56.8
       }
     },
     {
@@ -8428,7 +8428,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 40.77
+        "confidence_score": 38.31
       }
     },
     {
@@ -8436,21 +8436,21 @@
       "external_id": "UNI-C31",
       "name": "부산여자대학교",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 5,
       "axis_status": {
-        "B": "maintained",
-        "R": "reference",
+        "B": "observed",
+        "R": "observed",
         "I": "reference",
         "D": "maintained",
-        "G": "maintained",
+        "G": "observed",
         "E": "maintained"
       },
-      "trust_grade": "A",
+      "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
-        "source_families": 1,
-        "confidence_score": 95.0
+        "axes_available": 5,
+        "source_families": 2,
+        "confidence_score": 60.74
       }
     },
     {
@@ -8472,7 +8472,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 36.85
+        "confidence_score": 36.86
       }
     },
     {
@@ -8494,7 +8494,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 33.8
+        "confidence_score": 33.72
       }
     },
     {
@@ -8516,7 +8516,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 39.64
+        "confidence_score": 39.74
       }
     },
     {
@@ -8531,14 +8531,14 @@
         "I": "reference",
         "D": "observed",
         "G": "observed",
-        "E": "observed"
+        "E": "maintained"
       },
       "trust_grade": "C",
       "collection_status": "success",
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 62.16
+        "confidence_score": 65.34
       }
     },
     {
@@ -8560,7 +8560,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 34.21
+        "confidence_score": 34.17
       }
     },
     {
@@ -8568,21 +8568,21 @@
       "external_id": "UNI-U20",
       "name": "포항공과대학교(POSTECH)",
       "publish_status": "eligible",
-      "axes_available": 4,
+      "axes_available": 5,
       "axis_status": {
         "B": "observed",
         "R": "reference",
-        "I": "reference",
+        "I": "observed",
         "D": "maintained",
         "G": "maintained",
         "E": "maintained"
       },
-      "trust_grade": "A",
+      "trust_grade": "B",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 4,
+        "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 90.16
+        "confidence_score": 73.44
       }
     },
     {
@@ -8590,10 +8590,10 @@
       "external_id": "GOV-M21",
       "name": "인사혁신처",
       "publish_status": "eligible",
-      "axes_available": 5,
+      "axes_available": 6,
       "axis_status": {
         "B": "observed",
-        "R": "reference",
+        "R": "observed",
         "I": "maintained",
         "D": "observed",
         "G": "observed",
@@ -8602,9 +8602,9 @@
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 5,
+        "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 46.01
+        "confidence_score": 36.36
       }
     },
     {
@@ -8626,7 +8626,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 45.61
+        "confidence_score": 45.02
       }
     },
     {
@@ -8648,7 +8648,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 66.05
+        "confidence_score": 66.02
       }
     },
     {
@@ -8656,21 +8656,21 @@
       "external_id": "STAR-082",
       "name": "박나래",
       "publish_status": "eligible",
-      "axes_available": 3,
+      "axes_available": 4,
       "axis_status": {
         "B": "observed",
         "R": "reference",
         "I": "reference",
-        "D": "reference",
+        "D": "observed",
         "G": "observed",
         "E": "observed"
       },
       "trust_grade": "D",
       "collection_status": "success",
       "trust_basis": {
-        "axes_available": 3,
+        "axes_available": 4,
         "source_families": 2,
-        "confidence_score": 36.41
+        "confidence_score": 46.05
       }
     },
     {
@@ -8736,7 +8736,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 2,
-        "confidence_score": 63.37
+        "confidence_score": 61.27
       }
     },
     {
@@ -8758,7 +8758,7 @@
       "trust_basis": {
         "axes_available": 5,
         "source_families": 2,
-        "confidence_score": 72.07
+        "confidence_score": 71.59
       }
     },
     {
@@ -8780,7 +8780,7 @@
       "trust_basis": {
         "axes_available": 6,
         "source_families": 3,
-        "confidence_score": 65.65
+        "confidence_score": 65.64
       }
     },
     {
@@ -8806,7 +8806,7 @@
       }
     }
   ],
-  "linked_signal_count": 191653,
-  "linked_raw_count": 144362,
+  "linked_signal_count": 189859,
+  "linked_raw_count": 142929,
   "superseded_nonpublic_rankings": 0
 }
