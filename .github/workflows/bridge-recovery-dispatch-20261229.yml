@@ -1,4 +1,4 @@
-name: BRIDGE 2026-12-29 One-Time Recovery Dispatch
+name: BRIDGE 2026-12-29 One-Time Watch Verification
 on:
   push:
     branches: [main]
@@ -11,7 +11,10 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     steps:
-      - name: Dispatch guarded recovery for the current Seoul observation date
+      - name: Verify recovered publication and Watch controls without recollection
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run bridge-recover-publish.yml --repo "${GITHUB_REPOSITORY}" --ref main -f as_of_date=2026-12-29
+        run: |
+          gh workflow run bridge-live-verify.yml --repo "$GITHUB_REPOSITORY" --ref main
+          gh workflow run bridge-7day-reliability.yml --repo "$GITHUB_REPOSITORY" --ref main
+          gh workflow run bridge-daily-fallback.yml --repo "$GITHUB_REPOSITORY" --ref main

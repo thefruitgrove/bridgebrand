@@ -136,6 +136,8 @@ def verify(origin, source_file, today, max_age_days):
     page = fetch(origin, "this-week.html").decode("utf-8", "replace")
     report = classify(source, live, page, today, max_age_days)
     content_issues = content_integrity(source, live)
+    if max_age_days == 0 and (source.get('asOfDate') != today.isoformat() or source.get('dataStatus') != 'published' or source.get('recordCount') != 400):
+        content_issues.append('repository_not_current_or_incomplete')
     if content_issues:
         report["issues"] = sorted(set(report["issues"] + content_issues))
         report["status"] = "failure"

@@ -18,4 +18,22 @@ class DailyWorkflowIntegrity(unittest.TestCase):
         for k in ('15 22 * * *','"Today\'s verified publication is already in GitHub; no duplicate collection."','Official collector or recovery is active','inputs[as_of_date]','$TODAY'):
             self.assertIn(k,s)
 
+    def test_watch_prefers_recovery_and_limits_dispatches(self):
+        s=(ROOT/'.github/workflows/bridge-daily-fallback.yml').read_text()
+        self.assertIn('score|export) TARGET=bridge-recover-publish.yml',s)
+        self.assertIn('blocked) TARGET=bridge-daily.yml',s)
+        self.assertIn('event=workflow_dispatch&branch=main',s)
+        self.assertIn('Recovery gate unavailable; no automatic writes',s)
+        self.assertIn("github.event.workflow_run.event == 'schedule'",s)
+        self.assertIn('15 3 * * *',s)
+        self.assertLess(s.index('if [ "$ACTIVE"'), s.index('python -m tools.recovery_gate'))
+        self.assertLess(s.index('if [ "$RETRIES"'), s.index('gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/$TARGET/dispatches"'))
+
+    def test_watch_checks_live_after_recovery_and_reports_real_diagnostics(self):
+        s=(ROOT/'.github/workflows/bridge-live-verify.yml').read_text()
+        self.assertIn("workflows: ['BRIDGE Daily Pipeline', 'BRIDGE Recover Existing Observations']", s)
+        self.assertIn('--max-age-days 0',s)
+        self.assertIn("grep '^{' live-verification.jsonl",s)
+        self.assertIn('--assignee "$GITHUB_REPOSITORY_OWNER"',s)
+
 if __name__=='__main__':unittest.main()

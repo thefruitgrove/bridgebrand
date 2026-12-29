@@ -1,27 +1,42 @@
 name: BRIDGE Daily Fallback — verify before dispatch
 on:
   schedule:
-    - cron: '15 22 * * *' # 07:15 Asia/Seoul, after official 05:15
+    - cron: '15 22 * * *' # 07:15 KST
+    - cron: '15 3 * * *' # 12:15 KST, bounded midday rescue
   workflow_dispatch:
+  workflow_run:
+    workflows: ['BRIDGE Daily Pipeline']
+    types: [completed]
+    branches: [main]
 permissions:
   actions: write
   contents: read
+  issues: write
+concurrency:
+  group: bridge-fallback-control
+  cancel-in-progress: false
 jobs:
   check-and-dispatch:
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'schedule' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Dispatch only if published today is absent AND no collection active
         env:
           GH_TOKEN: ${{ github.token }}
           TZ: Asia/Seoul
+          SUPABASE_URL: https://gorlbfqvyxtdsxgoqinf.supabase.co
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           set -euo pipefail
           TODAY=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Seoul')).date())")
-          PUBLIC=$(python -c "import json; print(json.load(open('site/data/latest.json'))['asOfDate'])")
+          PUBLIC=$(python -c "import json; s=json.load(open('site/data/latest.json')); print(s.get('asOfDate','') if s.get('dataStatus')=='published' and s.get('recordCount')==400 and len(s.get('rankings',[]))==400 else '')")
           echo "Local KST date: $TODAY, last audited public date: $PUBLIC"
           if [ "$TODAY" = "$PUBLIC" ]; then
             echo "Today's verified publication is already in GitHub; no duplicate collection."
@@ -36,5 +51,46 @@ jobs:
             echo "Official collector or recovery is active; no duplicate dispatched."
             exit 0
           fi
-          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/dispatches" -f ref=main -f "inputs[as_of_date]=$TODAY"
-          echo "DISPATCHED: official BRIDGE collection for $TODAY"
+          # Prefer existing validated evidence. A failed or unavailable DB
+          # check is not permission to recollect blindly.
+          GATE=$(mktemp)
+          if python -m tools.recovery_gate --date "$TODAY" --github-output "$GATE"; then
+            MODE=$(sed -n 's/^mode=//p' "$GATE")
+          else
+            MODE=$(sed -n 's/^mode=//p' "$GATE")
+            if [ "$MODE" != "blocked" ]; then
+              echo "::error::Recovery gate unavailable; no automatic writes"
+              exit 1
+            fi
+          fi
+          case "$MODE" in
+            score|export) TARGET=bridge-recover-publish.yml ;;
+            blocked) TARGET=bridge-daily.yml ;;
+            skip) echo "Current publication already verified by recovery gate"; exit 0 ;;
+            *) echo "::error::Unknown recovery gate verdict"; exit 1 ;;
+          esac
+          # Limit each automatic recovery route to one dispatch per KST day.
+          # Existing manual attempts count toward the cap; never create loops.
+          SINCE=$(date -u -d "${TODAY}T00:00:00+09:00" +%Y-%m-%dT%H:%M:%SZ)
+          RETRIES=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$TARGET/runs?event=workflow_dispatch&branch=main&per_page=100" --jq "[.workflow_runs[] | select(.created_at >= \"$SINCE\")] | length")
+          if [ "$RETRIES" != "0" ]; then
+            echo "::error::Today's $TARGET dispatch budget already used; inspect incident, no repeat."
+            exit 1
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/$TARGET/dispatches" -f ref=main -f "inputs[as_of_date]=$TODAY"
+          echo "DISPATCHED: $TARGET for $TODAY (gate=$MODE)"
+      - name: Report fallback failure to existing production incident
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="BRIDGE HEALTH: production snapshot stale or mismatched"
+          EXISTING=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$TITLE in:title" --json number --jq '.[0].number // empty')
+          BODY="BRIDGE fallback failed; no unverified data published. Review $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body "$BODY"
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$EXISTING/assignees" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" >/dev/null
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY" --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi

@@ -141,8 +141,9 @@ jobs:
           } > /tmp/bridge-reliability-incident.md
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/bridge-reliability-incident.md
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$EXISTING/assignees" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" >/dev/null
           else
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/bridge-reliability-incident.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/bridge-reliability-incident.md --assignee "$GITHUB_REPOSITORY_OWNER"
           fi
       - name: Close reliability incident on clean production day
         if: ${{ always() && steps.verdict.outputs.status == 'healthy' }}
@@ -184,8 +185,9 @@ jobs:
           } > /tmp/bridge-schedule-incident.md
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file /tmp/bridge-schedule-incident.md
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$EXISTING/assignees" -f "assignees[]=$GITHUB_REPOSITORY_OWNER" >/dev/null
           else
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/bridge-schedule-incident.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/bridge-schedule-incident.md --assignee "$GITHUB_REPOSITORY_OWNER"
           fi
       - name: Close schedule issue only after all four scheduled jobs meet threshold
         if: ${{ always() && steps.verdict.outputs.schedule_risk == 'false' && steps.verdict.outputs.schedule_covered == 'true' }}

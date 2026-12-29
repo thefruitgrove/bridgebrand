@@ -78,6 +78,19 @@ class FullContentIntegrityTests(unittest.TestCase):
         self.assertIn("invalid_live_domain_quota:GOV", issues)
         self.assertIn("incomplete_live_ranking_fields:ENT", issues)
 
+    def test_strict_check_does_not_accept_live_without_current_repository(self):
+        source = sample()
+        source["asOfDate"] = "2026-11-26"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "latest.json"
+            path.write_text(json.dumps(source), encoding="utf-8")
+            def fake_fetch(origin, name):
+                return json.dumps(sample()).encode() if name == "data/latest.json" else "2026-11-27 기준".encode()
+            with patch("tools.verify_live.fetch", side_effect=fake_fetch):
+                result = verify("https://bridgebrand.co.kr", path, dt.date(2026, 11, 27), 0)
+        self.assertEqual(result["status"], "failure")
+        self.assertIn("repository_not_current_or_incomplete", result["issues"])
+
     def test_current_site_verification_is_fail_closed_on_content_diff(self):
         source = sample()
         deployed = copy.deepcopy(source)
