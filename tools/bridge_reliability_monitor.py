@@ -169,6 +169,23 @@ def current_checks(source_path: Path, origin: str, today: dt.date) -> dict:
     return report
 
 
+def summary_json(report: dict) -> str:
+    """Serialize the sanitized report without passing print options to JSONEncoder."""
+    checks = report["checks"]
+    return json.dumps({
+        "date": report["scorecard"]["today"], "status": report["scorecard"]["status"],
+        "sourceDate": checks.get("repositoryDate"),
+        "liveOk": checks.get("live_ok"), "databaseOk": checks.get("db_ok"),
+        "observedDays": report["scorecard"]["observed_days"],
+        "deliveredDays": report["scorecard"]["delivered_days"],
+        "cleanDays": report["scorecard"]["clean_days"],
+        "sevenDayDelivery": report["scorecard"].get("seven_day_delivery", False),
+        "sevenDayClean": report["scorecard"]["seven_day_clean"],
+        "errors": report["errors"] + checks.get("errors", []),
+        "warnings": report.get("warnings", []),
+    }, ensure_ascii=False)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", default="thefruitgrove/bridgebrand")
@@ -228,18 +245,7 @@ def main() -> int:
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
     status = report["scorecard"]["status"]
-    print(json.dumps({
-        "date": today.isoformat(), "status": status,
-        "sourceDate": checks.get("repositoryDate"),
-        "liveOk": checks.get("live_ok"), "databaseOk": checks.get("db_ok"),
-        "observedDays": report["scorecard"]["observed_days"],
-        "deliveredDays": report["scorecard"]["delivered_days"],
-        "cleanDays": report["scorecard"]["clean_days"],
-        "sevenDayDelivery": report["scorecard"].get("seven_day_delivery", False),
-        "sevenDayClean": report["scorecard"]["seven_day_clean"],
-        "errors": report["errors"] + checks.get("errors", []),
-        "warnings": report.get("warnings", []),
-    }, ensure_ascii=False, flush=True))
+    print(summary_json(report), flush=True)
     # A recovered/degraded day is a delivery success, but not a clean day.
     return 0 if status in {"healthy", "degraded"} and not report["errors"] else 1
 

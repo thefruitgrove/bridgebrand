@@ -1,10 +1,11 @@
 """Reliability-monitor evidence semantics; no fabricated seven-day success."""
 import datetime as dt
+import json
 import unittest
 
 from tools.bridge_reliability_monitor import (
     DAILY_WORKFLOW, MONITOR_WORKFLOW, RECOVERY_WORKFLOW,
-    day_status, run_day, scorecard, successful_run,
+    day_status, run_day, scorecard, successful_run, summary_json,
 )
 
 FIRST = dt.date(2026, 11, 28)
@@ -101,6 +102,17 @@ class ReliabilityMonitorTests(unittest.TestCase):
         prior = day_status(FIRST, tomorrow, live_ok=True, db_ok=True,
                            repository_date=tomorrow.isoformat(), runs=runs)
         self.assertEqual(prior["status"], "failure")
+
+    def test_summary_serializes_recovered_day_without_encoder_error(self):
+        sc = scorecard(FIRST, live_ok=True, db_ok=True, repository_date=FIRST.isoformat(),
+                       runs=[workflow_run(DAILY_WORKFLOW, FIRST, "failure"),
+                             workflow_run(RECOVERY_WORKFLOW, FIRST)])
+        value = json.loads(summary_json({"scorecard":sc, "checks":{"repositoryDate":FIRST.isoformat(),
+            "live_ok":True,"db_ok":True,"errors":[]}, "errors":[]}))
+        self.assertEqual(value["status"], "degraded")
+        self.assertTrue(value["liveOk"] and value["databaseOk"])
+        self.assertEqual(value["date"], FIRST.isoformat())
+        self.assertEqual(value["errors"], [])
 
     def test_timestamp_is_asia_seoul(self):
         self.assertEqual(run_day(workflow_run(DAILY_WORKFLOW, FIRST)), FIRST)
