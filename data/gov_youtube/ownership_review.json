@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T09:14:51.491743+09:00",
+  "checked_at": "2026-12-30T10:34:38.575478+09:00",
   "review": {
     "GOV-C02": {
       "status": "review",
@@ -20,6 +20,11 @@
       "reason": "homepage_redirect_requires_review",
       "homepage": "https://www.sejong.go.kr"
     },
+    "GOV-C09": {
+      "status": "review",
+      "homepage": "https://www.gg.go.kr",
+      "reason": "TimeoutError"
+    },
     "GOV-C10": {
       "status": "review",
       "homepage": "https://www.provin.gangwon.kr",
@@ -33,7 +38,11 @@
     "GOV-C16": {
       "status": "review",
       "homepage": "https://www.gyeongnam.go.kr",
-      "reason": "URLError"
+      "reason": "ambiguous_or_missing",
+      "candidates": [
+        "https://www.youtube.com/@gyeongnamdo",
+        "https://www.youtube.com/user/gyeongnamdo?cpath="
+      ]
     },
     "GOV-C17": {
       "status": "review",

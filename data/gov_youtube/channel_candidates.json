@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-26",
+  "as_of_date": "2026-12-30",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
@@ -7,29 +7,29 @@
     "GOV-C03": {
       "reason": "ownership_evidence_required"
     },
-    "GOV-M34": {
-      "channel_id": "UCxWZbyZ-UhohFp3BYNh2d7Q",
-      "title": "국가유산청 Korea Heritage Service",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M35": {
-      "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
-      "title": "대한민국 기상청",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M36": {
-      "channel_id": "UCYxEwCUBTZQrWEQtZCn6-aQ",
-      "title": "방위사업청",
-      "reason": "awaiting_human_verification"
-    },
-    "GOV-M37": {
-      "channel_id": "UC3PdND6r4mRtoAgp59jfbDg",
-      "title": "대한민국 병무청 (청춘예찬)",
-      "reason": "awaiting_human_verification"
-    },
     "GOV-M38": {
       "channel_id": "UCl6GW0nhB6UIL05h2oF3vRA",
       "title": "해양경찰청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M39": {
+      "channel_id": "UCa7-3Zvxg-5Rfxgu3RQY_gw",
+      "title": "질병관리청 아프지마TV",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-M40": {
+      "channel_id": "UCzjakUdlodfWxjliHmzgNYw",
+      "title": "새만금개발청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-C08": {
+      "channel_id": "UCosgR0a4guwZ_BwiV-c5U8w",
+      "title": "세종특별자치시",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-C10": {
+      "channel_id": "UC499dzcb2Fx9RD39Vqpz-lg",
+      "title": "강원특별자치도 - GANGWON",
       "reason": "awaiting_human_verification"
     }
   }
