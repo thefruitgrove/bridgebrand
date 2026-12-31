@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M38": {
-      "channel_id": "UCl6GW0nhB6UIL05h2oF3vRA",
-      "title": "해양경찰청",
-      "reason": "awaiting_human_verification"
     },
     "GOV-M39": {
       "channel_id": "UCa7-3Zvxg-5Rfxgu3RQY_gw",
@@ -30,6 +25,11 @@
     "GOV-C10": {
       "channel_id": "UC499dzcb2Fx9RD39Vqpz-lg",
       "title": "강원특별자치도 - GANGWON",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-C11": {
+      "channel_id": "UCXiv1QlLhil_qGtFPaEtLDQ",
+      "title": "충청북도청",
       "reason": "awaiting_human_verification"
     }
   }
