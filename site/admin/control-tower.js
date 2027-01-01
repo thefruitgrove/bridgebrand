@@ -14,7 +14,7 @@
   function metric(label,value,sub){const x=node("article",undefined,"metric");x.append(node("small",label),node("strong",fmt(value)),node("span",sub));el("cards").append(x)}
   function row(root,values){const tr=node("tr");values.forEach((v,i)=>tr.append(node(i===0?"th":"td",fmt(v))));root.append(tr)}
   function percent(n,d){return Number.isInteger(n)&&Number.isInteger(d)&&d>0?n+"/"+d+" · "+(n/d*100).toFixed(1)+"%":"미측정"}
-  function reset(){sessionEpoch++;token=null;dash.hidden=true;login.hidden=false;el("logout").hidden=true;el("updated").textContent="관리자 전용 · 읽기 전용";for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();el("freshness").textContent="";el("axis-date").textContent="";el("memory-meta").textContent="";if(el("slo-evidence"))el("slo-evidence").textContent="";if(el("activation-date"))el("activation-date").textContent=""}
+  function reset(){sessionEpoch++;token=null;dash.hidden=true;login.hidden=false;el("logout").hidden=true;el("updated").textContent="관리자 전용 · 읽기 전용";for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-uni","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();el("freshness").textContent="";el("axis-date").textContent="";el("memory-meta").textContent="";if(el("slo-evidence"))el("slo-evidence").textContent="";if(el("activation-date"))el("activation-date").textContent=""}
   async function request(path,options={}){
     if(!api||!key||api!=="https://gorlbfqvyxtdsxgoqinf.supabase.co")throw Error("config");
     const response=await fetch(api+path,{...options,cache:"no-store",credentials:"omit",headers:{apikey:key,"Content-Type":"application/json",...(options.headers||{})}});
@@ -33,7 +33,7 @@
     render(snapshot,memory,rows.find(r=>r.key==="axis-activation-20270101")?.payload,rows.find(r=>r.key==="watchdog")?.payload);login.hidden=true;dash.hidden=false;el("logout").hidden=false;msg.textContent="";
   }
   function render(s={},memory={},baseline={},watch={}){
-    for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();
+    for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-uni","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();
     const m=s.monitor||{}, pub=s.publicity||{}, snapshotDate=s.capturedAt, fresh=snapshotDate&&Date.now()-Date.parse(snapshotDate)<=26*3600000&&Date.now()>=Date.parse(snapshotDate);
     el("updated").textContent="마지막 집계: "+fmt(snapshotDate)+" · KST";
     el("freshness").textContent=fresh?"최근 집계 데이터 · 페이지 조회는 수집 또는 재산출을 실행하지 않습니다.":"집계 미확인 또는 오래된 데이터 — 현재 정상으로 단정할 수 없습니다.";
@@ -64,10 +64,11 @@
     el("activation-date").textContent="실제 산식 기준 "+fmt(s.axisDate)+" · 개선 후보 기준 "+fmt(baseline.date)+" · 후보는 실제 점수 반영과 별개";
     const cov=el("activation-coverage"), valid=axesRows.length===4&&axesRows.every(x=>Number.isInteger(x.scoreSubjects)&&Number.isInteger(x.allAxesUsed)&&axes.every(k=>Number.isInteger(x.used?.[k]))), total=valid?axesRows.reduce((n,x)=>n+x.scoreSubjects*6,0):null, used=valid?axesRows.reduce((n,x)=>n+axes.reduce((v,k)=>v+x.used[k],0),0):null;
     pair(cov,"전체 축 적용률",percent(used,total));pair(cov,"미반영 축",valid?total-used:null);pair(cov,"6축 전체 대상",totalUsed);
-    const review=el("activation-review");pair(review,"1차 검토 후보 (기준일)",r.candidates);pair(review,"오탐 제외 (판정 기록 확인)",a.rejected??r.rejected);pair(review,"당시 잔여 검토 후보",r.remaining);pair(review,"잔여 수치는 1차 기준선","현재 대기 전체와 다름");
+    const review=el("activation-review");pair(review,"1차 검토 후보 (기준일)",r.candidates);pair(review,"오탐 제외 (판정 기록 확인)",a.rejected??r.phase2?.totalRejected??r.rejected);pair(review,"당시 잔여 검토 후보",r.remaining);pair(review,"잔여 수치는 1차 기준선","현재 대기 전체와 다름");if(r.phase2){const p=r.phase2;pair(review,"2차 검토 기준일",p.date);pair(review,"2차 추가 제외",p.rejected);pair(review,"원문·귀속 확인 보류",p.held);pair(review,"2차 승인",p.approved);}
+    const u=baseline.university||{}, ur=el("activation-uni");if(ur){pair(ur,"검토 대상",u.total);pair(ur,"기준일 I축 미반영",u.missingI);pair(ur,"공식 자료 본문 확인",u.officialSourceConfirmed);pair(ur,"검색 색인만 확인",u.indexedOnly);pair(ur,"과거 자료 · 재확인 필요",u.historicalOnly);pair(ur,"점수 신규 반영",u.scoreApplied);if(Array.isArray(u.records)&&u.records.length){const d=node("details");d.append(node("summary","근거 후보 "+u.records.length+"개교 · "+fmt(u.date)));for(const e of u.records){const p=node("p");const label=fmt(e.name)+" · "+({official_open:"공식 본문",indexed_only:"색인만",historical_only:"과거"}[e.sourceStatus]||"미확인");try{const url=new URL(e.url);if(url.protocol!=="https:")throw Error();const a=node("a",label);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";p.append(a,document.createTextNode(" — "+fmt(e.summary)));}catch{p.textContent=label+" — "+fmt(e.summary);}d.append(p);}ur.append(d);}}
     const renew=el("activation-renewal"), data=currentRenewal||oldRenewal;
     pair(renew,"관측 기준일",data.date);pair(renew,"만료 예정 축",data.axesDue);pair(renew,"재수집 대상",data.targetsDue);pair(renew,"자료 상태",currentRenewal?"일일 lineage audit 확인":"기준선 · 최신 audit 대기");for(const [k,v] of Object.entries(data.byDomain||{}))pair(renew,k,v+"개 축");
-    const dr=el("activation-dart");pair(dr,"검토 신호",dart.signals);pair(dr,"개선 후보 축",dart.axes);pair(dr,"모의 산출 적용 축",dart.simulatedUsed);pair(dr,"운영 적용 상태",dart.status);pair(dr,"모의 산출은 실제 발행이 아님","산식·정상 데이터 무변경");
+    const dr=el("activation-dart");pair(dr,"검토 신호",dart.signals);pair(dr,"개선 후보 축",dart.axes);pair(dr,"모의 산출 적용 축",dart.simulatedUsed);pair(dr,"운영 적용 상태",dart.status);if(dart.qa){pair(dr,"전체 엔진 QA",dart.qa.status);pair(dr,"QA 기준일",dart.qa.date);}pair(dr,"모의 산출은 실제 발행이 아님","산식·정상 데이터 무변경");
     }
     el("memory-meta").textContent=memory.historical_cutoff_kst?"기준 "+memory.historical_cutoff_kst+" · 규칙 "+fmt(memory.rules?.length)+"개 · 이슈 알림 "+fmt(memory.issue_alerts?.length)+"개":"2026년 장애 원장 미확보";
     const root=el("memory");
