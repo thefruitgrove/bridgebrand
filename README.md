@@ -4,6 +4,10 @@
 브랜드 평판 지수. 기업(CPR)·공공기관(GOV)·대학(UNI)·공인(ENT) 4개 영역을 각기 다른
 잣대로 평가한다. 운영: SignalBridge. 공식 도메인: bridgebrand.co.kr (Cloudflare Pages).
 
+## BRIDGE OFFICIAL RELEASE 1.0
+
+2027-01-02(KST) 정식 일일 발행 전환. 기존 산식, 근거 판정, 신뢰등급, 공개 검증 게이트 및 방법론 식별자 `2026.10-v5-beta1`은 연속성 보존을 위해 그대로 유지한다. 정식 발행일과 데이터 기준일은 별개이며 `site/data/release.json`과 `site/data/latest.json`에서 각각 확인한다.
+
 ## 빠른 시작 (재빌드)
 
 압축 해제 후 이 디렉터리에서 그대로 실행 — 절대경로 하드코딩 없음(어디서든 동작):

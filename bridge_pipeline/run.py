@@ -30,7 +30,7 @@ def bootstrap(db: SupabaseRest) -> None:
     cfg = load_methodology()
     stale=(now_kst()-dt.timedelta(hours=3)).isoformat()
     db.patch('bridge_collection_runs',{'status':'failed','finished_at':now_kst().isoformat(),'error_code':'STALE_RUNNING_TIMEOUT','error_detail':'No completion within 3 hours; next scheduled run retries collection.'},f'status=eq.running&started_at=lt.{stale}')
-    db.upsert("bridge_methodology_versions", [{"version": cfg["version"], "config": cfg, "status": "shadow"}], "version")
+    db.upsert("bridge_methodology_versions", [{"version": cfg["version"], "config": cfg, "status": "active" if cfg.get("release_policy", {}).get("mode") == "official_daily" else "shadow"}], "version")
     db.upsert("bridge_entities", load_targets(), "domain,external_id")
     # Keep the database governance table synchronized with the versioned target
     # registry. Legacy cohort rules stay auditable but no longer participate in

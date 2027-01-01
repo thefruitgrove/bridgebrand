@@ -1,0 +1,9 @@
+{
+  "releaseName": "BRIDGE OFFICIAL RELEASE",
+  "releaseVersion": "1.0",
+  "effectiveDate": "2027-01-02",
+  "publicationMode": "official_daily",
+  "methodologyVersion": "2026.10-v5-beta1",
+  "methodologyPolicyVersion": "v5.0-beta1",
+  "note": "정식 발행 전환 · 기존 평가 방법론 및 공개 검증 기준 유지. 실제 지수 기준일은 latest.json의 asOfDate 참조."
+}
