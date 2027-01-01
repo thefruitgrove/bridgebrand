@@ -120,7 +120,7 @@ try{
     });
   })()`);
   console.log('PDF_LAYOUT_AUDIT',JSON.stringify(layout));
-  const changedPages=[4,6,7,8,11,12,13,14,15,16,17,18,19,20,21];
+  const changedPages=[4,6,7,8,11,12,13,14,15,16,17,18,19,20,21,29,31];
   const clipped=layout.filter(p=>mode==='standard'&&changedPages.includes(p.page)&&(p.sheetHeight>1126||p.overflowPx>3));
   if(clipped.length)throw Error('PDF_A4_CONTENT_CLIPPED '+JSON.stringify(clipped));
   await evalJS("document.getElementById('savePdfPreview').click();true");
