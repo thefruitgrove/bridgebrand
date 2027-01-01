@@ -30,10 +30,10 @@ for(const field of fields){
   for (const page of pages) assert(!/(?:undefined|NaN)점|undefined입니다|undefined·|NaN P/.test(page),field);
   for(const n of [14,15,17,19]) assert((pages[n-1].match(/<p>/g)||[]).length>=4,field+' page '+n);
   if(sample){
-    assert(pages[13].includes('반응 — 현재 대상별 유효값'));
-    assert(pages[13].includes('정체성 — 현재 대상별 유효값'));
-    assert(pages[13].includes('중립 기준선은 실제 평가점수가 아니므로'));
-    assert(!/반응 50\.0점|정체성 50\.0점/.test(pages[13]));
+    assert(pages[13].includes('반응 — 공중의 실제 응답'));
+    assert(pages[13].includes('정체성 — 무엇으로 기억되는지'));
+    assert(pages[13].includes('종합지수와 강약 비교에도 포함하지 않습니다'));
+    assert(!/반응(?:은)? 50\.0점|정체성(?:은)? 50\.0점/.test(pages[13]));
     assert(pages[14].includes('36.0점')&&pages[14].includes('26.1점'));
   }
   if(original){
