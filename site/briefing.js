@@ -384,11 +384,29 @@ const AXIS_EDITORIAL={
 };
 function axisReading(e,x){
  const note=AXIS_EDITORIAL[x], state=axisStateKo(e,x), label=x+'·'+AXIS_NAME[x];
- if(!valid(e,x))return `${label} — 현재 대상별 유효값은 확보되지 않았습니다. 중립 기준선은 실제 평가점수가 아니므로 종합지수와 강약 비교에서 제외되며, ${note.missing}`;
+ if(!valid(e,x)){
+  const reference={
+   B:`${label} — 공개자료에서 확인된 독립적인 발견 신호가 아직 평가에 반영할 만큼 확보되지 않았습니다. 도달의 중립선은 실제 평가점수와 구분되며 강약 판정과 종합지수에서 제외합니다.`,
+   R:`${label} — 공중의 실제 응답을 보여주는 대상별 유효값은 현재 확보되지 않았습니다. 따라서 표시된 중립선을 낮은 반응이나 실제 평가점수로 읽어서는 안 되며, 종합지수와 강약 비교에도 포함하지 않습니다.`,
+   I:`${label} — 무엇으로 기억되는지에 관한 유효 근거가 확인되지 않은 상태입니다. 같은 중립선을 표시했더라도 이미지의 선명함을 판정하거나 다른 축과 비교할 수는 없고, 종합지수에서도 제외됩니다.`,
+   D:`${label} — 실제 접점에서의 경험을 평가할 직접 근거가 부족합니다. 현재의 중립선은 경험의 질을 나타낸 수치가 아니어서 종합지수와 강약 비교에 쓰지 않습니다.`,
+   G:`${label} — 검증 가능한 후속 행동에 대한 유효값은 아직 산출되지 않았습니다. 참조 상태를 행동의 부재로 해석할 수 없으며, 해당 중립값도 종합지수나 강약 판단의 대상이 아닙니다.`,
+   E:`${label} — 책임 이행과 관계 지속에 관한 유효값은 현재 미확인입니다. 이 상태를 낮은 신뢰로 판정하는 대신, 중립 기준선은 종합지수와 강약 비교에서 제외하는 것이 타당합니다.`
+  };
+  return `${reference[x]} ${note.missing}`;
+ }
  const value=num(e.axis_scores[x],1),top=topAxis(e),low=lowAxis(e);
- const status=state==='유지'?'이전 유효 근거를 유지한 값':'당일 유효 근거로 관측한 값';
+ const retained=state==='유지';
+ const lead={
+  B:`${label}은 ${value}점으로 ${retained?'기존 근거를 유지했습니다.':'당일 관측됐습니다.'}`,
+  R:`${label}은 ${value}점(${state})으로 기록됐습니다.`,
+  I:`${label}에서는 ${value}점이 ${retained?'이전 유효 근거에 따라 유지됐습니다.':'당일 근거에서 확인됐습니다.'}`,
+  D:`${label}은 ${value}점이며, 근거 상태는 ${state}입니다.`,
+  G:`${label}의 현재 유효값은 ${value}점(${state})으로 나타났습니다.`,
+  E:`${label}은 ${retained?'이전 유효 근거에 따라 유지한':'당일 관측한'} ${value}점입니다.`
+ };
  const relation=top===low?'유효 축이 하나이거나 동일한 값으로 관측됐으므로 강약을 나누기 어렵습니다.':x===top?'유효 축 가운데 상대적으로 높은 위치인 만큼, 이 신호가 어떤 접점에 기반했는지가 해석의 출발점입니다.':x===low?'다른 유효 축보다 낮다는 점은 추가 검토의 이유가 되지만, 부정적 사건을 입증하지는 않습니다.':note.check;
- return `${label} ${value}점은 ${status}입니다. ${note.meaning} ${relation}`;
+ return `${lead[x]} ${note.meaning} ${relation}`;
 }
 function axisGroupNarrative(e,axes){
  const leading=axes[0]==='B',usable=axes.filter(x=>valid(e,x)),missing=axes.filter(x=>!valid(e,x));
