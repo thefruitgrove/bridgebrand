@@ -14,7 +14,7 @@
   function metric(label,value,sub){const x=node("article",undefined,"metric");x.append(node("small",label),node("strong",fmt(value)),node("span",sub));el("cards").append(x)}
   function row(root,values){const tr=node("tr");values.forEach((v,i)=>tr.append(node(i===0?"th":"td",fmt(v))));root.append(tr)}
   function percent(n,d){return Number.isInteger(n)&&Number.isInteger(d)&&d>0?n+"/"+d+" · "+(n/d*100).toFixed(1)+"%":"미측정"}
-  function reset(){sessionEpoch++;token=null;dash.hidden=true;login.hidden=false;el("logout").hidden=true;el("updated").textContent="관리자 전용 · 읽기 전용";for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();el("freshness").textContent="";el("axis-date").textContent="";el("memory-meta").textContent="";if(el("activation-date"))el("activation-date").textContent=""}
+  function reset(){sessionEpoch++;token=null;dash.hidden=true;login.hidden=false;el("logout").hidden=true;el("updated").textContent="관리자 전용 · 읽기 전용";for(const id of ["cards","systems","days","schedule","slo-body","used-body","public-body","axis-eligibility","activation-coverage","activation-review","activation-renewal","activation-dart","memory"])el(id)?.replaceChildren();el("freshness").textContent="";el("axis-date").textContent="";el("memory-meta").textContent="";if(el("slo-evidence"))el("slo-evidence").textContent="";if(el("activation-date"))el("activation-date").textContent=""}
   async function request(path,options={}){
     if(!api||!key||api!=="https://gorlbfqvyxtdsxgoqinf.supabase.co")throw Error("config");
     const response=await fetch(api+path,{...options,cache:"no-store",credentials:"omit",headers:{apikey:key,"Content-Type":"application/json",...(options.headers||{})}});
@@ -51,6 +51,7 @@
     const slo=s.slo||{}, min=v=>v==null?"미측정":v+"분";
     const axesRows=s.axes||[], dup=axesRows.length===4?axesRows.reduce((a,r)=>a+r.duplicatePublicRows,0):null;
     for(const r of [["90일 정시 발행률","≥99%",(slo.onTime90d==null?"미측정 · 7일 발행 확인 "+fmt(m.deliveredDays)+"/7":slo.onTime90d+"%")],["지수 정합성","100%",m.dbOk===true?"검증 통과 (400건)":m.dbOk===false?"검증 실패":"미측정"],["일일 공개 지수","400건",fmt(s.publicRepositoryCount)],["예정 PUBLICITY","당일 발행계획 기준",pub.expected==null?"미측정":pub.prepared+"/"+pub.expected+" DB 준비"],["예약 실행 누락 감지","15분 이내",min(slo.missDetectionMinutes)],["자동복구 소요","60분 이내",min(slo.recoveryMinutes)],["공개 T100 중복 대상","0건",fmt(dup)],["감독 생존신호 누락 감지","30분 이내",min(slo.watchdogHeartbeatMinutes)],["신규 유료 서비스","0건","별도 비용 실측 없음"]]) row(el("slo-body"),r);
+    if(el("slo-evidence")){const e=s.sloEvidence||[],days=new Set(e.map(x=>x.date));el("slo-evidence").textContent="SLO 타임스탬프 원장: "+days.size+"/90일 · "+e.length+"회 관측. 정시 발행과 장애 감지·복구는 실제 시각 및 기한이 검증된 경우만 산정합니다.";}
     const totalUsed=axesRows.length===4&&axesRows.every(r=>Number.isInteger(r.allAxesUsed)&&Number.isInteger(r.scoreSubjects))?percent(axesRows.reduce((n,r)=>n+r.allAxesUsed,0),axesRows.reduce((n,r)=>n+r.scoreSubjects,0)):"미측정";
     el("axis-date").textContent="기준일 "+fmt(s.axisDate)+" · 방법론 "+fmt(s.methodologyVersion)+" · 6축 전체 산식 반영 "+totalUsed;
     for(const r of axesRows){

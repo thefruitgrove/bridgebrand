@@ -93,6 +93,34 @@ def activation_metrics(db, date, version, audit):
                 result["renewal"]={"date":date,"axesDue":len(records),"targetsDue":renewal.get("targets_due"),"byDomain":by}
     return result
 
+def slo_evidence(previous, report, now):
+    """Keep a bounded observation ledger; not a retrospective SLA claim."""
+    audit=report.get("scheduleAudit") or {}
+    stamp=audit.get("observedAtKst")
+    prior=(previous or {}).get("sloEvidence") or []
+    cutoff=now.astimezone(KST).date()-dt.timedelta(days=89)
+    records=[r for r in prior if isinstance(r,dict) and isinstance(r.get("date"),str) and r["date"]>=cutoff.isoformat()]
+    try:
+        observed=dt.datetime.fromisoformat(stamp)
+        if observed.tzinfo is None or observed>now:
+            raise ValueError("invalid observation time")
+        date=observed.astimezone(KST).date().isoformat()
+        safe=safe_report(report)
+        if safe["date"]!=date or audit.get("date")!=date:
+            raise ValueError("mismatched date")
+        sample={"date":date,"observedAt":stamp,"repositoryDate":safe["repositoryDate"],"liveDate":safe["liveDate"],
+                "liveOk":safe["liveOk"],"dbOk":safe["dbOk"],"monitorStatus":safe["status"],
+                "schedule":safe["schedule"]}
+        records=[r for r in records if r.get("observedAt")!=stamp]
+        records.append(sample)
+    except (ValueError,TypeError):
+        pass
+    # At most the first and last observations of each KST date; retain all dates.
+    by={}
+    for r in sorted(records,key=lambda x:x.get("observedAt","")):
+        by.setdefault(r["date"],[]).append(r)
+    return [r for day in sorted(by) for r in ([by[day][0],by[day][-1]] if len(by[day])>1 else by[day])]
+
 def capture(db, latest, report, now):
     from tools.verify_publicity_schedule import expected_ids
     date=latest.get("asOfDate")
@@ -130,7 +158,11 @@ def capture(db, latest, report, now):
     except (OSError,ValueError):
         pass
     activation=activation_metrics(db,date,version,audit)
-    return {"schema":1,"axisActivation":activation,"capturedAt":now.isoformat(),"axisDate":date,"methodologyVersion":version,
+    # The existing monitor is serialized; preserve its prior timestamp observations.
+    existing=db.select("bridge_control_tower_state","select=payload&key=eq.latest&limit=1")
+    previous=existing[0].get("payload",{}) if existing else {}
+    evidence=slo_evidence(previous,report,now)
+    return {"schema":1,"sloEvidence":evidence,"axisActivation":activation,"capturedAt":now.isoformat(),"axisDate":date,"methodologyVersion":version,
             "monitor":safe_report(report),"axes":axes,
             "publicity":{"date":today.isoformat(),"expected":len(ids),"prepared":len(ready),"visible":visible_count,"overdueMissing":overdue_missing,"missingDates":missing_dates,
                          "note":"DB 준비 건수와 익명 공개 확인은 별도 측정"},

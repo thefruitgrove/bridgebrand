@@ -1,6 +1,6 @@
 import datetime as dt
 import unittest
-from tools.control_tower_snapshot import aggregate_axes,safe_report,activation_metrics
+from tools.control_tower_snapshot import aggregate_axes,safe_report,activation_metrics,slo_evidence
 DAY="2027-01-01"
 VERSION="v1"
 class TowerTests(unittest.TestCase):
@@ -34,6 +34,14 @@ class TowerTests(unittest.TestCase):
         self.assertEqual(result["rejected"],2)
         self.assertEqual(result["renewal"]["byDomain"],{"ENT":1})
         self.assertIsNone(activation_metrics(DB(),"2027-01-02",VERSION,audit)["renewal"])
+    def test_slo_evidence_keeps_observed_only(self):
+        now=dt.datetime.fromisoformat("2027-01-01T20:00:00+09:00")
+        report={"scorecard":{"today":DAY,"status":"degraded"},"scheduleAudit":{"date":DAY,"observedAtKst":"2027-01-01T16:30:00+09:00"}}
+        ledger=slo_evidence({},report,now)
+        self.assertEqual(len(ledger),1)
+        self.assertEqual(ledger[0]["monitorStatus"],"degraded")
+        self.assertEqual(slo_evidence({"sloEvidence":ledger},{},now),ledger)
+        self.assertEqual(slo_evidence({"sloEvidence":ledger},report,now),ledger)
     def test_missing_not_success(self):
         self.assertEqual(safe_report({})["status"],"not_observed")
         self.assertIsNone(safe_report({})["liveOk"])
