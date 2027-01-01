@@ -5,7 +5,7 @@ on:
     - cron: '15 3 * * *' # 12:15 KST, bounded midday rescue
   workflow_dispatch:
   workflow_run:
-    workflows: ['BRIDGE Daily Pipeline']
+    workflows: ['BRIDGE Daily Pipeline', 'BRIDGE Recover Existing Observations']
     types: [completed]
     branches: [main]
 permissions:
@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check-and-dispatch:
-    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'schedule' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main') }}
+    if: ${{ github.event_name != 'workflow_run' || ((github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch') && contains(fromJSON('["failure","cancelled","timed_out"]'), github.event.workflow_run.conclusion) && github.event.workflow_run.head_branch == 'main') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -31,21 +31,27 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TZ: Asia/Seoul
+          TRIGGER_CREATED_AT: ${{ github.event.workflow_run.created_at }}
           SUPABASE_URL: https://gorlbfqvyxtdsxgoqinf.supabase.co
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           set -euo pipefail
           TODAY=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Seoul')).date())")
+          # A delayed callback for a prior KST date must not start a new date early.
+          if [ -n "$TRIGGER_CREATED_AT" ] && [ "$(date -d "$TRIGGER_CREATED_AT" +%F)" != "$TODAY" ]; then
+            echo "Ignoring prior-date completion; scheduled checks cover today."
+            exit 0
+          fi
           PUBLIC=$(python -c "import json; s=json.load(open('site/data/latest.json')); print(s.get('asOfDate','') if s.get('dataStatus')=='published' and s.get('recordCount')==400 and len(s.get('rankings',[]))==400 else '')")
           echo "Local KST date: $TODAY, last audited public date: $PUBLIC"
           if [ "$TODAY" = "$PUBLIC" ]; then
             echo "Today's verified publication is already in GitHub; no duplicate collection."
             exit 0
           fi
-          ACTIVE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/runs?per_page=100" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="requested")] | length')
+          ACTIVE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-daily.yml/runs?branch=main&per_page=100" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="requested" or .status=="pending")] | length')
           # Recovery shares the production concurrency group. Never enqueue
           # a duplicate daily run while recovery is queued or running.
-          RECOVERY=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-recover-publish.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="requested")] | length')
+          RECOVERY=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/bridge-recover-publish.yml/runs?branch=main&per_page=30" --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="requested" or .status=="pending")] | length')
           echo "Active collection jobs: $ACTIVE; active recovery jobs: $RECOVERY"
           if [ "$ACTIVE" != "0" ] || [ "$RECOVERY" != "0" ]; then
             echo "Official collector or recovery is active; no duplicate dispatched."

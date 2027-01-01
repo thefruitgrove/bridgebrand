@@ -27,22 +27,32 @@ GROWTH_KEYWORDS = ["단일판매", "공급계약", "수주", "투자", "신규�
 DEPTH_KEYWORDS = ["사업보고서", "반기보고서", "분기보고서", "지속가능경영", "기업지배구조"]
 
 
-def _get(params, retries=3):
+class DartCollectionError(RuntimeError):
+    """A collection failure is not evidence of zero filings."""
+
+
+def _get(params, retries=3, deadline=None):
     """DART API GET 요청 (표준 라이브러리만 사용)."""
+    if not DART_KEY:
+        raise DartCollectionError("OpenDART API key unavailable")
     params = dict(params); params["crtfc_key"] = DART_KEY
     url = BASE + "?" + urllib.parse.urlencode(params)
     for i in range(retries):
+        remaining = deadline - time.monotonic() if deadline is not None else 20
+        if remaining <= 0:
+            raise DartCollectionError("OpenDART collection deadline exceeded")
         try:
-            with urllib.request.urlopen(url, timeout=20) as r:
+            with urllib.request.urlopen(url, timeout=min(20, remaining)) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:
             if i == retries - 1:
-                return {"status": "ERR", "message": str(e)}
-            time.sleep(1.5)
-    return {"status": "ERR"}
+                # Do not include request URLs (which contain the API key).
+                raise DartCollectionError(f"OpenDART request failed after {retries} attempts: {type(e).__name__}") from None
+            time.sleep(min(1.5, max(0, deadline - time.monotonic())) if deadline is not None else 1.5)
+    raise DartCollectionError("OpenDART request exhausted")
 
 
-def fetch_filings(corp_code, bgn, end, pblntf_ty=None):
+def fetch_filings(corp_code, bgn, end, pblntf_ty=None, *, deadline=None):
     """한 기업의 기간 내 공시 목록. corp_code=8자리 DART 고유번호."""
     params = {"corp_code": corp_code, "bgn_de": bgn, "end_de": end,
               "page_no": 1, "page_count": 100}
@@ -50,7 +60,7 @@ def fetch_filings(corp_code, bgn, end, pblntf_ty=None):
         params["pblntf_ty"] = pblntf_ty
     out = []
     while True:
-        res = _get(params)
+        res = _get(params, deadline=deadline)
         if res.get("status") == "000":
             out.extend(res.get("list", []))
             total_pages = int(res.get("total_page", 1))
@@ -58,8 +68,10 @@ def fetch_filings(corp_code, bgn, end, pblntf_ty=None):
                 break
             params["page_no"] += 1
             time.sleep(0.3)  # 레이트리밋 예의
+        elif res.get("status") == "013" and params["page_no"] == 1:
+            break  # Explicit no-data response, never a transport/API error.
         else:
-            break  # 013=데이터없음 포함, 조용히 종료
+            raise DartCollectionError(f"OpenDART unexpected status {res.get('status', 'missing')} on page {params['page_no']}")
     return out
 
 

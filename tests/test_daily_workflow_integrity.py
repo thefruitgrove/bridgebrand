@@ -29,6 +29,18 @@ class DailyWorkflowIntegrity(unittest.TestCase):
         self.assertLess(s.index('if [ "$ACTIVE"'), s.index('python -m tools.recovery_gate'))
         self.assertLess(s.index('if [ "$RETRIES"'), s.index('gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/$TARGET/dispatches"'))
 
+    def test_cancel_timeout_and_recovery_completion_trigger_fallback(self):
+        s=(ROOT/".github/workflows/bridge-daily-fallback.yml").read_text()
+        self.assertIn("workflows: ['BRIDGE Daily Pipeline', 'BRIDGE Recover Existing Observations']",s)
+        self.assertIn('["failure","cancelled","timed_out"]',s)
+        self.assertIn("TRIGGER_CREATED_AT",s)
+        self.assertIn('.status=="pending"',s)
+        for name in ("bridge-daily.yml","bridge-recover-publish.yml"):
+            y=(ROOT/".github/workflows"/name).read_text()
+            self.assertIn("group: bridge-daily-production",y)
+            self.assertIn("cancel-in-progress: false",y)
+        self.assertIn("timeout-minutes: 20",(ROOT/".github/workflows/bridge-daily.yml").read_text())
+
     def test_watch_checks_live_after_recovery_and_reports_real_diagnostics(self):
         s=(ROOT/'.github/workflows/bridge-live-verify.yml').read_text()
         self.assertIn("workflows: ['BRIDGE Daily Pipeline', 'BRIDGE Recover Existing Observations']", s)

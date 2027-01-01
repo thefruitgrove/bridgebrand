@@ -1,4 +1,4 @@
-name: BRIDGE 2026-12-29 One-Time Watch Verification
+name: BRIDGE 2027-01-01 Stability Verification
 on:
   push:
     branches: [main]
@@ -10,9 +10,16 @@ permissions:
 jobs:
   dispatch:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Recheck corrected reliability reporting without recollection
+      - name: Invoke existing bounded fallback for January 1 only
         env:
           GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Seoul
         run: |
-          gh workflow run bridge-7day-reliability.yml --repo "$GITHUB_REPOSITORY" --ref main
+          set -euo pipefail
+          if [ "$(date +%F)" != 2027-01-01 ]; then
+            echo "One-time recovery window expired; no dispatch."
+            exit 0
+          fi
+          gh workflow run bridge-daily-fallback.yml --repo "$GITHUB_REPOSITORY" --ref main

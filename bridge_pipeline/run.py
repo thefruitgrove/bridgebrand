@@ -9,6 +9,7 @@ import math
 import os
 import re
 import sys
+import time
 from dataclasses import asdict
 from pathlib import Path
 from urllib.parse import quote
@@ -314,12 +315,20 @@ def collect_dart(db: SupabaseRest, as_of: dt.date) -> None:
     fetched = accepted = rejected = 0
     raw_rows: list[dict] = []
     staged: list[tuple[dict, str, str, int, float, str, str]] = []
+    # Keep the global 105-minute guard; reserve time for scoring and publishing.
+    deadline = time.monotonic() + 15 * 60
+    processed = 0
     try:
         for name, corp_code in corp_map.items():
             entity = entities.get(name)
             if not entity:
                 continue
-            filings = dart.fetch_filings(corp_code, start_date.strftime("%Y%m%d"), as_of.strftime("%Y%m%d"))
+            if time.monotonic() >= deadline:
+                raise dart.DartCollectionError("OpenDART collection deadline exceeded")
+            filings = dart.fetch_filings(corp_code, start_date.strftime("%Y%m%d"), as_of.strftime("%Y%m%d"), deadline=deadline)
+            processed += 1
+            if processed % 10 == 0:
+                print(f"DART progress: processed={processed} fetched={fetched + len(filings)}", flush=True)
             fetched += len(filings)
             for filing in filings:
                 title = filing.get("report_nm", "").strip()
