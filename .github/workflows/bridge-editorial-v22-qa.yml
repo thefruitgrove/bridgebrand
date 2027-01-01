@@ -2,6 +2,10 @@ name: BRIDGE editorial v2.2 isolated PDF QA
 on:
   push:
     branches: ['feature/bridge-editorial-v22-20270102']
+    paths: ['site/briefing.js', '.github/workflows/bridge-editorial-v22-qa.yml']
+concurrency:
+  group: bridge-editorial-v22-qa
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -20,6 +24,12 @@ jobs:
         run: |
           node --check site/briefing.js
           node tests/test_briefing_editorial_v22.cjs
+      - name: Install Korean font fallback for headless renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          fc-cache -f
+          fc-match 'sans-serif:lang=ko'
       - name: Generate Kim Go-eun report and inspect actual export layout
         run: |
           python -m http.server 8742 --directory site >/tmp/bridge-v22-server.log 2>&1 &
