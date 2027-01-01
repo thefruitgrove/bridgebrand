@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-31",
+  "as_of_date": "2027-01-01",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
@@ -7,14 +7,9 @@
     "GOV-C03": {
       "reason": "ownership_evidence_required"
     },
-    "GOV-M39": {
-      "channel_id": "UCa7-3Zvxg-5Rfxgu3RQY_gw",
-      "title": "질병관리청 아프지마TV",
-      "reason": "awaiting_human_verification"
-    },
     "GOV-M40": {
-      "channel_id": "UCzjakUdlodfWxjliHmzgNYw",
-      "title": "새만금개발청",
+      "channel_id": "UC_93YnS19Q9jYcucBVE2toA",
+      "title": "체리픽플",
       "reason": "awaiting_human_verification"
     },
     "GOV-C08": {
@@ -30,6 +25,11 @@
     "GOV-C11": {
       "channel_id": "UCXiv1QlLhil_qGtFPaEtLDQ",
       "title": "충청북도청",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-C16": {
+      "channel_id": "UCiGeWRkwZJL1ZH_1ImaZwmg",
+      "title": "경남TV - 경상남도 공식 유튜브",
       "reason": "awaiting_human_verification"
     }
   }
