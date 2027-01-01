@@ -17,11 +17,8 @@ class CachedReader:
     def select(self,table,query):
         key=(table,query)
         if key not in self.cache:
-            # Only SELECT, stable pages for queries without a specified order.
-            query2=query
-            if "&order=" not in query2 and not query2.startswith("order=") and "&limit=" not in query2:
-                query2+="&order=id.asc"
-            self.cache[key]=self.db.select(table,query2)
+            # Keep the production query plan identical; do not impose a new UUID sort.
+            self.cache[key]=self.db.select(table,query)
         return copy.deepcopy(self.cache[key])
 
 class MemoryDB:
