@@ -1,0 +1,14 @@
+/admin/control-tower
+  Cache-Control: private, no-store
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://gorlbfqvyxtdsxgoqinf.supabase.co; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+/admin/control-tower.html
+  Cache-Control: private, no-store
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://gorlbfqvyxtdsxgoqinf.supabase.co; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
