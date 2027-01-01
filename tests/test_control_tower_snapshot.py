@@ -1,6 +1,6 @@
 import datetime as dt
 import unittest
-from tools.control_tower_snapshot import aggregate_axes,safe_report
+from tools.control_tower_snapshot import aggregate_axes,safe_report,activation_metrics
 DAY="2027-01-01"
 VERSION="v1"
 class TowerTests(unittest.TestCase):
@@ -25,6 +25,15 @@ class TowerTests(unittest.TestCase):
         self.assertNotIn("secret",str(safe))
         self.assertNotIn("credential",str(safe))
         self.assertIsNone(safe["dbOk"])
+    def test_activation_uses_matching_audit_only(self):
+        class DB:
+            def select(self,table,query):
+                return [{"id":"x"},{"id":"x"},{"id":"y"}]
+        audit={"ok":True,"as_of_date":DAY,"methodology_version":VERSION,"renewal_monitor":{"horizon_days":7,"axes_due":1,"targets_due":1,"records":[{"domain":"STAR"}]}}
+        result=activation_metrics(DB(),DAY,VERSION,audit)
+        self.assertEqual(result["rejected"],2)
+        self.assertEqual(result["renewal"]["byDomain"],{"ENT":1})
+        self.assertIsNone(activation_metrics(DB(),"2027-01-02",VERSION,audit)["renewal"])
     def test_missing_not_success(self):
         self.assertEqual(safe_report({})["status"],"not_observed")
         self.assertIsNone(safe_report({})["liveOk"])

@@ -73,6 +73,26 @@ def safe_report(report):
         "errorCount":len(report.get("errors") or [])+len(checks.get("errors") or []),
     }
 
+def activation_metrics(db, date, version, audit):
+    result = {"rejected": None, "renewal": None}
+    try:
+        rows = db.select("bridge_signals","select=id&axis=eq.R&review_status=eq.rejected&rationale=like.*AX-ACTIVATION-20270101%3A*&order=id.asc")
+        result["rejected"] = len({r["id"] for r in rows})
+    except Exception:
+        pass
+    if audit.get("ok") is True and audit.get("as_of_date")==date and audit.get("methodology_version")==version:
+        renewal=audit.get("renewal_monitor") or {}
+        records=renewal.get("records")
+        if isinstance(records,list) and renewal.get("horizon_days")==7 and renewal.get("axes_due")==len(records):
+            by={}
+            for r in records:
+                domain="ENT" if r.get("domain")=="STAR" else r.get("domain")
+                if domain in DOMAINS:
+                    by[domain]=by.get(domain,0)+1
+            if sum(by.values())==len(records):
+                result["renewal"]={"date":date,"axesDue":len(records),"targetsDue":renewal.get("targets_due"),"byDomain":by}
+    return result
+
 def capture(db, latest, report, now):
     from tools.verify_publicity_schedule import expected_ids
     date=latest.get("asOfDate")
@@ -91,21 +111,28 @@ def capture(db, latest, report, now):
     ids=expected_ids(today)
     rows=db.select("bridge_publicity_articles","select=id,status,scheduled_at,prepared_at&is_example=eq.false&id=in.("+",".join(ids)+")") if ids else []
     ready={r["id"] for r in rows if r.get("status")=="ready" and r.get("prepared_at") and r["id"] in ids}
-    visible_count=overdue_missing=None
+    visible_count=overdue_missing=missing_dates=None
     try:
         from tools.publicity_watch import visible_ids, missing_editions
         actual=visible_ids()
         missing=missing_editions(now,actual)
         overdue_missing=sum(len(items) for _,items in missing)
+        missing_dates=[{'date':str(day),'count':len(items)} for day,items in missing]
         if ids and now.astimezone(KST).time()>=dt.time(12):
             visible_count=len(set(ids)&actual)
         elif not ids:
             visible_count=0
     except Exception:
         pass
-    return {"schema":1,"capturedAt":now.isoformat(),"axisDate":date,"methodologyVersion":version,
+    audit={}
+    try:
+        audit=json.loads((ROOT/"data/audit/v5_lineage_latest.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        pass
+    activation=activation_metrics(db,date,version,audit)
+    return {"schema":1,"axisActivation":activation,"capturedAt":now.isoformat(),"axisDate":date,"methodologyVersion":version,
             "monitor":safe_report(report),"axes":axes,
-            "publicity":{"date":today.isoformat(),"expected":len(ids),"prepared":len(ready),"visible":visible_count,"overdueMissing":overdue_missing,
+            "publicity":{"date":today.isoformat(),"expected":len(ids),"prepared":len(ready),"visible":visible_count,"overdueMissing":overdue_missing,"missingDates":missing_dates,
                          "note":"DB 준비 건수와 익명 공개 확인은 별도 측정"},
             "publicRepositoryCount":latest.get("recordCount"),"publicRepositoryDate":date,
             "slo":{"onTime90d":None,"missDetectionMinutes":None,"recoveryMinutes":None,"watchdogHeartbeatMinutes":None,
