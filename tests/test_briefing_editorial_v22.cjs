@@ -42,6 +42,10 @@ for(const field of fields){
     for(let n=0;n<pages.length;n++){
       const headers=s=>s.match(/<header class="print-sheet-header">[\s\S]*?<\/header>/)?.[0];
       assert.equal(headers(pages[n]),headers(prev[n]),field+' page header '+(n+1));
+      const headings=s=>[...s.matchAll(/<span class="print-sheet-kicker">[\s\S]*?<\/span>|<h[12]>[\s\S]*?<\/h[12]>/g)].map(m=>m[0]);
+      const tables=s=>[...s.matchAll(/<table[\s\S]*?<\/table>/g)].map(m=>m[0]);
+      assert.deepEqual(headings(pages[n]),headings(prev[n]),field+' page title '+(n+1));
+      assert.deepEqual(tables(pages[n]),tables(prev[n]),field+' tables '+(n+1));
     }
     for(const n of [14,15,17,19]) console.log(field,'p'+n,'HTML chars',prev[n-1].length,'→',pages[n-1].length);
   }
