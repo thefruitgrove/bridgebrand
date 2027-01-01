@@ -1,0 +1,35 @@
+name: BRIDGE DART full-engine read-only QA
+on:
+  push:
+    branches: [axis-dart-full-engine-qa-20270102]
+    paths: ['bridge_pipeline/run.py', 'tools/dart_full_engine_qa.py', '.github/workflows/bridge-dart-full-engine-qa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read-only-qa:
+    if: github.ref == 'refs/heads/axis-dart-full-engine-qa-20270102'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Asia/Seoul
+      SUPABASE_URL: https://gorlbfqvyxtdsxgoqinf.supabase.co
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      BRIDGE_BASE_SHA: da63dc3129a5fd5139c8d823457dc4769a0b6d5c
+      BRIDGE_QA_DATE: '2027-01-01'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Existing production-critical offline tests
+        run: |
+          for spec in test_collection_date_health.py test_recovery_gate.py test_publication_file_gate.py test_authoritative_rank_export.py test_public_export.py test_read_only_export_gate.py test_google_rate_limit.py test_news_resilience.py test_dart_resilience.py test_daily_workflow_integrity.py test_prepublish_contract.py test_atomic_daily_publication.py; do
+            python -m unittest discover -s tests -p "$spec" -v
+          done
+          python engine3/test_scoring_v3.py
+          python tests/test_uni_v43.py
+      - name: Compare whole original and candidate engine using isolated staged outputs
+        run: python -m tools.dart_full_engine_qa

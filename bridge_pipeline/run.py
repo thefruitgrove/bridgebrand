@@ -21,7 +21,7 @@ from .core import (
 )
 from .targets import TARGET_QUOTAS, load_targets, target_quota_report
 from .events import build_event_record, diagnosis_tags
-from .evidence_v5 import (POLICY_VERSION, collection_states, valid_signal, unique_signals, source_family_count, profile, comparison, event_activity, weighted_level, day, carry_valid)
+from .evidence_v5 import (POLICY_VERSION, SOURCE_TTL, collection_states, valid_signal, unique_signals, source_family_count, profile, comparison, event_activity, weighted_level, day, carry_valid)
 from .weekly_observation import AXES as WEEKLY_AXES, remediation_stage, weekly_entity_summary
 from .news_resilience import NewsCollectionIncomplete, RESUME_CONTRACT_VERSION, collect_targets, resumable_successes
 
@@ -763,6 +763,29 @@ def select_prior_observations(db: SupabaseRest, as_of: dt.date) -> list[dict]:
     return rows
 
 
+def select_long_dart_signals(db: SupabaseRest, as_of: dt.date, before: dt.datetime) -> tuple[list[dict], list[dict]]:
+    """Read only OpenDART's additional TTL range; preserve bounded REST reads."""
+    start = dt.datetime.combine(as_of - dt.timedelta(days=SOURCE_TTL["opendart"] - 1), dt.time.min, tzinfo=KST).astimezone(dt.timezone.utc)
+    fields = "id,entity_id,raw_item_id,axis,signal_type,direction,magnitude,confidence,occurred_at,expires_at,review_status,source_id"
+    rows = []
+    cursor = start
+    while cursor < before:
+        end = min(cursor + dt.timedelta(days=7), before)
+        lower, upper = cursor.isoformat().replace("+00:00", "Z"), end.isoformat().replace("+00:00", "Z")
+        rows.extend(db.select("bridge_signals", f"select={fields}&source_id=eq.opendart&occurred_at=gte.{lower}&occurred_at=lt.{upper}&order=occurred_at.asc,id.asc"))
+        cursor = end
+    rows = [row for row in rows if valid_signal(row, as_of)]
+    if any(not row.get("raw_item_id") for row in rows):
+        raise RuntimeError("OpenDART long-TTL signal missing raw reference")
+    raw_ids = sorted({row["raw_item_id"] for row in rows})
+    raw_items = []
+    for offset in range(0, len(raw_ids), 300):
+        raw_items.extend(db.select("bridge_raw_items", f"select=id,title,publisher,published_at&id=in.({','.join(raw_ids[offset:offset+300])})"))
+    if {row["id"] for row in raw_items} != set(raw_ids):
+        raise RuntimeError("OpenDART long-TTL evidence raw linkage incomplete")
+    return rows, raw_items
+
+
 def score_day(db: SupabaseRest, as_of: dt.date) -> None:
     cfg = load_methodology()
     # Scoring is a staging operation. Never hide an already published snapshot
@@ -802,6 +825,9 @@ def score_day(db: SupabaseRest, as_of: dt.date) -> None:
         "published_at",
         order="published_at.asc,id.asc",
     )
+    long_dart_signals, long_dart_raw = select_long_dart_signals(db, as_of, start_utc)
+    signals.extend(long_dart_signals)
+    raw_items.extend(long_dart_raw)
     signals = unique_signals([v for v in signals if valid_signal(v, as_of)], {r['id']:r for r in raw_items})
     runs = select_windowed(
         "bridge_collection_runs",
@@ -878,6 +904,7 @@ def score_day(db: SupabaseRest, as_of: dt.date) -> None:
             "source_families": families, "evidence_count": count, "freshness_days": min((as_of-day(v["occurred_at"])).days for v in values),
             "status": "measured", "methodology_version": cfg["version"],
             "diagnostics": {"window_days": 28,
+                            **({"source_window_days": {"opendart": SOURCE_TTL["opendart"]}} if any(v["source_id"]=="opendart" for v in values) else {}),
                             "aggregation": "gov_pce_level_plus_news" if pce_values else "domain_log_count" if axis != "R" else "reviewed_event_decay_pending",
                             "source_ids": sorted({v["source_id"] for v in values}),
                             "signal_ids": sorted({v['id'] for v in values}),
