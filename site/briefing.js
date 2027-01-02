@@ -22,7 +22,7 @@ const PAIR_RULES=[
 ];
 const COLORS=['#c69c3c','#71899e','#a9787e'],RANGE=['01–10','11–12','13–15','16–19','20','21'];
 const query=new URLSearchParams(location.search),field=FIELDS.includes(query.get('field'))?query.get('field'):'ENT',language=LANGUAGES.includes(query.get('language'))?query.get('language'):'한국어',reportMode=query.get('briefing')==='basic'?'basic':'standard';
-const fixedSample=query.get('sample')==='ent-20261103',dataSource=fixedSample?'data/samples/ent-20261103.json':'data/latest.json';
+const fixedSample=query.get('sample')==='ent-20261103'&&field==='ENT'&&query.get('pick')==='STAR-091'&&query.get('compareA')==='STAR-056'&&query.get('compareB')==='STAR-100',dataSource='data/samples/ent-20261103.json';
 const IS_ENGLISH=language==='영어';
 let stage=1,entities=[],fieldRows=[],rankStory=[],activityStory=[],fieldPulseStory=[];
 const $=(id)=>document.getElementById(id),hasNumber=(v)=>v!==null&&v!==undefined&&v!==''&&Number.isFinite(Number(v)),num=(v,d=2)=>hasNumber(v)?Number(v).toFixed(d):'N/R';
@@ -95,7 +95,7 @@ async function downloadReportPdf(event){
 function openReportOutput(mode){if(!entities.length||mode!=='print')return;buildPrintReport();const oldTitle=document.title;document.title=reportFilename().replace(/\.pdf$/,'');document.body.dataset.outputMode='print';window.addEventListener('afterprint',()=>{document.title=oldTitle;delete document.body.dataset.outputMode;},{once:true});window.print();}
 function showStage(next){if(next<1||next>6)return;stage=next;document.body.classList.remove('pdf-preview-mode');$('exitPdfPreview').hidden=true;$('trialConversion').hidden=stage!==6;document.querySelectorAll('[data-stage-panel]').forEach((p)=>{const on=Number(p.dataset.stagePanel)===stage;p.hidden=!on;p.classList.toggle('active',on);});document.querySelectorAll('#journeyTrack [data-stage]').forEach((b)=>b.classList.toggle('active',Number(b.dataset.stage)===stage));$('progressText').textContent=`${String(stage).padStart(2,'0')} / 06 · ${document.querySelector(`#journeyTrack [data-stage="${stage}"] em`).textContent}`;$('progressBar').style.width=`${stage/6*100}%`;$('chapterRange').textContent=RANGE[stage-1];$('pagerLabel').textContent=`${String(stage).padStart(2,'0')} / 06`;$('prevStage').disabled=stage===1;$('nextStage').disabled=stage===6;const prevLabel=document.querySelector(`#journeyTrack [data-stage="${stage-1}"] span`)?.lastChild.textContent.trim();const nextLabel=document.querySelector(`#journeyTrack [data-stage="${stage+1}"] span`)?.lastChild.textContent.trim();$('prevStage').textContent=stage===1?(IS_ENGLISH?'← Previous':'← 이전 단계'):`← ${prevLabel}`;$('nextStage').textContent=stage===6?(IS_ENGLISH?'Report complete':'보고서 완료'):`${nextLabel} →`;requestAnimationFrame(()=>{const panel=document.querySelector(`[data-stage-panel="${stage}"]`);window.scrollTo({top:Math.max(0,panel.offsetTop-150),behavior:'smooth'});});}
 
-fetch(dataSource,{cache:fixedSample?'force-cache':'no-store'}).then((r)=>{if(!r.ok)throw new Error('공개 데이터를 불러오지 못했습니다.');return r.json();}).then((data)=>{
+(fixedSample?fetch(dataSource,{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('sample');return r.json();}):Promise.resolve().then(async()=>{const r=await window.BridgeDiscovery.read();if(r.field!==field||JSON.stringify(r.picks)!==JSON.stringify([query.get('pick'),query.get('compareA'),query.get('compareB')]))throw Error('저장된 분석과 선택 대상이 일치하지 않습니다.');return r.result;})).then((data)=>{
   if(!FIELDS.includes(query.get('field')))throw new Error('CPR·GOV·UNI·ENT 중 하나의 분야를 선택해야 합니다.');
   const candidates=(data.rankings||[]).filter((x)=>x.domain===field&&x.ranking_type==='T100');
   const snapshotDate=[...new Set(candidates.map((x)=>x.as_of_date).filter(Boolean))].sort().at(-1);
@@ -118,9 +118,9 @@ fetch(dataSource,{cache:fixedSample?'force-cache':'no-store'}).then((r)=>{if(!r.
   note.className='briefing-cover-notice';
   note.setAttribute('role','status');
   const title=document.createElement('strong');
-  title.textContent=missing?'분야와 비교 대상을 먼저 선택해 주세요.':'브리핑 데이터를 확인할 수 없습니다.';
+  title.textContent=missing?'분야와 비교 대상을 먼저 선택해 주세요.':fixedSample?'브리핑 데이터를 확인할 수 없습니다.':'저장된 맞춤 분석을 확인해 주세요.';
   const desc=document.createElement('p');
-  desc.textContent=missing?'기업·정부 및 공공·대학교·공인 중 한 분야를 고르고, 같은 분야의 대상 세 곳을 선택하면 분석을 시작할 수 있습니다.':'선택한 대상과 공개 데이터의 기준일·순위 정보를 확인해 주세요. 불완전한 자료로 분석하지 않습니다.';
+  desc.textContent=missing?'기업·정부 및 공공·대학교·공인 중 한 분야를 고르고, 같은 분야의 대상 세 곳을 선택하면 분석을 시작할 수 있습니다.':fixedSample?'선택한 대상과 공개 데이터의 기준일·순위 정보를 확인해 주세요.':'이메일 인증 후 기존 분석을 열람하거나 최초 무료 체험을 생성할 수 있습니다.';
   const link=document.createElement('a');
   link.href='intelligence.html';
   link.className='briefing-cover-retry';
