@@ -1,0 +1,32 @@
+name: BRIDGE OPEN DISCOVERY QA
+on:
+  pull_request:
+    paths:
+      - 'site/discovery/**'
+      - 'site/discovery*'
+      - 'site/intelligence.html'
+      - 'tests/open-discovery-browser.mjs'
+      - '.github/workflows/bridge-open-discovery-qa.yml'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          python -m unittest discover -s tests -p test_discovery.py -v
+          node --check site/discovery-list.js
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 --directory site &
+          trap 'kill $!' EXIT
+          node tests/open-discovery-browser.mjs
