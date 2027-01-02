@@ -8,6 +8,10 @@ class DiscoveryTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);publish(self.data,root);m=json.loads((root/"manifest.json").read_text())
             self.assertEqual(len(m),4);self.assertEqual(len({x["domain"] for x in m}),4)
+            for page in root.glob("*.html"):
+                html=page.read_text()
+                self.assertIn('class="discovery-masthead"',html)
+                self.assertIn('REPUTATION IS A SIGNAL.',html)
             before={p.name:p.read_bytes() for p in root.iterdir()}
             publish(self.data,root);self.assertEqual(before,{p.name:p.read_bytes() for p in root.iterdir()})
     def test_reject_incomplete(self):

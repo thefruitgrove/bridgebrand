@@ -19,3 +19,18 @@
 .discovery-auth button{font:inherit;padding:.7rem 1rem;cursor:pointer}
 .discovery-auth[hidden]{display:none}
 @media(max-width:640px){.discovery-grid{grid-template-columns:1fr}.discovery-radar figcaption{justify-content:flex-start}.discovery-auth button{margin:.5rem 0}}
+
+/* OPEN DISCOVERY shares the BRIDGE editorial masthead, including future editions. */
+.discovery-masthead .v2-mag-issue{position:static;z-index:auto}
+.discovery-masthead .v2-nav-inner{height:82px}
+.discovery-masthead + .discovery-reading{padding-top:clamp(1.75rem,3vw,3rem)}
+/* Only the homepage's four weekly cards receive the pale-blue editorial panels. */
+.discovery-weekly .discovery-grid{gap:1rem}
+.discovery-weekly .discovery-item{background:#edf4fb;border-top:1px solid var(--bink);padding:1.15rem 1.25rem;transition:background-color .15s ease,border-color .15s ease}
+.discovery-weekly .discovery-item:hover,.discovery-weekly .discovery-item:focus-within{background:var(--bice);border-top-color:var(--bblue)}
+@media(max-width:760px){
+  .discovery-masthead .v2-nav-inner{height:65px}
+  .discovery-masthead .v2-mag-issue span:last-child{display:inline}
+  .discovery-masthead .v2-mag-issue{gap:8px}
+  .discovery-weekly .discovery-item{padding:1rem}
+}
