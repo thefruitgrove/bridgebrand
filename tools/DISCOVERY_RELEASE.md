@@ -9,3 +9,5 @@ Before production:
 2. Apply the additive SQL migration; deploy bridge-discovery Edge Function verifying authenticated JWT and actual email-confirmation status. Verify grants, RLS, auth and concurrency against a staging/authorized test identity. Check DB advisors.
 3. Test mobile and desktop, old links, existing sample and PDF, unauthorized direct URL, pending email link return, re-open after refreshed public data, concurrency and failure. The client-only public data cannot be kept secret.
 4. Run production deployment and check public home, intelligence, four archive URLs, existing index, PUBLICITY, and monitoring. Do not merge until release gates pass. No new paid infra or payment changes.
+
+2027-01-02 production dashboard read-only verification: user signup and email confirmation are enabled. Only admin/control-tower is allowlisted for redirect. Built-in SMTP is currently enabled (not intended for production), so public delivery is a release blocker. Existing admin setup has not been changed.
