@@ -61,8 +61,7 @@
     const ids=['trioPick1','trioPick2','trioPick3'].map((id)=>$(id).value);
     if(new Set(ids).size!==3 || ids.some((id)=>!state.entries.some((entry)=>String(entry.external_id)===id))){$('trioError').hidden=false;$('trioError').textContent='같은 분야 T100 안에서 서로 다른 세 대상을 선택해 주세요.';return;}
     $('trioError').hidden=true;
-    const query=new URLSearchParams({field:state.field,pick:ids[0],compareA:ids[1],compareB:ids[2],language:state.language,trial:'free'});
-    location.href=`briefing.html?${query.toString()}`;
+    window.BridgeDiscovery.start({field:initialField,picks:ids,language:state.language});
   });
 
   function bindSingleChoice(id,key){$(id).addEventListener('click',(ev)=>{const b=ev.target.closest('button[data-value]');if(!b)return;$(id).querySelectorAll('button').forEach((x)=>x.classList.remove('active'));b.classList.add('active');state[key]=b.dataset.value;if(key==='mode'){state.pkg=packages[state.mode][0][0];renderPackages();}renderReview();});}
