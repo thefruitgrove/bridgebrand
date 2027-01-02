@@ -1,16 +1,11 @@
 {
-  "as_of_date": "2027-01-01",
+  "as_of_date": "2027-01-02",
   "candidates": {
     "GOV-C02": {
       "reason": "ownership_evidence_required"
     },
     "GOV-C03": {
       "reason": "ownership_evidence_required"
-    },
-    "GOV-M40": {
-      "channel_id": "UC_93YnS19Q9jYcucBVE2toA",
-      "title": "체리픽플",
-      "reason": "awaiting_human_verification"
     },
     "GOV-C08": {
       "channel_id": "UCosgR0a4guwZ_BwiV-c5U8w",
@@ -30,6 +25,11 @@
     "GOV-C16": {
       "channel_id": "UCiGeWRkwZJL1ZH_1ImaZwmg",
       "title": "경남TV - 경상남도 공식 유튜브",
+      "reason": "awaiting_human_verification"
+    },
+    "GOV-C18": {
+      "channel_id": "UCC0hHIP7cqZZWNgKa1Ni9iw",
+      "title": "SUWON·수원",
       "reason": "awaiting_human_verification"
     }
   }
